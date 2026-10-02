@@ -1,0 +1,65 @@
+<header class="header" id="wishcode-header">
+    <figure class="header__logo-container">
+        <a href="/" class="header__logo-link" aria-label="Accueil Wishcode">
+            <img src="/assets/images/logos/logo_white_mobile.png" alt="WISHCODE Logo" class="header__logo-img header__logo-img--light">
+            <img src="/assets/images/logos/logo_black_mobile.png" alt="WISHCODE Logo" class="header__logo-img header__logo-img--dark">
+        </a>
+    </figure>
+
+    <button type="button" id="theme-toggle-btn" class="header__theme-toggle" aria-label="Basculer le thème">
+        <svg class="header__theme-icon header__theme-icon--moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 0 1 1-9-9Z"/>
+        </svg>
+        <svg class="header__theme-icon header__theme-icon--sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+        </svg>
+    </button>
+
+    <button type="button" id="menu-toggle-btn" class="header__menu-toggle" aria-expanded="false" aria-controls="header-nav" aria-label="Ouvrir le menu">
+        <svg class="header__menu-icon header__menu-icon--burger" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/>
+        </svg>
+        <span class="header__menu-close">
+      <svg class="header__menu-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+      </svg>
+      <span class="header__menu-label">Fermer</span>
+    </span>
+    </button>
+
+    <nav class="header__nav" id="header-nav">
+        <ul class="header__nav-list">
+            <li class="header__nav-item">
+                <a href="/" class="header__nav-link header__nav-link--active">
+                    <span class="header__nav-number" aria-hidden="true">01</span>
+                    <span class="header__nav-text">Accueil</span>
+                </a>
+            </li>
+            <li class="header__nav-item">
+                <a href="/services" class="header__nav-link">
+                    <span class="header__nav-number" aria-hidden="true">02</span>
+                    <span class="header__nav-text">Services</span>
+                </a>
+            </li>
+            <li class="header__nav-item">
+                <a href="/projets" class="header__nav-link">
+                    <span class="header__nav-number" aria-hidden="true">03</span>
+                    <span class="header__nav-text">Projets</span>
+                </a>
+            </li>
+            <li class="header__nav-item">
+                <a href="/a-propos" class="header__nav-link">
+                    <span class="header__nav-number" aria-hidden="true">04</span>
+                    <span class="header__nav-text">À propos</span>
+                </a>
+            </li>
+            <li class="header__nav-item">
+                <a href="/contact" class="header__nav-link">
+                    <span class="header__nav-number" aria-hidden="true">05</span>
+                    <span class="header__nav-text">Contact</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
