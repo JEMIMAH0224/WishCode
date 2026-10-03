@@ -184,6 +184,51 @@
   text-align: right;
 }
 
+@media (max-width: 767px) {
+  .footer {
+    padding-top: 40px;
+    padding-bottom: 24px;
+  }
 
+  .container,
+  .footer-container-bottom {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .container {
+    grid-template-columns: repeat(1, 1fr);
+    column-gap: 16px;
+  }
+
+  .footer-brand,
+  .footer-contact {
+    grid-column: span 3;           /* toute la largeur */
+  }
+
+  .footer-contact {
+    order: 1;                      /* passe après Navigation et Légal */
+  }
+
+  .footer-nav,
+  .footer-legal {
+    grid-column: span 2;           /* côte à côte, moitié-moitié */
+  }
+
+  .footer-container-bottom {
+    flex-direction: column;        /* les deux textes l'un sous l'autre */
+    margin-top: 32px;
+  }
+
+  .footer-container-bottom p:first-child {
+    padding-top: 16px;
+  }
+
+  .footer-container-bottom p:last-child {
+    text-align: left;
+    padding-top: 4px;
+    border-top: none;              /* une seule ligne de séparation */
+  }
+}
 
 
