@@ -235,8 +235,7 @@ li::marker {
 }
 
 .section-technology {
-    max-width: 1440px;
-    margin: 0 auto;
+    width: 100%;
     padding: 0 100px 120px 100px;
 }
 
@@ -354,6 +353,30 @@ li::marker {
      .section-accompagnement {
         padding: 0 24px 64px 24px;
     }
+
+        .section-technology {
+        padding: 0 24px 72px 24px;
+    }
+
+    .tech-list {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 8px;
+        margin-top: 16px;
+        padding: 0;
+        border-top: none;
+        border-bottom: none;
+    }
+
+    .tech-list li {
+        font-size: 13px;
+        line-height: 18px;
+        padding: 10px 12px;
+        background-color: rgba(255, 255, 255, 0.72);
+        border: 1px solid #E3E6EC;
+        border-radius: 4px;
+    }
+
 
 }
 
