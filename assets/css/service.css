@@ -233,6 +233,34 @@ li::marker {
     margin: 0 auto;
     padding: 0 100px 96px 100px;
 }
+
+.section-technology {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 100px 120px 100px;
+}
+
+.section-tech .overline {
+    margin-bottom: 0;
+}
+
+.tech-list {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    margin-top: 24px;
+    padding: 32px 0;
+    border-top: 1px solid #E3E6EC;    /* neutral 200 */
+    border-bottom: 1px solid #E3E6EC;
+}
+
+.tech-list li {
+    font-size: 21px;
+    line-height: 28px;
+    font-weight: 600;
+    color: #2E1A6E; /* indigo 900 */
+}
+
 @media (max-width: 768px) {
     .service-hero {
         padding: 32px 24px 64px 24px;
