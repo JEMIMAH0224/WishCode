@@ -107,56 +107,6 @@ li::marker {
     text-underline-offset: 5px;
 }
 
-@media (max-width: 768px) {
-
-    .service-hero {
-        padding: 32px 24px 64px 24px;
-    }
-
-    .service-main {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .overline {
-        margin-bottom: 16px;
-    }
-
-    .service-expert h1 {
-        font-size: 44px;
-        line-height: 52px;
-    }
-
-    .service-bill {
-        width: 100%;
-    }
-
-    .service-bill p {
-        margin-bottom: 16px;
-    }
-
-    .btn {
-        display: block;
-        text-align: center;
-    }
-
-    .service-subnav {
-        margin-top: 24px;
-        padding-top: 8px;
-    }
-
-    .service-subnav ul {
-        flex-direction: column;
-        gap: 0;
-    }
-
-    .service-subnav li {
-        padding: 12px 0;
-        border-bottom: 1px solid #E3E6EC;
-    }
-}
-
-
 
 .section-development {
     width: 100%;
@@ -263,7 +213,6 @@ li::marker {
     color: #5C5C5C;
 }
 
-/* prix */
 .offer .price {
     font-size: 14px;
     line-height: 20px;
@@ -272,7 +221,58 @@ li::marker {
     white-space: nowrap; /* le prix reste sur une ligne */
 }
 
+.section-referencement {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 100px 96px 100px;
+}
+
 @media (max-width: 768px) {
+    .service-hero {
+        padding: 32px 24px 64px 24px;
+    }
+
+    .service-main {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .overline {
+        margin-bottom: 16px;
+    }
+
+    .service-expert h1 {
+        font-size: 44px;
+        line-height: 52px;
+    }
+
+    .service-bill {
+        width: 100%;
+    }
+
+    .service-bill p {
+        margin-bottom: 16px;
+    }
+
+    .btn {
+        display: block;
+        text-align: center;
+    }
+
+    .service-subnav {
+        margin-top: 24px;
+        padding-top: 8px;
+    }
+
+    .service-subnav ul {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .service-subnav li {
+        padding: 12px 0;
+        border-bottom: 1px solid #E3E6EC;
+    }
 
     .section-development {
         padding: 0 24px 64px 24px;
@@ -312,4 +312,10 @@ li::marker {
         font-size: 13px;
         line-height: 18px;
     }
+
+    .section-referencement {
+        padding: 0 24px 64px 24px;
+    }
+
 }
+
