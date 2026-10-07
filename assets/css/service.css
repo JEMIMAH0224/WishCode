@@ -313,5 +313,9 @@ li::marker {
         line-height: 18px;
     }
 
+    .section-referencement {
+        padding: 0 24px 64px 24px;
+    }
+
 }
 
