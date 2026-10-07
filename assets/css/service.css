@@ -271,3 +271,45 @@ li::marker {
     color: #2E1A6E;
     white-space: nowrap; /* le prix reste sur une ligne */
 }
+
+@media (max-width: 768px) {
+
+    .section-development {
+        padding: 0 24px 64px 24px;
+    }
+
+    .dev-content {
+        display: flex;
+        flex-direction: column;
+        padding-top: 32px;
+    }
+
+    .dev-number {
+        font-size: 44px;
+        line-height: 52px;
+        margin-bottom: 8px;
+    }
+
+    .dev-tickets {
+        flex-wrap: wrap;
+    }
+
+    .dev-offers {
+        margin-bottom: 16px;
+    }
+
+    .bill-link {
+        order: 1;
+        align-self: flex-start;
+    }
+
+    .offer {
+        gap: 16px;
+        padding: 16px 0;
+    }
+
+    .offer .price {
+        font-size: 13px;
+        line-height: 18px;
+    }
+}
