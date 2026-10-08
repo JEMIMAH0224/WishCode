@@ -20,6 +20,7 @@ body {
     box-sizing: border-box;
 }
 
+/* Section 1 Banner*/
 .home_banner {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -181,3 +182,6 @@ body {
 
     object-fit: contain;
 }
+
+
+/* Section 2 Concept*/
