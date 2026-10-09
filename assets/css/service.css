@@ -224,13 +224,11 @@ li::marker {
 
 .section-referencement {
     width: 100%;
-    margin: 0 auto;
     padding: 0 100px 96px 100px;
 }
 
-.section-accompagnement {
+.section-accompagnement, .working-methods{
     width: 100%;
-    margin: 0 auto;
     padding: 0 100px 96px 100px;
 }
 
@@ -257,126 +255,51 @@ li::marker {
     font-size: 21px;
     line-height: 28px;
     font-weight: 600;
-    color: #2E1A6E; /* indigo 900 */
+    color: #2E1A6E; 
 }
 
-@media (max-width: 768px) {
-    .service-hero {
-        padding: 32px 24px 64px 24px;
-    }
+.section-method .overline {
+    margin-bottom: 12px;
+}
 
-    .service-main {
-        flex-direction: column;
-        align-items: flex-start;
-    }
+.method-title{
+    font-size: 34px;
+    line-height: 42px;
+    font-weight: 600;
+    color: #2E1A6E;
+    margin-bottom: 48px;
+}
 
-    .overline {
-        margin-bottom: 16px;
-    }
+.method-cards {
+    display: flex;
+    gap: 24px;
+}
 
-    .service-expert h1 {
-        font-size: 44px;
-        line-height: 52px;
-    }
+.method-card {
+    flex: 1; /* les 3 cartes ont la même largeur */
+    background-color: rgba(255, 255, 255, 0.72);
+    border: 1px solid #E3E6EC;       
+    border: 2px solid #03AAB0;     
+    border-radius: 4px;
+    padding: 32px;
+}
 
-    .service-bill {
-        width: 100%;
-    }
+.method-card .overline {
+    margin-bottom: 12px;
+    color: #4B2F94; 
+}
 
-    .service-bill p {
-        margin-bottom: 16px;
-    }
+.method-card h3 {
+    font-size: 21px;
+    line-height: 28px;
+    font-weight: 600;
+    color: #2E1A6E;
+    margin-bottom: 12px;
+}
 
-    .btn {
-        display: block;
-        text-align: center;
-    }
-
-    .service-subnav {
-        margin-top: 24px;
-        padding-top: 8px;
-    }
-
-    .service-subnav ul {
-        flex-direction: column;
-        gap: 0;
-    }
-
-    .service-subnav li {
-        padding: 12px 0;
-        border-bottom: 1px solid #E3E6EC;
-    }
-
-    .section-development {
-        padding: 0 24px 64px 24px;
-    }
-
-    .dev-content {
-        display: flex;
-        flex-direction: column;
-        padding-top: 32px;
-    }
-
-    .dev-number {
-        font-size: 44px;
-        line-height: 52px;
-        margin-bottom: 8px;
-    }
-
-    .dev-tickets {
-        flex-wrap: wrap;
-    }
-
-    .dev-offers {
-        margin-bottom: 16px;
-    }
-
-    .bill-link {
-        order: 1;
-        align-self: flex-start;
-    }
-
-    .offer {
-        gap: 16px;
-        padding: 16px 0;
-    }
-
-    .offer .price {
-        font-size: 13px;
-        line-height: 18px;
-    }
-
-    .section-referencement {
-        padding: 0 24px 64px 24px;
-    }
-
-     .section-accompagnement {
-        padding: 0 24px 64px 24px;
-    }
-
-        .section-technology {
-        padding: 0 24px 72px 24px;
-    }
-
-    .tech-list {
-        flex-wrap: wrap;
-        justify-content: flex-start;
-        gap: 8px;
-        margin-top: 16px;
-        padding: 0;
-        border-top: none;
-        border-bottom: none;
-    }
-
-    .tech-list li {
-        font-size: 13px;
-        line-height: 18px;
-        padding: 10px 12px;
-        background-color: rgba(255, 255, 255, 0.72);
-        border: 1px solid #E3E6EC;
-        border-radius: 4px;
-    }
-
-
+.method-card p {
+    font-size: 15px;
+    line-height: 24px;
+    color: #5C5C5C; 
 }
 
