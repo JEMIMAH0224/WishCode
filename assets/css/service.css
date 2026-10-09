@@ -286,7 +286,7 @@ li::marker {
 
 .method-card .overline {
     margin-bottom: 12px;
-    color: #2E1A6E; 
+    color: #4B2F94; 
 }
 
 .method-card h3 {
@@ -342,6 +342,7 @@ li::marker {
     .service-subnav ul {
         flex-direction: column;
         gap: 0;
+        padding: 0 24px;
     }
 
     .service-subnav li {
@@ -396,7 +397,7 @@ li::marker {
         padding: 0 24px 64px 24px;
     }
 
-        .section-technology {
+        .section-technology , .working-methods {
         padding: 0 24px 72px 24px;
     }
 
@@ -417,6 +418,21 @@ li::marker {
         background-color: rgba(255, 255, 255, 0.72);
         border: 1px solid #E3E6EC;
         border-radius: 4px;
+    }
+
+     .section-method h2 {
+        font-size: 26px;
+        line-height: 34px;
+        margin-bottom: 32px;
+    }
+
+    .method-cards {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .method-card {
+        padding: 24px;
     }
 
 
