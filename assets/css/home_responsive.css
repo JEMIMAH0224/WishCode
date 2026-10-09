@@ -1,3 +1,4 @@
+/* Section 1 Banner */
 @media (max-width: 800px) {
 
     .home_banner {
@@ -131,5 +132,134 @@
 
     .banner_image img {
         width: min(100%, 350px);
+    }
+}
+
+/* Section 2 Concept */
+@media (max-width: 800px) {
+
+    .home_concept {
+        grid-template-columns: 1fr;
+        gap: 40px;
+
+        padding: 50px 30px;
+
+        overflow: hidden;
+    }
+
+    .concept_container {
+        gap: 20px;
+    }
+
+    .concept_agence {
+        font-size: 11px;
+    }
+
+    .concept_title {
+        max-width: none;
+        font-size: 42px;
+        line-height: 50px;
+    }
+
+    .concept_paragraph {
+        max-width: none;
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .concept_values {
+        width: 100%;
+        min-width: 0;
+        margin-right: 0;
+        transform: none;
+    }
+
+    .values_list {
+        width: 100%;
+    }
+
+    .values_list li {
+        grid-template-columns: minmax(120px, 0.7fr) minmax(0, 1.3fr);
+        gap: 24px;
+
+        width: 100%;
+        padding: 22px 0;
+    }
+
+    .values_list li:first-child {
+        padding-top: 22px;
+    }
+
+    .value_title {
+        font-size: 20px;
+        line-height: 26px;
+    }
+
+    .value_paragraph {
+        font-size: 14px;
+        line-height: 22px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .home_concept {
+        grid-template-columns: 1fr;
+        gap: 32px;
+
+        padding: 40px 20px;
+    }
+
+    .concept_container {
+        gap: 16px;
+    }
+
+    .concept_agence {
+        font-size: 10px;
+        line-height: 16px;
+    }
+
+    .concept_title {
+        width: 100%;
+        font-size: 34px;
+        line-height: 42px;
+    }
+
+    .concept_paragraph {
+        width: 100%;
+        font-size: 15px;
+        line-height: 23px;
+    }
+
+    .concept_values {
+        width: 100%;
+        margin-right: 0;
+        transform: none;
+    }
+
+    .values_list {
+        width: 100%;
+    }
+
+    .values_list li {
+        grid-template-columns: 1fr;
+        gap: 8px;
+
+        padding: 20px 0;
+    }
+
+    .values_list li:first-child {
+        padding-top: 20px;
+    }
+
+    .value_title {
+        font-size: 18px;
+        line-height: 24px;
+    }
+
+    .value_paragraph {
+        font-size: 13px;
+        line-height: 20px;
     }
 }
