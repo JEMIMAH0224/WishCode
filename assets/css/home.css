@@ -247,7 +247,8 @@ body {
     align-items: center;
 
     min-width: 0;
-    transform: translateX(-32px);
+    transform: translateX(0);
+    margin-right: -16px;
 }
 
 .values_list {
@@ -269,15 +270,15 @@ body {
     align-items: center;
     gap: 24px;
 
+    width: 100%;
     padding: 24px 0;
 
     border-bottom: 1px solid #E3E6EC;
 }
 
 .values_list li:first-child {
-    border-top: 3px solid #2E1A6E;
+    border-top: 2px solid #2E1A6E;
     padding-top: 24px;
-    width: 110%;
 }
 
 /* Titre des valeurs */
