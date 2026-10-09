@@ -20,7 +20,7 @@ body {
     box-sizing: border-box;
 }
 
-/* Section 1 Banner*/
+/* Section 1 Banner */
 .home_banner {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -241,7 +241,6 @@ body {
     color: #1E263A;
 }
 
-/* Bloc des valeurs */
 .concept_values {
     display: flex;
     align-items: center;
@@ -263,7 +262,6 @@ body {
     list-style: none;
 }
 
-/* Chaque valeur */
 .values_list li {
     display: grid;
     grid-template-columns: minmax(120px, 0.7fr) minmax(0, 1.3fr);
@@ -281,7 +279,6 @@ body {
     padding-top: 24px;
 }
 
-/* Titre des valeurs */
 .value_title {
     margin: 0;
 
@@ -292,7 +289,6 @@ body {
     color: #2E1A6E;
 }
 
-/* Description des valeurs */
 .value_paragraph {
     margin: 0;
 
