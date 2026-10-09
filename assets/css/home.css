@@ -28,7 +28,7 @@ body {
 
     width: 100%;
     margin: 0;
-    padding: 80px;
+    padding: 80px 80px 20px;
 
     overflow: hidden;
 }
@@ -184,4 +184,119 @@ body {
 }
 
 
-/* Section 2 Concept*/
+/* Section 2 Concept */
+.home_concept {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 64px;
+
+    width: 100%;
+    margin: 0;
+    padding: 20px 80px 80px;
+
+    overflow: hidden;
+}
+
+.concept_container {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-content: center;
+    gap: 24px;
+
+    min-width: 0;
+}
+
+.concept_agence {
+    margin: 0;
+
+    font-weight: 500;
+    font-size: 11px;
+    line-height: 16px;
+    letter-spacing: 0.88px;
+    text-transform: uppercase;
+
+    color: #4B2F94;
+}
+
+.concept_title {
+    width: 100%;
+    max-width: 713px;
+    margin: 0;
+
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 56px;
+
+    color: #2E1A6E;
+}
+
+.concept_paragraph {
+    width: 100%;
+    max-width: 560px;
+    margin: 0;
+
+    font-size: 16px;
+    line-height: 24px;
+
+    color: #1E263A;
+}
+
+/* Bloc des valeurs */
+.concept_values {
+    display: flex;
+    align-items: center;
+
+    min-width: 0;
+    transform: translateX(-32px);
+}
+
+.values_list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+
+    width: 100%;
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+/* Chaque valeur */
+.values_list li {
+    display: grid;
+    grid-template-columns: minmax(120px, 0.7fr) minmax(0, 1.3fr);
+    align-items: center;
+    gap: 24px;
+
+    padding: 24px 0;
+
+    border-bottom: 1px solid #E3E6EC;
+}
+
+.values_list li:first-child {
+    border-top: 3px solid #2E1A6E;
+    padding-top: 24px;
+    width: 110%;
+}
+
+/* Titre des valeurs */
+.value_title {
+    margin: 0;
+
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 28px;
+
+    color: #2E1A6E;
+}
+
+/* Description des valeurs */
+.value_paragraph {
+    margin: 0;
+
+    font-size: 14px;
+    line-height: 22px;
+
+    color: #5c5c5c;
+}
