@@ -224,13 +224,11 @@ li::marker {
 
 .section-referencement {
     width: 100%;
-    margin: 0 auto;
     padding: 0 100px 96px 100px;
 }
 
-.section-accompagnement {
+.section-accompagnement{
     width: 100%;
-    margin: 0 auto;
     padding: 0 100px 96px 100px;
 }
 
@@ -259,7 +257,6 @@ li::marker {
     font-weight: 600;
     color: #2E1A6E; /* indigo 900 */
 }
-
 @media (max-width: 768px) {
     .service-hero {
         padding: 32px 24px 64px 24px;
