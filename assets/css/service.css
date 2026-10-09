@@ -302,4 +302,63 @@ li::marker {
     line-height: 24px;
     color: #5C5C5C; 
 }
+.section-bill{
+    width: 100%;
+    padding: 0 100px 120px 100px;
+}
+.bill-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 48px;
+    background-color: #2E1A6E; /* indigo 900 */
+    border-radius: 4px;
+    padding: 64px 72px;
+}
+.bill-details, .overline{
+    color: #4DD4D8; /* teal 300 */
+    margin-bottom: 16px;
+}
+.bill-title{
+    font-size: 44px;
+    line-height: 52px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-bottom: 16px;
+}
+.bill-info{
+    font-size: 17px;
+    line-height: 27px;
+    color: #DCDCDC;
+}
+.bill-btns{
+    display: flex;
+    gap: 16px;
+    flex-shrink: 0; /* keep the button from becoming smaller*/
+}
+.btn1{
+    background-color: #03AAB0;
+    color: #1E263A;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 13px 24px;
+    border-radius: 4px;
 
+}
+.btn1:hover{
+    background-color: #4DD4D8;
+}
+.btn2{
+    display: inline-block;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 600;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 13px 24px;
+    border: 1px solid #FFFFFF;
+    border-radius: 4px;
+}
+.btn2:hover{
+    background-color: rgba(255, 255, 255, 0.1);
+}
