@@ -93,7 +93,8 @@
         padding: 0 24px 64px 24px;
     }
 
-        .section-technology , .working-methods {
+    .section-technology ,
+    .working-methods{
         padding: 0 24px 72px 24px;
     }
 
@@ -129,6 +130,28 @@
 
     .method-card {
         padding: 24px;
+    }
+
+    .section-bill{
+        padding: 0 24px 72px 24px;
+    }
+    .bill-box{
+        flex-direction: column;
+        align-items: stretch;
+        gap: 24px;
+        padding: 40Px 24px;
+    }
+    .bill-title{
+        font-size: 34px;
+        line-height: 42px;
+    }
+    .bill-btns{
+        flex-direction: column;
+        gap: 12px;
+    }
+    .btn1, .btn2{
+        display: block;
+        text-align: center;
     }
 
 
