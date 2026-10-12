@@ -1,7 +1,12 @@
-body {
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+
+* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+}
+body {
+    box-sizing: border-box;
     overflow-x: hidden;
 
     background: linear-gradient(
@@ -14,11 +19,6 @@ body {
     font-family: 'IBM Plex Sans', sans-serif;
 }
 
-*,
-*::before,
-*::after {
-    box-sizing: border-box;
-}
 
 /* Section 1 Banner */
 .home_banner {
@@ -296,4 +296,181 @@ body {
     line-height: 22px;
 
     color: #5c5c5c;
+}
+
+/* Section 3 Services */
+.home_service {
+    width: 100%;
+    margin: 0;
+    padding: 80px;
+
+    overflow: hidden;
+}
+
+.service_container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+
+    width: 100%;
+    min-width: 0;
+}
+
+.service_agence {
+    margin: 0;
+
+    font-weight: 500;
+    font-size: 11px;
+    line-height: 16px;
+    letter-spacing: 0.88px;
+    text-transform: uppercase;
+
+    color: #4B2F94;
+}
+
+.service_title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+.service_title h2 {
+    max-width: 713px;
+    margin: 0;
+
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 56px;
+
+    color: #2E1A6E;
+}
+
+.service_title a {
+    flex-shrink: 0;
+
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 22px;
+
+    color: #2E1A6E;
+    text-decoration: none;
+}
+
+.service_title a:hover {
+    text-decoration: underline;
+}
+
+.service_boxes {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+
+    width: 100%;
+}
+
+.service_box {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 40px;
+
+    min-width: 0;
+    min-height: 360px;
+    padding: 32px;
+
+    border: 1px solid #E3E6EC;
+    border-radius: 4px;
+
+    background: rgba(255, 255, 255, 0.45);
+
+    transition:
+        border-color 0.3s ease,
+        transform 0.3s ease,
+        background-color 0.3s ease;
+}
+
+.service_box:hover {
+    border-color: #2E1A6E;
+    background-color: rgba(255, 255, 255, 0.8);
+    transform: translateY(-4px);
+}
+
+.service_box_content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+
+    width: 100%;
+}
+
+.service_number {
+    margin: 0;
+
+    font-weight: 500;
+    font-size: 25px;
+    line-height: 18px;
+    letter-spacing: 1px;
+    font-weight: 600;
+
+    color: #4B2F94;
+}
+
+.service_name {
+    margin: 0;
+
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 32px;
+
+    color: #2E1A6E;
+}
+
+.service_description {
+    margin: 0;
+
+    font-size: 14px;
+    line-height: 22px;
+
+    color: #5C5C5C;
+}
+
+.service_box_footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+
+    width: 100%;
+    padding-top: 24px;
+
+    border-top: 1px solid #E3E6EC;
+}
+
+.service_price {
+    margin: 0;
+
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+
+    color: #1E263A;
+}
+
+.service_link {
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 22px;
+
+    color: #2E1A6E;
+    text-decoration: none;
+}
+
+.service_link:hover {
+    text-decoration: underline;
 }
