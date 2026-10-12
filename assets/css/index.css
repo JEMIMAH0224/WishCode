@@ -338,12 +338,13 @@ body {
 }
 
 .service_title h2 {
-    max-width: 713px;
+    max-width: none;
     margin: 0;
 
     font-weight: 600;
     font-size: 48px;
     line-height: 56px;
+    white-space: nowrap;
 
     color: #2E1A6E;
 }
@@ -490,4 +491,96 @@ body {
 
 .link_mobile a:hover {
     text-decoration: underline;
+}
+
+/* Section 4 Client */
+.home_client {
+    width: 100%;
+    margin: 0;
+    padding: 80px;
+    overflow: hidden;
+}
+
+.client_container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+
+    width: 100%;
+    min-width: 0;
+}
+
+.client_agence {
+    margin: 0;
+
+    font-weight: 500;
+    font-size: 11px;
+    line-height: 16px;
+    letter-spacing: 0.88px;
+    text-transform: uppercase;
+
+    color: #4B2F94;
+}
+
+.client_title {
+    margin: 0;
+}
+
+.client_container > .client_title h2 {
+    max-width: none;
+    margin: 0;
+
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 56px;
+    white-space: nowrap;
+
+    color: #2E1A6E;
+}
+
+/* Liste des clients */
+.client_list {
+    width: 100%;
+    margin-top: 16px;
+}
+
+.clients_list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+
+    width: 100%;
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+.clients_list li {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+
+    min-width: 0;
+    padding: 8px 0 8px 20px;
+
+    border-left: 3px solid #03AAB0;
+}
+
+.clients_list .client_title {
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 28px;
+
+    color: #2E1A6E;
+}
+
+.client_paragraph {
+    margin: 0;
+
+    font-size: 14px;
+    line-height: 22px;
+
+    color: #5C5C5C;
 }
