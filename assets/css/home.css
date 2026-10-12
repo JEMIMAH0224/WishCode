@@ -303,7 +303,6 @@ body {
     width: 100%;
     margin: 0;
     padding: 80px;
-
     overflow: hidden;
 }
 
@@ -411,11 +410,10 @@ body {
 .service_number {
     margin: 0;
 
-    font-weight: 500;
-    font-size: 25px;
-    line-height: 18px;
-    letter-spacing: 1px;
     font-weight: 600;
+    font-size: 25px;
+    line-height: 26px;
+    letter-spacing: 1px;
 
     color: #4B2F94;
 }
@@ -463,6 +461,8 @@ body {
 }
 
 .service_link {
+    flex-shrink: 0;
+
     font-weight: 600;
     font-size: 14px;
     line-height: 22px;
@@ -472,5 +472,22 @@ body {
 }
 
 .service_link:hover {
+    text-decoration: underline;
+}
+
+.link_mobile {
+    display: none;
+}
+
+.link_mobile a {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 22px;
+
+    color: #2E1A6E;
+    text-decoration: none;
+}
+
+.link_mobile a:hover {
     text-decoration: underline;
 }
