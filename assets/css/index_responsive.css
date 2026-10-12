@@ -268,11 +268,16 @@
 @media (max-width: 800px) {
 
     .home_service {
+        width: 100%;
         padding: 50px 30px;
+        overflow: hidden;
     }
 
     .service_container {
+        grid-template-columns: minmax(0, 1fr);
         gap: 20px;
+        width: 100%;
+        min-width: 0;
     }
 
     .service_agence {
@@ -281,28 +286,40 @@
     }
 
     .service_title {
+        display: flex;
+        flex-direction: column;
         align-items: flex-start;
-        gap: 24px;
+        gap: 16px;
+        width: 100%;
+        min-width: 0;
         margin-bottom: 0;
     }
 
     .service_title h2 {
-        max-width: none;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
         font-size: 42px;
         line-height: 50px;
+        white-space: normal;
+        overflow-wrap: break-word;
     }
 
-    /* Masquer le lien à côté du titre */
     .service_title a {
         display: none;
     }
 
     .service_boxes {
-        grid-template-columns: 1fr;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
         gap: 20px;
+        width: 100%;
+        min-width: 0;
     }
 
     .service_box {
+        width: 100%;
+        min-width: 0;
         min-height: 300px;
         padding: 28px;
         gap: 32px;
@@ -310,6 +327,7 @@
 
     .service_box_content {
         gap: 18px;
+        min-width: 0;
     }
 
     .service_number {
@@ -318,24 +336,34 @@
     }
 
     .service_name {
+        max-width: 100%;
         font-size: 26px;
         line-height: 32px;
+        overflow-wrap: break-word;
     }
 
     .service_description {
+        max-width: 100%;
         font-size: 14px;
         line-height: 22px;
+        overflow-wrap: break-word;
     }
 
     .service_box_footer {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
         align-items: center;
-        gap: 16px;
+        gap: 12px;
+        width: 100%;
+        min-width: 0;
         padding-top: 20px;
     }
 
     .service_price {
         font-size: 15px;
         line-height: 22px;
+        overflow-wrap: break-word;
     }
 
     .service_link {
@@ -349,6 +377,7 @@
         grid-column: 1 / -1;
         justify-content: flex-start;
         width: 100%;
+        min-width: 0;
         margin-top: 4px;
     }
 
@@ -450,5 +479,102 @@
     .link_mobile a {
         font-size: 14px;
         line-height: 22px;
+    }
+}
+
+/* Section 4 Client */
+@media (max-width: 800px) {
+
+    .home_client {
+        padding: 50px 30px;
+    }
+
+    .client_container {
+        gap: 20px;
+    }
+
+    .client_agence {
+        font-size: 11px;
+        line-height: 16px;
+    }
+
+    .client_container > .client_title h2 {
+        max-width: none;
+        font-size: 42px;
+        line-height: 50px;
+        white-space: normal;
+    }
+
+    /* Liste en 2 colonnes × 2 lignes */
+    .client_list {
+        margin-top: 12px;
+    }
+
+    .clients_list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px 24px;
+    }
+
+    .clients_list li {
+        gap: 12px;
+        padding: 8px 0 8px 16px;
+    }
+
+    .clients_list .client_title {
+        font-size: 20px;
+        line-height: 26px;
+    }
+
+    .client_paragraph {
+        font-size: 14px;
+        line-height: 22px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .home_client {
+        padding: 40px 20px;
+    }
+
+    .client_container {
+        gap: 16px;
+    }
+
+    .client_agence {
+        font-size: 10px;
+        line-height: 16px;
+    }
+
+    .client_container > .client_title h2 {
+        font-size: 34px;
+        line-height: 42px;
+        white-space: normal;
+    }
+
+    .client_list {
+        margin-top: 8px;
+    }
+
+    /* Liste en une seule colonne sur mobile */
+    .clients_list {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .clients_list li {
+        gap: 8px;
+        padding: 8px 0 8px 16px;
+    }
+
+    .clients_list .client_title {
+        font-size: 18px;
+        line-height: 24px;
+    }
+
+    .client_paragraph {
+        font-size: 13px;
+        line-height: 20px;
     }
 }
