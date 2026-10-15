@@ -538,7 +538,6 @@ body {
     color: #2E1A6E;
 }
 
-/* Liste des clients */
 .client_list {
     width: 100%;
     margin-top: 16px;
@@ -583,4 +582,169 @@ body {
     line-height: 22px;
 
     color: #5C5C5C;
+}
+
+/* Section 5 Projet */
+.home_project {
+    width: 100%;
+    margin: 0;
+    padding: 80px;
+    overflow: hidden;
+}
+
+.project_container {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 24px;
+
+    width: 100%;
+    min-width: 0;
+}
+
+.project_agence {
+    grid-column: 1 / -1;
+
+    margin: 0;
+
+    font-weight: 500;
+    font-size: 11px;
+    line-height: 16px;
+    letter-spacing: 0.88px;
+    text-transform: uppercase;
+
+    color: #4B2F94;
+}
+
+.project_title {
+    grid-column: 1 / -1;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+.project_title h2 {
+    max-width: none;
+    margin: 0;
+
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 56px;
+    white-space: nowrap;
+
+    color: #2E1A6E;
+}
+
+.project_title a {
+    flex-shrink: 0;
+
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 22px;
+
+    color: #2E1A6E;
+    text-decoration: none;
+}
+
+.project_title a:hover {
+    text-decoration: underline;
+}
+
+.project_box {
+    grid-column: 1;
+    grid-row: 3;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+
+    min-width: 0;
+    height: 100%;
+
+    border: 1px solid #E3E6EC;
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.45);
+
+    transition: border-color 0.3s ease, transform 0.3s ease,
+        background-color 0.3s ease;
+}
+
+.project_smaller-box {
+    grid-column: 2;
+    grid-row: 3;
+    align-self: end;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+
+    min-width: 0;
+    height: auto;
+
+    border: 1px solid #E3E6EC;
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.45);
+
+    transition: border-color 0.3s ease, transform 0.3s ease,
+        background-color 0.3s ease;
+}
+
+.project_box:hover,
+.project_smaller-box:hover {
+    border-color: #2E1A6E;
+    background-color: rgba(255, 255, 255, 0.8);
+    transform: translateY(-4px);
+}
+
+.project_box img,
+.project_smaller-box img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+
+    border-radius: 4px 4px 0 0;
+}
+
+.project_type {
+    margin: 8px 24px 0;
+
+    font-weight: 500;
+    font-size: 11px;
+    line-height: 16px;
+    letter-spacing: 0.88px;
+    text-transform: uppercase;
+
+    color: #4B2F94;
+}
+
+.project_name {
+    margin: 0 24px;
+
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 36px;
+
+    color: #2E1A6E;
+}
+
+.project_description {
+    margin: 0 24px 24px;
+
+    font-size: 14px;
+    line-height: 22px;
+
+    color: #5C5C5C;
+}
+
+.link_project-mobile {
+    display: none;
 }

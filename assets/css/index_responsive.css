@@ -505,7 +505,6 @@
         white-space: normal;
     }
 
-    /* Liste en 2 colonnes × 2 lignes */
     .client_list {
         margin-top: 12px;
     }
@@ -557,7 +556,6 @@
         margin-top: 8px;
     }
 
-    /* Liste en une seule colonne sur mobile */
     .clients_list {
         grid-template-columns: 1fr;
         gap: 24px;
@@ -576,5 +574,188 @@
     .client_paragraph {
         font-size: 13px;
         line-height: 20px;
+    }
+}
+
+/* Section 5 — Projet */
+@media (max-width: 800px) {
+
+    .home_project {
+        padding: 50px 30px;
+    }
+
+    .project_container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .project_agence {
+        grid-column: 1;
+        font-size: 11px;
+        line-height: 16px;
+    }
+
+    .project_title {
+        grid-column: 1;
+
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+
+        margin-bottom: 0;
+    }
+
+    .project_title h2 {
+        width: 100%;
+        font-size: 42px;
+        line-height: 50px;
+        white-space: normal;
+        overflow-wrap: break-word;
+    }
+
+    .project_title a {
+        display: none;
+    }
+
+    .project_box {
+        grid-column: 1;
+        grid-row: auto;
+
+        height: auto;
+        gap: 14px;
+    }
+
+    .project_smaller-box {
+        grid-column: 1;
+        grid-row: auto;
+
+        align-self: stretch;
+        height: auto;
+        gap: 14px;
+    }
+
+    .project_box img,
+    .project_smaller-box img {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+    }
+
+    .project_type {
+        margin: 8px 20px 0;
+        font-size: 11px;
+        line-height: 16px;
+    }
+
+    .project_name {
+        margin: 0 20px;
+        font-size: 26px;
+        line-height: 32px;
+    }
+
+    .project_description {
+        margin: 0 20px 20px;
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .link_project-mobile {
+        display: flex;
+        justify-content: flex-start;
+        width: 100%;
+        margin-top: 4px;
+    }
+
+    .link_project-mobile a {
+        font-size: 14px;
+        line-height: 22px;
+        font-weight: 600;
+        color: #2E1A6E;
+        text-decoration: none;
+    }
+
+    .link_project-mobile a:hover {
+        text-decoration: underline;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .home_project {
+        padding: 40px 20px;
+    }
+
+    .project_container {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .project_agence {
+        font-size: 10px;
+        line-height: 16px;
+    }
+
+    .project_title {
+        gap: 12px;
+    }
+
+    .project_title h2 {
+        font-size: 34px;
+        line-height: 42px;
+        white-space: normal;
+    }
+
+    .project_title a {
+        display: none;
+    }
+
+    .project_box,
+    .project_smaller-box {
+        width: 100%;
+        min-width: 0;
+        gap: 12px;
+    }
+
+    .project_box img,
+    .project_smaller-box img {
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+    }
+
+    .project_type {
+        margin: 8px 16px 0;
+        font-size: 10px;
+        line-height: 16px;
+    }
+
+    .project_name {
+        margin: 0 16px;
+        font-size: 23px;
+        line-height: 30px;
+    }
+
+    .project_description {
+        margin: 0 16px 16px;
+        font-size: 13px;
+        line-height: 21px;
+    }
+
+    .link_project-mobile {
+        display: flex;
+        justify-content: flex-start;
+        width: 100%;
+        margin-top: 4px;
+    }
+
+    .link_project-mobile a {
+        font-size: 14px;
+        line-height: 22px;
+        font-weight: 600;
+        color: #2E1A6E;
+        text-decoration: none;
+    }
+
+    .link_project-mobile a:hover {
+        text-decoration: underline;
     }
 }
