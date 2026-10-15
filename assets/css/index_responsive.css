@@ -69,7 +69,7 @@
 
     .home-banner {
         gap: 36px;
-        padding: 40px 20px;
+        padding: 40px 24px;
     }
 
     .home-banner__container {
@@ -203,7 +203,7 @@
     .home-concept {
         grid-template-columns: 1fr;
         gap: 32px;
-        padding: 40px 20px;
+        padding: 40px 24px;
     }
 
     .home-concept__container {
@@ -385,7 +385,7 @@
 @media (max-width: 500px) {
 
     .home-service {
-        padding: 40px 20px;
+        padding: 40px 24px;
     }
 
     .home-service__container {
@@ -528,7 +528,7 @@
 @media (max-width: 500px) {
 
     .home-client {
-        padding: 40px 20px;
+        padding: 40px 24px;
     }
 
     .home-client__container {
@@ -673,7 +673,7 @@
 @media (max-width: 500px) {
 
     .home-project {
-        padding: 40px 20px;
+        padding: 40px 24px;
     }
 
     .home-project__container {
@@ -787,7 +787,7 @@
 @media (max-width: 500px) {
 
     .home-project-idea {
-        padding: 0 20px 40px;
+        padding: 0 24px 40px;
     }
 
     .home-project-idea__box {
