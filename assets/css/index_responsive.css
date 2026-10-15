@@ -759,3 +759,73 @@
         text-decoration: underline;
     }
 }
+
+/* Section 6 Projet idée */
+@media (max-width: 800px) {
+
+    .home_project-idea {
+        padding: 0 30px 72px;
+    }
+
+    .project_idea-box {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 24px;
+        padding: 40px 24px;
+    }
+
+    .project_idea-title {
+        font-size: 34px;
+        line-height: 42px;
+    }
+
+    .project_idea-buttons {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .project_idea-btn-primary,
+    .project_idea-btn-secondary {
+        display: block;
+        text-align: center;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .home_project-idea {
+        padding: 0 20px 40px;
+    }
+
+    .project_idea-box {
+        gap: 20px;
+        padding: 32px 20px;
+    }
+
+    .project_idea-overline {
+        font-size: 10px;
+        line-height: 16px;
+    }
+
+    .project_idea-title {
+        font-size: 28px;
+        line-height: 36px;
+    }
+
+    .project_idea-info {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .project_idea-buttons {
+        gap: 12px;
+    }
+
+    .project_idea-btn-primary,
+    .project_idea-btn-secondary {
+        padding: 12px 16px;
+        font-size: 13px;
+        line-height: 20px;
+    }
+}
