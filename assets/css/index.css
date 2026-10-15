@@ -748,3 +748,104 @@ body {
 .link_project-mobile {
     display: none;
 }
+
+/* Section 6 Projet idée */
+.home_project-idea {
+    width: 100%;
+    padding: 0 80px 120px;
+}
+
+.project_idea-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 48px;
+
+    padding: 64px 72px;
+
+    background-color: #2E1A6E;
+    border-radius: 4px;
+}
+
+.project_idea-details {
+    min-width: 0;
+}
+
+.project_idea-overline {
+    margin: 0 0 16px;
+
+    font-weight: 500;
+    font-size: 11px;
+    line-height: 16px;
+    letter-spacing: 0.88px;
+    text-transform: uppercase;
+
+    color: #4DD4D8;
+}
+
+.project_idea-title {
+    margin: 0 0 16px;
+
+    font-size: 44px;
+    line-height: 52px;
+    font-weight: 600;
+
+    color: #FFFFFF;
+}
+
+.project_idea-info {
+    margin: 0;
+
+    font-size: 17px;
+    line-height: 27px;
+
+    color: #DCDCDC;
+}
+
+.project_idea-buttons {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    flex-shrink: 0;
+}
+
+.project_idea-btn-primary {
+    display: inline-block;
+
+    padding: 13px 24px;
+
+    background-color: #03AAB0;
+    border-radius: 4px;
+
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 600;
+
+    color: #1E263A;
+    text-decoration: none;
+
+    transition: background-color 0.3s ease;
+}
+
+.project_idea-btn-primary:hover {
+    background-color: #4DD4D8;
+}
+
+.project_idea-btn-secondary {
+    display: inline-block;
+
+    padding: 13px 24px;
+
+    border: 1px solid #FFFFFF;
+    border-radius: 4px;
+
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 600;
+
+    color: #FFFFFF;
+    text-decoration: none;
+
+    transition: background-color 0.3s ease;
+}
