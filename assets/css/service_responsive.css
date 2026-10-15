@@ -1,104 +1,98 @@
+
 @media (max-width: 768px) {
+
     .service-hero {
         padding: 32px 24px 64px 24px;
     }
 
-    .service-main {
+    .service-hero__main {
         flex-direction: column;
         align-items: flex-start;
     }
 
-    .overline {
+    .eyebrow {
         margin-bottom: 16px;
     }
 
-    .service-expert h1 {
+    .service-hero__title {
         font-size: 44px;
         line-height: 52px;
     }
 
-    .service-bill {
+    .service-hero__intro {
         width: 100%;
     }
 
-    .service-bill p {
+    .service-hero__description {
         margin-bottom: 16px;
     }
 
-    .btn {
+    .service-hero .button {
         display: block;
         text-align: center;
     }
 
-    .service-subnav {
+    .service-hero__subnav {
         margin-top: 24px;
         padding-top: 8px;
     }
 
-    .service-subnav ul {
+    .service-hero__nav-list {
         flex-direction: column;
         gap: 0;
         padding: 0 24px;
     }
 
-    .service-subnav li {
+    .service-hero__nav-list li {
         padding: 12px 0;
         border-bottom: 1px solid #E3E6EC;
     }
 
-    .section-development {
+
+    .service-detail {
         padding: 0 24px 64px 24px;
     }
 
-    .dev-content {
+    .service-detail__content {
         display: flex;
         flex-direction: column;
         padding-top: 32px;
     }
 
-    .dev-number {
-        font-size: 44px;
-        line-height: 52px;
-        margin-bottom: 8px;
+    .service-detail__title {
+        font-size: 26px;
+        line-height: 34px;
     }
 
-    .dev-tickets {
+    .service-detail__tags {
         flex-wrap: wrap;
     }
 
-    .dev-offers {
+    .service-detail__offers {
+        width: 100%;
         margin-bottom: 16px;
     }
 
-    .bill-link {
+    .service-detail__content > .text-link {
         order: 1;
         align-self: flex-start;
     }
 
-    .offer {
+    .service-offer {
         gap: 16px;
         padding: 16px 0;
     }
 
-    .offer .price {
+    .service-offer__price {
         font-size: 13px;
         line-height: 18px;
     }
 
-    .section-referencement {
-        padding: 0 24px 64px 24px;
-    }
-
-     .section-accompagnement {
-        padding: 0 24px 64px 24px;
-    }
-
-    .section-technology ,
-    .working-methods{
+    .technology-section {
         padding: 0 24px 72px 24px;
     }
 
-    .tech-list {
+    .technology-section__list {
         flex-wrap: wrap;
         justify-content: flex-start;
         gap: 8px;
@@ -108,7 +102,7 @@
         border-bottom: none;
     }
 
-    .tech-list li {
+    .technology-section__list li {
         font-size: 13px;
         line-height: 18px;
         padding: 10px 12px;
@@ -117,13 +111,18 @@
         border-radius: 4px;
     }
 
-     .section-method h2 {
+
+    .working-methods {
+        padding: 0 24px 72px 24px;
+    }
+
+    .working-methods__title {
         font-size: 26px;
         line-height: 34px;
         margin-bottom: 32px;
     }
 
-    .method-cards {
+    .working-methods__cards {
         flex-direction: column;
         gap: 16px;
     }
@@ -132,27 +131,30 @@
         padding: 24px;
     }
 
-    .section-bill{
+    .quote-cta {
         padding: 0 24px 72px 24px;
     }
-    .bill-box{
+
+    .quote-cta__box {
         flex-direction: column;
         align-items: stretch;
         gap: 24px;
-        padding: 40Px 24px;
+        padding: 40px 24px;
     }
-    .bill-title{
+
+    .quote-cta__title {
         font-size: 34px;
         line-height: 42px;
     }
-    .bill-btns{
+
+    .quote-cta__actions {
         flex-direction: column;
         gap: 12px;
     }
-    .btn1, .btn2{
+
+    .quote-cta__actions .button {
         display: block;
         text-align: center;
     }
-
 
 }
