@@ -17,7 +17,6 @@
 
     .projects-hero__title {
         font-size: 44px;
-        line-height: 52px;
     }
 
     .projects-hero__content--right {
@@ -68,7 +67,6 @@
 
     .project-details__title {
         font-size: 26px;
-        line-height: 34px;
         margin-bottom: 12px;
     }
 
@@ -87,5 +85,30 @@
 
     .project-details__info {
         margin-bottom: 20px;
+    }
+
+       .quote-cta {
+        padding: 0 24px 72px 24px;
+    }
+
+    .quote-cta__box {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 24px;
+        padding: 40px 24px;
+    }
+
+    .quote-cta__title {
+        font-size: 34px;
+    }
+
+    .quote-cta__actions {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .button {
+        display: block;
+        text-align: center;
     }
 }

@@ -210,3 +210,71 @@ body {
 .project-details__link:hover {
     color: #2E1A6E;
 }
+
+.quote-cta {
+    padding: 0 100px 120px 100px;
+}
+
+.quote-cta__box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 48px;
+    background-color: #2E1A6E; 
+    border-radius: 4px;
+    padding: 64px 72px;
+}
+
+.quote-cta__eyebrow {
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #4DD4D8; 
+    margin-bottom: 16px;
+}
+
+.quote-cta__title {
+    font-size: 44px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-bottom: 16px;
+}
+
+.quote-cta__info {
+    font-size: 17px;
+    color: #DCDCDC; 
+}
+
+.quote-cta__actions {
+    display: flex;
+    gap: 16px;
+    flex-shrink: 0; /* les boutons ne rétrécissent pas */
+}
+
+.button {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 14px 24px;
+    border-radius: 4px;
+}
+
+.button--primary {
+    background-color: #03AAB0; 
+    color: #1E263A;            
+}
+
+.button--primary:hover {
+    background-color: #4DD4D8; 
+}
+
+.button--secondary {
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;
+    padding: 13px 24px; 
+}
+
+.button--secondary:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
