@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'IBM Plex Sans', sans-serif;
+    color: #1E263A;
+    background: linear-gradient(135deg, #E7E2F5 0%, #FFFFFF 50%, #CDEEEE 100%);
+    min-height: 100vh;
+}
+
+.legal-notice {
+    width: 100%;
+    padding: 72px 100px 120px 100px;
+}
+
+.legal-notice__header,
+.legal-notice__section {
+    width: 100%;
+}
+
+.legal-notice__header {
+    margin-bottom: 56px;
+}
+
+.legal-notice__title {
+    font-size: 56px;
+    line-height: 64px;
+    font-weight: 600;
+    color: #2E1A6E;
+    margin-bottom: 16px;
+}
+
+.legal-notice__website {
+    font-size: 11px;
+    line-height: 16px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #4B2F94;
+}
+
+.legal-notice__section {
+    border-top: 1px solid #2E1A6E;
+    padding-top: 20px;
+    margin-bottom: 48px;
+}
+
+.legal-notice__section-title {
+    font-size: 21px;
+    line-height: 28px;
+    font-weight: 600;
+    color: #2E1A6E;
+    margin-bottom: 16px;
+}
+
+.legal-notice__item {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 24px;
+    align-items: baseline;
+    padding: 14px 0;
+    border-bottom: 1px solid #E3E6EC;
+}
+
+.legal-notice__label {
+    font-size: 13px;
+    line-height: 18px;
+    font-weight: 600;
+    color: #2E1A6E;
+}
+
+.legal-notice__value {
+    font-size: 15px;
+    line-height: 24px;
+    color: #1E263A;
+}
+
+.legal-notice__paragraph {
+    font-size: 15px;
+    line-height: 24px;
+    color: #1E263A;
+}
+
+.legal-notice__link {
+    color: #4B2F94;
+    text-decoration: underline;
+    text-decoration-color: #03AAB0;
+    text-underline-offset: 4px;
+    overflow-wrap: anywhere;
+}
+
+.legal-notice__link:hover {
+    color: #2E1A6E;
+}
