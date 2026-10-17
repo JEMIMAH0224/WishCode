@@ -53,4 +53,26 @@
         align-self: stretch;
         text-align: center;
     }
+
+     .contact-info {
+        padding: 0 24px 72px 24px;
+    }
+
+    .contact-info__title {
+        font-size: 26px;
+        margin-bottom: 28px;
+    }
+
+    .contact-info__list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 28px 16px; 
+    }
+
+    .contact-info__item {
+        padding-top: 14px;
+    }
+
+    .contact-info__value {
+        font-size: 13px;
+    }
 }
