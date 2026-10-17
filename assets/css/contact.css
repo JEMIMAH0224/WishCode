@@ -198,3 +198,51 @@ body {
 .button--dark:hover {
     background-color: #4B2F94; 
 }
+
+.contact-info {
+    padding: 0 100px 120px 100px;
+}
+
+.contact-info__overline {
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #4B2F94; 
+    margin-bottom: 12px;
+}
+
+.contact-info__title {
+    font-size: 34px;
+    font-weight: 600;
+    color: #2E1A6E; 
+    margin-bottom: 40px;
+}
+
+.contact-info__list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    font-style: normal; /* <address> est en italique par défaut */
+}
+
+.contact-info__item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-top: 20px;
+    border-top: 2px solid #03AAB0; 
+}
+
+.contact-info__label {
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #4B2F94;
+}
+
+.contact-info__value {
+    font-size: 18px;
+    font-weight: 600;
+    color: #2E1A6E;
+    text-decoration: none;
+}
