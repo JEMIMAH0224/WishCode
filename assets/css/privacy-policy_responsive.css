@@ -1,0 +1,43 @@
+@media (max-width: 768px) {
+
+    .privacy-hero {
+        padding: 48px 24px; 
+    }
+
+    .privacy-hero__title {
+        font-size: 34px;
+    }
+
+    .privacy-hero__description {
+        font-size: 15px;
+    }
+
+
+    .privacy-policy {
+        padding: 0 24px;
+    }
+
+    .privacy-policy__section {
+        margin-bottom: 36px;
+    }
+
+    .privacy-policy__title {
+        font-size: 18px;
+    }
+
+
+    .privacy-policy__table {
+        overflow-x: auto; /* overflow-x: auto; the table will scroll horizontally if it is too wide to fit on the web */
+    }
+
+    .privacy-policy__row {
+        min-width: 600px; /* les lignes gardent 600px, donc les 4 colonnes restent lisibles */
+        gap: 16px;
+        padding: 14px 16px;
+    }
+
+
+    .privacy-policy__date {
+        margin-bottom: 48px;
+    }
+}
