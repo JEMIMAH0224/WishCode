@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'IBM Plex Sans', sans-serif;
+    color: #1E263A; 
+    background: linear-gradient(135deg, #E7E2F5 0%, #FFFFFF 50%, #CDEEEE 100%);
+    min-height: 100vh;
+}
+
+.contact-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 72px 100px 120px 100px;
+}
+
+.contact-hero__intro {
+    width: 502px;
+}
+
+.contact-hero__overline {
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #4B2F94; 
+    margin-bottom: 24px;
+}
+
+.contact-hero__title {
+    font-size: 56px;
+    font-weight: 600;
+    color: #2E1A6E; 
+    margin-bottom: 24px;
+}
+
+.contact-hero__accent {
+    text-decoration: underline;
+    text-decoration-color: #2E1A6E; 
+    text-decoration-thickness: 3px;
+}
+
+.contact-hero__description {
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+.contact-hero__promises {
+    border-top: 1px solid #2E1A6E; 
+}
+
+.contact-hero__promise {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #E3E6EC; 
+}
+
+.contact-hero__promise-label {
+    font-size: 13px;
+    color: #5C5C5C; 
+}
+
+.contact-hero__promise-value {
+    font-size: 13px;
+    font-weight: 600;
+    color: #2E1A6E;
+}

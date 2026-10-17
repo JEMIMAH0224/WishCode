@@ -1,0 +1,29 @@
+@media (max-width: 768px) {
+
+    .contact-hero {
+        flex-direction: column;
+        gap: 32px;
+        padding: 32px 24px 72px 24px;
+    }
+
+    .contact-hero__intro {
+        width: 100%;
+    }
+
+    .contact-hero__overline {
+        margin-bottom: 16px;
+    }
+
+    .contact-hero__title {
+        font-size: 44px;
+        margin-bottom: 16px;
+    }
+
+    .contact-hero__description {
+        margin-bottom: 24px;
+    }
+
+    .contact-hero__promise {
+        padding: 12px 0;
+    }
+}
