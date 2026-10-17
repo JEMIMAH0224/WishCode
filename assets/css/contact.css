@@ -21,10 +21,6 @@ body {
     padding: 72px 100px 120px 100px;
 }
 
-.contact-hero__intro {
-    width: 502px;
-}
-
 .contact-hero__overline {
     font-size: 11px;
     font-weight: 500;
@@ -72,4 +68,133 @@ body {
     font-size: 13px;
     font-weight: 600;
     color: #2E1A6E;
+}
+
+
+.contact-hero__form {
+    width: 600px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    background-color: rgba(255, 255, 255, 0.72);
+    border: 1px solid #E3E6EC; /* neutral 200 */
+    border-radius: 5px;
+    padding: 40px;
+}
+
+.contact-form__title {
+    font-size: 26px;
+    line-height: 34px;
+    font-weight: 600;
+    color: #2E1A6E;
+    margin-bottom: 6px;
+}
+
+.contact-form__hint {
+    font-size: 13px;
+    color: #5C5C5C; 
+}
+
+.contact-form__required {
+    color: #03AAB0; 
+}
+
+.contact-form__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.contact-form__field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contact-form__label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #2E1A6E;
+}
+
+.contact-form__input {
+    width: 100%;
+    height: 48px;
+    padding: 0 16px;
+    font-family: inherit; 
+    font-size: 15px;
+    color: #1E263A; 
+    background-color: #FFFFFF;
+    border: 1px solid #5C5C5C; 
+    border-radius: 4px;
+}
+
+.contact-form__input::placeholder {
+    color: #5C5C5C;
+}
+
+
+.contact-form__input--select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%232E1A6E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    padding-right: 44px; /* pour que le texte ne passe pas sous la flèche */
+    cursor: pointer;
+}
+
+.contact-form__input--textarea {
+    height: 140px;
+    padding: 12px 16px;
+}
+
+.contact-form__consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.contact-form__checkbox {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    margin-top: 1px;
+    accent-color: #2E1A6E; /* couleur de la case cochée */
+    cursor: pointer;
+}
+
+.contact-form__consent-label {
+    font-size: 13px;
+    color: #1E263A;
+}
+
+.contact-form__link {
+    color: #4B2F94;
+    text-decoration: underline;
+    text-decoration-color: #4B2F94;
+}
+
+.button {
+    display:block;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.button--dark {
+    background-color: #2E1A6E; 
+    color: #FFFFFF;
+    align-self: flex-start;
+
+}
+
+.button--dark:hover {
+    background-color: #4B2F94; 
 }

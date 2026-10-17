@@ -26,4 +26,31 @@
     .contact-hero__promise {
         padding: 12px 0;
     }
+
+     .contact-hero__form {
+        width: 100%;
+    }
+
+    .contact-form {
+        gap: 20px;
+        padding: 24px 20px;
+    }
+
+    .contact-form__title {
+        font-size: 21px;
+    }
+
+    .contact-form__row {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-form__input {
+        font-size: 16px;
+    }
+
+    .contact-form__submit {
+        align-self: stretch;
+        text-align: center;
+    }
 }

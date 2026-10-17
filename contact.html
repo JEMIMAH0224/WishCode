@@ -42,6 +42,86 @@
                 </div>
             </div>
 
+            <div class="contact-hero__form">
+
+                <form class="contact-form" action="#" method="post">
+
+                    <div class="contact-form__header">
+                        <h2 class="contact-form__title">Parlez-nous de votre projet</h2>
+                        <p class="contact-form__hint">Les champs marqués d’un <span class="contact-form__required" >*</span> sont obligatoires.</p>
+                    </div>
+
+                    <div class="contact-form__row">
+                        <div class="contact-form__field">
+                            <label class="contact-form__label" for="contact-name">Nom <span class="contact-form__required">*</span></label>
+                            <input class="contact-form__input" type="text" id="contact-name" name="nom" placeholder="Prénom Nom"  required>
+                        </div>
+
+                        <div class="contact-form__field">
+                            <label class="contact-form__label" for="contact-email">E-mail <span class="contact-form__required">*</span></label>
+                            <input class="contact-form__input" type="email" id="contact-email" name="email" placeholder="nom@marque.fr" required>
+                        </div>
+                    </div>
+
+                    <div class="contact-form__row">
+                        <div class="contact-form__field">
+                            <label class="contact-form__label" for="contact-phone">Téléphone (facultatif)</label>
+                            <input class="contact-form__input" type="tel" id="contact-phone" name="telephone" placeholder="06 00 00 00 00">
+                        </div>
+
+                        <div class="contact-form__field">
+                            <label class="contact-form__label" for="contact-request">Votre demande <span class="contact-form__required">*</span></label>
+                            <select class="contact-form__input contact-form__input--select" id="contact-request" name="demande" required>
+                                <option value="devis" selected>Demande de devis</option>
+                                <option value="question">Question</option>
+                                <option value="accompagnement">Accompagnement</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="contact-form__row">
+                        <div class="contact-form__field">
+                            <label class="contact-form__label" for="contact-type">Type de projet</label>
+                            <select class="contact-form__input contact-form__input--select" id="contact-type" name="type-projet">
+                                <option value="site-vitrine">Site vitrine</option>
+                                <option value="e-commerce">E-commerce</option>
+                                <option value="application">Application / logiciel</option>
+                                <option value="referencement">Référencement</option>
+                                <option value="accompagnement">Accompagnement web</option>
+                            </select>
+                        </div>
+
+                        <div class="contact-form__field">
+                            <label class="contact-form__label" for="contact-budget">Budget indicatif</label>
+                            <select class="contact-form__input contact-form__input--select" id="contact-budget" name="budget">
+                                <option value="a-definir">À définir</option>
+                                <option value="moins-2000">Moins de 2 000 €</option>
+                                <option value="2000-5000">2 000 – 5 000 €</option>
+                                <option value="plus-5000">Plus de 5 000 €</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="contact-form__field">
+                        <label class="contact-form__label" for="contact-message">Message <span class="contact-form__required">*</span></label>
+                        <textarea class="contact-form__input contact-form__input--textarea" id="contact-message" name="message"
+                                 rows="5" placeholder="Votre marque, vos objectifs, vos délais…" required></textarea>
+                    </div>
+
+                    <div class="contact-form__consent">
+                        <input class="contact-form__checkbox" type="checkbox" id="contact-consent" name="consentement" required>
+                        <label class="contact-form__consent-label" for="contact-consent">
+                            J’accepte que mes données soient utilisées pour traiter ma demande, conformément à la
+                            <a class="contact-form__link" href="confidentialite.html" target="_blank" rel="noopener">politique de confidentialité</a>.
+                        </label>
+                    </div>
+
+                    <button class="button button--dark contact-form__submit" type="submit">Envoyer ma demande →</button>
+
+                </form>
+
+            </div>
+
 
 
         </section>
