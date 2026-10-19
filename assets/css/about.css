@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    box-sizing: border-box;
+    overflow-x: hidden;
+
+    background: linear-gradient(
+        135.13deg,
+        #E7E2F5 0.76%,
+        #FFFFFF 49.85%,
+        #CDEEEE 98.94%
+    );
+
+    font-family: 'IBM Plex Sans', sans-serif;
+}
+
+/* Section 1 Banner */
+.about-banner {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: center;
+    column-gap: 80px;
+    padding: 80px 100px;
+    color: #1E263A;
+}
+
+.about-banner__container {
+    max-width: 900px;
+    margin-bottom: 0;
+}
+
+.about-banner__agency {
+    margin-bottom: 24px;
+    color: #2E1A6E;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.about-banner__title {
+    max-width: 850px;
+    margin-bottom: 24px;
+    color: #2E1A6E;
+    font-size: 64px;
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -2px;
+}
+
+.about-banner__title-underline {
+    text-decoration: underline;
+    text-decoration-color: #2E1A6E;
+    text-decoration-thickness: 4px;
+    text-underline-offset: 8px;
+}
+
+.about-banner__paragraph {
+    max-width: 650px;
+    color: #5C5C5C;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.about-banner__list {
+    padding-top: 0;
+    border-top: none;
+}
+
+.about-banner__list-items {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    border-bottom: 1px solid rgba(46, 26, 110, 0.2);
+}
+
+.about-banner__list-item {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    align-items: center;
+    gap: 24px;
+    padding: 24px 0;
+    border-top: 1px solid rgba(46, 26, 110, 0.2);
+}
+
+.about-banner__list-item:first-child {
+    border-top: 1px solid #2E1A6E;
+}
+
+.about-banner__list-title {
+    color: #5C5C5C;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.about-banner__list-description {
+    color: #2E1A6E;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.4;
+}
