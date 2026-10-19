@@ -1,4 +1,10 @@
+stages:
+  - test
+
 check:
-    script:
-        - pwd
-        - ls -al
+  stage: test
+  tags:
+    - pagelab
+  script:
+    - pwd
+    - ls -al
