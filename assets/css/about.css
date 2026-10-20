@@ -271,3 +271,102 @@ body {
     font-size: 16px;
     line-height: 1.7;
 }
+
+/* Section 4 — Our Team */
+.about-team {
+    padding: 20px 100px 80px;
+    color: #1E263A;
+}
+
+.about-team__container {
+    display: grid;
+    grid-template-columns: 35% 65%;
+    align-items: start;
+    gap: 0;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding-top: 24px;
+    border-top: 1px solid #2E1A6E;
+}
+
+.about-team__overline {
+    grid-column: 1;
+    grid-row: 1;
+    margin: 0;
+    color: #2E1A6E;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.about-team__title {
+    grid-column: 2;
+    grid-row: 1;
+    max-width: 800px;
+    margin: 0 0 48px;
+    color: #2E1A6E;
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.about-team__list {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+    margin: 24px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.about-team__item {
+    min-width: 0;
+}
+
+.about-team__image {
+    width: 100%;
+    height: 340px;
+    margin-bottom: 24px;
+    overflow: hidden;
+    border-radius: 4px;
+    background-color: #E7E2F5;
+}
+
+.about-team__image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-team__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.about-team__name {
+    margin-bottom: 8px;
+    color: #2E1A6E;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.about-team__role {
+    margin-bottom: 16px;
+    color: #03AAB0;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.about-team__description {
+    color: #5C5C5C;
+    font-size: 16px;
+    line-height: 1.7;
+}
