@@ -2,44 +2,39 @@ stages:
   - build
   - test
   - package
-  - build_image
+  - validate
   - deploy
 
 build:
-  stage:
-    - build
+  stage: build
   tags:
     - pagelab
   script:
     - echo "Build"
 
 test:
-  stage:
-    - test
+  stage: test
   tags:
     - pagelab
   script:
     - echo "Test"
 
 package:
-  stage:
-    - package
+  stage: package
   tags:
     - pagelab
   script:
     - echo "Package"
 
-build_image:
-  stage:
-    - build_image
+validate:
+  stage: validate
   tags:
     - pagelab
   script:
-    - echo "Build image"
+    - echo "Validate"
 
 deploy:
-  stage:
-    - deploy
+  stage: deploy
   tags:
     - pagelab
   script:
