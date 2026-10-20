@@ -8,7 +8,7 @@
 
 body {
     font-family: 'IBM Plex Sans', sans-serif;
-    color: #1E263A; 
+    color: #1E263A;
     background: linear-gradient(135deg, #E7E2F5 0%, #FFFFFF 50%, #CDEEEE 100%);
     min-height: 100vh;
 }
@@ -25,20 +25,20 @@ body {
     font-size: 11px;
     font-weight: 500;
     text-transform: uppercase;
-    color: #4B2F94; 
+    color: #4B2F94;
     margin-bottom: 24px;
 }
 
 .contact-hero__title {
     font-size: 56px;
     font-weight: 600;
-    color: #2E1A6E; 
+    color: #2E1A6E;
     margin-bottom: 24px;
 }
 
 .contact-hero__accent {
     text-decoration: underline;
-    text-decoration-color: #2E1A6E; 
+    text-decoration-color: #2E1A6E;
     text-decoration-thickness: 3px;
 }
 
@@ -48,7 +48,7 @@ body {
 }
 
 .contact-hero__promises {
-    border-top: 1px solid #2E1A6E; 
+    border-top: 1px solid #2E1A6E;
 }
 
 .contact-hero__promise {
@@ -56,12 +56,12 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 14px 0;
-    border-bottom: 1px solid #E3E6EC; 
+    border-bottom: 1px solid #E3E6EC;
 }
 
 .contact-hero__promise-label {
     font-size: 13px;
-    color: #5C5C5C; 
+    color: #5C5C5C;
 }
 
 .contact-hero__promise-value {
@@ -95,11 +95,11 @@ body {
 
 .contact-form__hint {
     font-size: 13px;
-    color: #5C5C5C; 
+    color: #5C5C5C;
 }
 
 .contact-form__required {
-    color: #03AAB0; 
+    color: #03AAB0;
 }
 
 .contact-form__row {
@@ -124,11 +124,11 @@ body {
     width: 100%;
     height: 48px;
     padding: 0 16px;
-    font-family: inherit; 
+    font-family: inherit;
     font-size: 15px;
-    color: #1E263A; 
+    color: #1E263A;
     background-color: #FFFFFF;
-    border: 1px solid #5C5C5C; 
+    border: 1px solid #5C5C5C;
     border-radius: 4px;
 }
 
@@ -189,14 +189,14 @@ body {
 }
 
 .button--dark {
-    background-color: #2E1A6E; 
+    background-color: #2E1A6E;
     color: #FFFFFF;
     align-self: flex-start;
 
 }
 
 .button--dark:hover {
-    background-color: #4B2F94; 
+    background-color: #4B2F94;
 }
 
 .contact-info {
@@ -207,14 +207,14 @@ body {
     font-size: 11px;
     font-weight: 500;
     text-transform: uppercase;
-    color: #4B2F94; 
+    color: #4B2F94;
     margin-bottom: 12px;
 }
 
 .contact-info__title {
     font-size: 34px;
     font-weight: 600;
-    color: #2E1A6E; 
+    color: #2E1A6E;
     margin-bottom: 40px;
 }
 
@@ -230,7 +230,7 @@ body {
     flex-direction: column;
     gap: 8px;
     padding-top: 20px;
-    border-top: 2px solid #03AAB0; 
+    border-top: 2px solid #03AAB0;
 }
 
 .contact-info__label {
@@ -245,4 +245,135 @@ body {
     font-weight: 600;
     color: #2E1A6E;
     text-decoration: none;
+}
+
+/* ==========================================================================
+   Thème Sombre — Page Contact (body.dark)
+   ========================================================================== */
+
+body.dark {
+    background: radial-gradient(54.93% 54.93% at 90.42% 100%, rgba(3, 170, 176, 0.35) 0%, rgba(3, 170, 176, 0) 69.71%),
+    linear-gradient(135.13deg, #2E1A6E 0.76%, #1E263A 59.29%, #1E263A 98.94%);
+    color: #E3E6EC;
+}
+
+body.dark .contact-hero__overline {
+    color: #4DD4D8; /* Viking */
+}
+
+body.dark .contact-hero__title {
+    color: #FFFFFF;
+}
+
+body.dark .contact-hero__accent {
+    text-decoration-color: #FFFFFF;
+}
+
+body.dark .contact-hero__description {
+    color: #E3E6EC; /* Athens Gray */
+}
+
+body.dark .contact-hero__promises {
+    border-top-color: #FFFFFF;
+}
+
+body.dark .contact-hero__promise {
+    border-bottom-color: rgba(255, 255, 255, 0.2);
+}
+
+body.dark .contact-hero__promise-label {
+    color: #DCDCDC; /* Alto */
+}
+
+body.dark .contact-hero__promise-value {
+    color: #FFFFFF;
+}
+
+body.dark .contact-form {
+    background-color: rgba(30, 38, 58, 0.62); /* Mirage 62% */
+    border-color: #5C5C5C; /* Scorpion */
+}
+
+body.dark .contact-form__title {
+    color: #FFFFFF;
+}
+
+body.dark .contact-form__hint {
+    color: #DCDCDC;
+}
+
+body.dark .contact-form__required {
+    color: #03AAB0; /* Bondi Blue */
+}
+
+body.dark .contact-form__label {
+    color: #FFFFFF;
+}
+
+body.dark .contact-form__input {
+    background-color: rgba(30, 38, 58, 0.7); /* Mirage 70% */
+    border-color: #DCDCDC;
+    color: #FFFFFF;
+}
+
+body.dark .contact-form__input::placeholder {
+    color: #DCDCDC;
+}
+
+body.dark .contact-form__input--select {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23FFFFFF' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    color: #DCDCDC;
+}
+
+body.dark .contact-form__checkbox {
+    background-color: rgba(30, 38, 58, 0.7);
+    border-color: #DCDCDC;
+    accent-color: #03AAB0;
+}
+
+body.dark .contact-form__consent-label {
+    color: #E3E6EC;
+}
+
+body.dark .contact-form__link {
+    color: #4DD4D8;
+    text-decoration-color: #4DD4D8;
+}
+
+body.dark .contact-form__link:hover {
+    color: #FFFFFF;
+}
+
+body.dark .button--dark {
+    background-color: #03AAB0; /* Bondi Blue */
+    color: #1E263A; /* Mirage */
+    border-radius: 4px;
+}
+
+body.dark .button--dark:hover {
+    background-color: #4DD4D8;
+}
+
+body.dark .contact-info__overline {
+    color: #4DD4D8;
+}
+
+body.dark .contact-info__title {
+    color: #FFFFFF;
+}
+
+body.dark .contact-info__item {
+    border-top-color: #4DD4D8;
+}
+
+body.dark .contact-info__label {
+    color: #4DD4D8;
+}
+
+body.dark .contact-info__value {
+    color: #FFFFFF;
+}
+
+body.dark .contact-info__note {
+    color: #DCDCDC;
 }
