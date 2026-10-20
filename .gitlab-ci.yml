@@ -6,7 +6,7 @@ stages:
   - deploy
 
 build:
-  stages:
+  stage:
     - build
   tags:
     - pagelab
@@ -14,7 +14,7 @@ build:
     - echo "Build"
 
 test:
-  stages:
+  stage:
     - test
   tags:
     - pagelab
@@ -22,7 +22,7 @@ test:
     - echo "Test"
 
 package:
-  stages:
+  stage:
     - package
   tags:
     - pagelab
@@ -30,7 +30,7 @@ package:
     - echo "Package"
 
 build_image:
-  stages:
+  stage:
     - build_image
   tags:
     - pagelab
@@ -38,7 +38,7 @@ build_image:
     - echo "Build image"
 
 deploy:
-  stages:
+  stage:
     - deploy
   tags:
     - pagelab
