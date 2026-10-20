@@ -168,3 +168,59 @@
         line-height: 1.7;
     }
 }
+
+@media (max-width: 768px) {
+    .about-team {
+
+        /* Section 4 — Our Team */
+        padding: 16px 24px 48px;
+    }
+
+    .about-team__container {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        padding-top: 24px;
+    }
+
+    .about-team__overline {
+        margin-bottom: 16px;
+        font-size: 14px;
+    }
+
+    .about-team__title {
+        max-width: none;
+        margin: 0 0 32px;
+        font-size: 36px;
+        line-height: 1.2;
+        letter-spacing: -1px;
+    }
+
+    .about-team__list {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 40px;
+        width: 100%;
+        margin-top: 0;
+    }
+
+    .about-team__image {
+        height: 320px;
+        margin-bottom: 20px;
+    }
+
+    .about-team__name {
+        margin-bottom: 8px;
+        font-size: 23px;
+    }
+
+    .about-team__role {
+        margin-bottom: 12px;
+        font-size: 12px;
+    }
+
+    .about-team__description {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+}
