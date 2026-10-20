@@ -1,26 +1,37 @@
 stages:
   - test
 
-check:
+build:
   stage: test
   tags:
     - pagelab
-  build:
-    script:
-      - echo "Test"
+  script:
+    - echo "build"
 
-  test:
-    script:
-      - echo "Test"
+test:
+  stage: test
+  tags:
+    - pagelab
+  script:
+    - echo "Test"
 
-  package:
-    script:
-      - echo "Test"
+package:
+  stage: test
+  tags:
+    - pagelab
+  script:
+    - echo "Test"
 
-  build image:
-    script:
-      - echo "Test"
+build image:
+  stage: test
+  tags:
+    - pagelab
+  script:
+    - echo "Test"
 
-  deploy:
-    script:
-      - echo "Test"
+deploy:
+  stage: test
+  tags:
+    - pagelab
+  script:
+    - echo "Test"
