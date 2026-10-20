@@ -364,3 +364,164 @@ body {
 .button--secondary:hover {
     background-color: rgba(255, 255, 255, 0.1);
 }
+
+/* ==========================================================================
+   Thème Sombre — Page Services (Figma Specs)
+   ========================================================================== */
+
+body.dark {
+    background: linear-gradient(135deg, #2E1A6E 0%, #1E263A 60%, #1E263A 100%);
+    color: #E3E6EC;
+}
+
+body.dark .eyebrow {
+    color: #4DD4D8; /* Viking */
+}
+
+body.dark .service-hero__title {
+    color: #FFFFFF; /* White */
+}
+
+body.dark .service-hero__accent {
+    text-decoration-color: #4DD4D8;
+}
+
+body.dark .service-hero__description {
+    color: #E3E6EC; /* Athens Gray */
+}
+
+body.dark .button {
+    background-color: #03AAB0; /* Bondi Blue */
+    color: #1E263A; /* Mirage */
+}
+
+body.dark .button:hover {
+    background-color: #4DD4D8;
+}
+
+body.dark .service-hero__subnav {
+    border-top-color: #5C5C5C; /* Scorpion */
+}
+
+body.dark .service-hero__nav-list a {
+    color: #E3E6EC; /* Athens Gray */
+}
+
+body.dark .service-hero__nav-list a:hover {
+    color: #4DD4D8;
+    text-decoration-color: #4DD4D8;
+}
+
+body.dark .service-detail__content {
+    border-top-color: #FFFFFF; /* Séparation blanche en haut de chaque salle */
+}
+
+body.dark .service-detail__title {
+    color: #FFFFFF; /* White */
+}
+
+body.dark .service-detail__description {
+    color: #DCDCDC; /* Alto */
+}
+
+body.dark .service-detail__tags li {
+    background-color: rgba(30, 38, 58, 0.62); /* Mirage 62% */
+    border-color: #5C5C5C; /* Scorpion */
+    color: #FFFFFF;
+}
+
+body.dark .text-link {
+    color: #4DD4D8; /* Viking */
+    text-decoration-color: #4DD4D8;
+}
+
+body.dark .text-link:hover {
+    color: #FFFFFF;
+}
+
+body.dark .service-offer {
+    border-bottom-color: #5C5C5C; /* Scorpion */
+}
+
+body.dark .service-offer:first-child {
+    border-top-color: #5C5C5C; /* Scorpion */
+}
+
+body.dark .service-offer__title {
+    color: #FFFFFF;
+}
+
+body.dark .service-offer__description {
+    color: #DCDCDC; /* Alto */
+}
+
+body.dark .service-offer__price {
+    color: #FFFFFF; /* White */
+}
+
+body.dark .technology-section__list {
+    border-top-color: #5C5C5C; /* Scorpion */
+    border-bottom-color: #5C5C5C; /* Scorpion */
+}
+
+body.dark .technology-section__list li {
+    color: #FFFFFF;
+}
+
+body.dark .working-methods__title {
+    color: #FFFFFF;
+}
+
+body.dark .method-card {
+    background-color: rgba(30, 38, 58, 0.62);
+    border: 1px solid #4DD4D8;
+    border-top-width: 2px;
+}
+
+body.dark .method-card > .eyebrow {
+    color: #4DD4D8; /* Viking */
+}
+
+body.dark .method-card__title {
+    color: #FFFFFF;
+}
+
+body.dark .method-card__description {
+    color: #DCDCDC; /* Alto */
+}
+
+hhbody.dark .quote-cta__box {
+    background-color: #2E1A6E; /* Meteorite */
+    border: 1px solid #4B2F94; /* Minsk */
+}
+
+body.dark .quote-cta__details > .eyebrow {
+    color: #4DD4D8; /* Viking */
+}
+
+body.dark .quote-cta__title {
+    color: #FFFFFF;
+}
+
+body.dark .quote-cta__info {
+    color: #DCDCDC; /* Alto */
+}
+
+body.dark .button--primary {
+    background-color: #03AAB0; /* Bondi Blue */
+    color: #1E263A; /* Mirage */
+}
+
+body.dark .button--primary:hover {
+    background-color: #4DD4D8;
+}
+
+body.dark .button--secondary {
+    background: transparent;
+    border-color: #FFFFFF;
+    color: #FFFFFF;
+}
+
+body.dark .button--secondary:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
