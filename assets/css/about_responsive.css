@@ -1,4 +1,3 @@
-
 @media (max-width: 768px) {
 
     /* Section 1 — Banner */
@@ -27,8 +26,6 @@
         line-height: 1.6;
     }
 
-    /* Liste des informations */
-
     .about-banner__list {
         width: 100%;
     }
@@ -48,6 +45,66 @@
     }
 
     .about-banner__list-description {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    
+    /* Section 2 — Our Story */
+    .about-our-story {
+        padding: 32px 24px 48px;
+    }
+
+    .about-our-story__container {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        padding-top: 24px;
+        border-top: 1px solid #2E1A6E;
+    }
+
+    .about-our-story__visual {
+        display: contents;
+    }
+
+    .about-our-story__overline {
+        order: 1;
+        margin-bottom: 16px;
+        font-size: 14px;
+    }
+
+    .about-our-story__content {
+        display: contents;
+    }
+
+    .about-our-story__title {
+        order: 2;
+        margin-bottom: 24px;
+        font-size: 36px;
+        line-height: 1.2;
+        letter-spacing: -1px;
+    }
+
+    .about-our-story__image {
+        order: 3;
+        width: 100%;
+        height: 280px;
+        margin-bottom: 24px;
+        border-radius: 4px;
+    }
+
+    .about-our-story__paragraph {
+        order: 4;
+        max-width: none;
+        margin-bottom: 24px;
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .about-our-story__link {
+        order: 5;
+        margin-top: 0;
         font-size: 16px;
     }
 }
