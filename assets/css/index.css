@@ -858,3 +858,222 @@ body {
 
     transition: background-color 0.3s ease;
 }
+
+
+/* ==========================================================================
+   Thème Sombre — Page d'Accueil
+   ========================================================================== */
+
+body.dark {
+    background: radial-gradient(54.93% 54.93% at 90.42% 100%, rgba(3, 170, 176, 0.35) 0%, rgba(3, 170, 176, 0) 69.71%),
+    linear-gradient(135.13deg, #2E1A6E 0.76%, #1E263A 59.29%, #1E263A 98.94%);
+    color: #E3E6EC;
+}
+
+body.dark .home-banner__agency {
+    color: #4DD4D8; /* Viking */
+}
+
+body.dark .home-banner__container h1 {
+    color: #FFFFFF;
+}
+
+body.dark .home-banner__slogan-underline::after {
+    background-color: #4DD4D8;
+}
+
+body.dark .home-banner__paragraph {
+    color: #E3E6EC; /* Athens Gray */
+}
+
+body.dark .home-banner__buttons-contact {
+    background: #03AAB0; /* Bondi Blue */
+}
+
+body.dark .home-banner__buttons-contact a {
+    color: #1E263A; /* Mirage */
+}
+
+body.dark .home-banner__buttons-project {
+    border-color: #FFFFFF;
+    background: transparent;
+}
+
+body.dark .home-banner__buttons-project a {
+    color: #FFFFFF;
+}
+
+body.dark .home-banner__list {
+    border-top-color: #5C5C5C; /* Scorpion */
+    color: #DCDCDC; /* Alto */
+}
+
+body.dark .home-banner__list li::marker {
+    color: #4DD4D8;
+}
+
+body.dark .home-concept__agency {
+    color: #4DD4D8;
+}
+
+body.dark .home-concept__title {
+    color: #FFFFFF;
+}
+
+body.dark .home-concept__paragraph {
+    color: #E3E6EC;
+}
+
+body.dark .home-concept__values-list li {
+    border-bottom-color: #5C5C5C;
+}
+
+body.dark .home-concept__values-list li:first-child {
+    border-top-color: #FFFFFF;
+}
+
+body.dark .home-concept__value-title {
+    color: #FFFFFF;
+}
+
+body.dark .home-concept__value-paragraph {
+    color: #DCDCDC;
+}
+
+body.dark .home-service__agency {
+    color: #4DD4D8;
+}
+
+body.dark .home-service__title h2 {
+    color: #FFFFFF;
+}
+
+body.dark .home-service__title a {
+    color: #4DD4D8;
+}
+
+body.dark .home-service__box {
+    background: rgba(30, 38, 58, 0.62); /* Mirage 62% */
+    border-color: #5C5C5C;
+}
+
+body.dark .home-service__box:hover {
+    border-color: #4DD4D8;
+    background: rgba(30, 38, 58, 0.88);
+}
+
+body.dark .home-service__number {
+    color: #4DD4D8;
+}
+
+body.dark .home-service__name {
+    color: #FFFFFF;
+}
+
+body.dark .home-service__description {
+    color: #DCDCDC;
+}
+
+body.dark .home-service__box-footer {
+    border-top-color: #5C5C5C;
+}
+
+body.dark .home-service__price {
+    color: #E3E6EC;
+}
+
+body.dark .home-service__link {
+    color: #4DD4D8;
+}
+
+body.dark .home-client__agency {
+    color: #4DD4D8;
+}
+
+body.dark .home-client__container > .home-client__title h2 {
+    color: #FFFFFF;
+}
+
+body.dark .home-client__list-items li {
+    border-left-color: #4DD4D8;
+}
+
+body.dark .home-client__list-items .home-client__title {
+    color: #FFFFFF;
+}
+
+body.dark .home-client__paragraph {
+    color: #DCDCDC;
+}
+
+body.dark .home-project__agency {
+    color: #4DD4D8;
+}
+
+body.dark .home-project__title h2 {
+    color: #FFFFFF;
+}
+
+body.dark .home-project__title a {
+    color: #4DD4D8;
+}
+
+body.dark .home-project__box,
+body.dark .home-project__smaller-box {
+    background: rgba(30, 38, 58, 0.62);
+    border-color: #5C5C5C;
+}
+
+body.dark .home-project__box:hover,
+body.dark .home-project__smaller-box:hover {
+    border-color: #4DD4D8;
+    background: rgba(30, 38, 58, 0.88);
+}
+
+body.dark .home-project__type {
+    color: #4DD4D8;
+}
+
+body.dark .home-project__name {
+    color: #FFFFFF;
+}
+
+body.dark .home-project__description {
+    color: #DCDCDC;
+}
+
+body.dark .home-project-idea__box {
+    background-color: #2E1A6E; /* Meteorite */
+    border: 1px solid #4B2F94; /* Minsk */
+}
+
+body.dark .home-project-idea__overline {
+    color: #4DD4D8;
+}
+
+body.dark .home-project-idea__title {
+    color: #FFFFFF;
+}
+
+body.dark .home-project-idea__info {
+    color: #DCDCDC;
+}
+
+body.dark .home-project-idea__btn-primary {
+    background-color: #03AAB0;
+    color: #1E263A;
+}
+
+body.dark .home-project-idea__btn-primary:hover {
+    background-color: #4DD4D8;
+}
+
+body.dark .home-project-idea__btn-secondary {
+    border-color: #FFFFFF;
+    background: transparent;
+    color: #FFFFFF;
+}
+
+body.dark .home-project-idea__btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
