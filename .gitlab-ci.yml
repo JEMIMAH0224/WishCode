@@ -5,6 +5,22 @@ check:
   stage: test
   tags:
     - pagelab
-  script:
-    - pwd
-    - ls -al
+  build:
+    script:
+      - echo "Test"
+
+  test:
+    script:
+      - echo "Test"
+
+  package:
+    script:
+      - echo "Test"
+
+  build image:
+    script:
+      - echo "Test"
+
+  deploy:
+    script:
+      - echo "Test"
