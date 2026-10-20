@@ -370,3 +370,85 @@ body {
     font-size: 16px;
     line-height: 1.7;
 }
+
+
+/* Section 5 — Our Working Manner */
+.about-working-manner {
+    padding: 20px 100px 80px;
+    color: #1E263A;
+}
+
+.about-working-manner__container {
+    display: grid;
+    grid-template-columns: 35% 65%;
+    align-items: start;
+    gap: 0;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding-top: 24px;
+}
+
+.about-working-manner__overline {
+    grid-column: 1;
+    grid-row: 1;
+    margin: 0;
+    color: #2E1A6E;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.about-working-manner__title {
+    grid-column: 2;
+    grid-row: 1;
+    max-width: 800px;
+    margin: 0 0 48px;
+    color: #2E1A6E;
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.about-working-manner__list {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin: 24px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.about-working-manner__item {
+    display: grid;
+    grid-template-columns: 35% 65%;
+    align-items: center;
+    gap: 0;
+    min-width: 0;
+    padding: 24px 0 24px 35%;
+    border-top: none;
+    border-bottom: 1px solid #D1D1D1;
+}
+
+.about-working-manner__item-title {
+    grid-column: 1;
+    margin: 0;
+    padding: 0;
+    color: #2E1A6E;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.3;
+    text-align: left;
+}
+
+.about-working-manner__item-description {
+    grid-column: 2;
+    margin: 0;
+    padding-left: 24px;
+    color: #5C5C5C;
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: left;
+}
