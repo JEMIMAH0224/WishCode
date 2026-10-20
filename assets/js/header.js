@@ -32,5 +32,18 @@ function initHeaderEvents() {
   }
 }
 
-
 initHeaderEvents();
+
+const headerElement = document.querySelector('.site-header');
+
+const fetchHeader = async () => {
+  try {
+    const response = await fetch('components/header.html'); // fetch the header content
+    const template = await response.text(); // get the text from the response
+    headerElement.innerHTML = template; // insert it into the header element
+  } catch (error) {
+    console.log(error);
+  }
+};
+
+fetchHeader(); // call to fetch header
