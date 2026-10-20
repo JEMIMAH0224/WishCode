@@ -105,3 +105,87 @@ body {
     font-weight: 600;
     line-height: 1.4;
 }
+
+
+/* Section 2 — Our Story */
+.about-our-story {
+    padding: 20px 100px 80px;
+    color: #1E263A;
+}
+
+.about-our-story__container {
+    display: grid;
+    grid-template-columns: 35% 65%;
+    align-items: start;
+    gap: 0;
+    max-width: 1440px;
+    margin: 0 auto;
+    border-top: 1px solid #2E1A6E;
+    padding-top: 30px;
+}
+
+.about-our-story__visual {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.about-our-story__overline {
+    color: #2E1A6E;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.about-our-story__image {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.about-our-story__image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-our-story__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 0;
+}
+
+.about-our-story__title {
+    max-width: 600px;
+    color: #2E1A6E;
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.about-our-story__paragraph {
+    max-width: 600px;
+    color: #5C5C5C;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.about-our-story__link {
+    display: inline-block;
+    margin-top: 8px;
+    color: #2E1A6E;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.about-our-story__link:hover {
+    color: #03AAB0;
+}
