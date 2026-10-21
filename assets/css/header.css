@@ -189,11 +189,6 @@ body.dark .header__theme-icon--sun {
     text-underline-offset: 0.375rem;
 }
 
-
-.header:not(.header--open) .header__theme-toggle {
-    display: none;
-}
-
 .header--open {
     align-items: flex-start;
 }
@@ -325,5 +320,27 @@ body.dark .header__theme-icon--sun {
         height: 0.125rem;
         background-color: var(--header-active);
         border-radius: 0.125rem;
+    }
+
+    .header--open {
+        align-items: center;
+    }
+
+    .header--open .header__logo-container {
+        order: initial;
+        align-self: initial;
+    }
+
+    .header--open .header__theme-toggle {
+        order: initial;
+        align-self: initial;
+    }
+
+    .header--open .header__nav {
+        order: initial;
+        width: auto;
+        margin-top: 0;
+        padding: 0;
+        border-top: none;
     }
 }
