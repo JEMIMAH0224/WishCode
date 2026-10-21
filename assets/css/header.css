@@ -253,7 +253,8 @@ body.dark .header__theme-icon--sun {
     }
 
     .header__logo-img {
-        height: 3.25rem;
+        height: 5.25rem;
+
     }
 
     .header__logo-img--mobile-light,
