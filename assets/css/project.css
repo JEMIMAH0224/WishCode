@@ -280,17 +280,16 @@ body {
 }
 
 /* ==========================================================================
-   Thème Sombre — Page Projets (body.dark)
+   Thème Sombre — Page Projets
    ========================================================================== */
 
-/* Background radial + dégradé linéaire global */
 body.dark {
     background: radial-gradient(54.93% 54.93% at 90.42% 100%, rgba(3, 170, 176, 0.35) 0%, rgba(3, 170, 176, 0) 69.71%),
     linear-gradient(135.13deg, #2E1A6E 0.76%, #1E263A 59.29%, #1E263A 98.94%);
     color: #E3E6EC;
+    min-height: 100vh;
 }
 
-/* 1. Hero Section */
 body.dark .projects-hero__overline {
     color: #4DD4D8; /* Viking */
 }
@@ -330,7 +329,6 @@ body.dark .projects-hero__filter-list li:first-child a {
     color: #1E263A; /* Mirage */
 }
 
-/* 2. Liste des projets */
 body.dark .project-details__image img {
     background-color: rgba(92, 92, 92, 0.38); /* Scorpion 38% */
 }
@@ -378,7 +376,6 @@ body.dark .project-details__link:hover {
     color: #FFFFFF;
 }
 
-/* 3. Section Devis / CTA (quote-cta) */
 body.dark .quote-cta__box {
     background-color: #2E1A6E; /* Meteorite */
     border: 1px solid #4B2F94; /* Minsk */
