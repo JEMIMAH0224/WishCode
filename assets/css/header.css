@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+
 .header {
     --header-bg: rgba(255, 255, 255, 0.92);
     --header-border: #E3E6EC;
@@ -8,10 +10,8 @@
     --header-btn-border: #E2E8F0;
     --header-btn-hover: #F8FAFC;
     --header-item-border: rgba(227, 230, 236, 0.6);
-    --header-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
     box-sizing: border-box;
-    font-family: var(--header-font);
 
     display: flex;
     flex-wrap: wrap;
