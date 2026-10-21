@@ -189,3 +189,339 @@ body {
 .about-our-story__link:hover {
     color: #03AAB0;
 }
+
+/* Section 3 — Our Concept */
+.about-our-concept {
+    padding: 20px 100px 80px;
+    color: #1E263A;
+}
+
+.about-our-concept__container {
+    display: grid;
+    grid-template-columns: 35% 65%;
+    align-items: start;
+    gap: 0;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding-top: 24px;
+    border-top: 1px solid #2E1A6E;
+}
+
+.about-our-concept__overline {
+    grid-column: 1;
+    grid-row: 1;
+    margin: 0;
+    color: #2E1A6E;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.about-our-concept__title {
+    grid-column: 2;
+    grid-row: 1;
+    max-width: 900px;
+    margin: 0 0 48px;
+    color: #2E1A6E;
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.about-our-concept__list {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+    margin-top: 24px;
+    padding: 0;
+    list-style: none;
+}
+
+.about-our-concept__item {
+    padding-top: 24px;
+    border-top: 1px solid #2E1A6E;
+}
+
+.about-our-concept__item:first-child {
+    border-top-color: #03AAB0;
+}
+
+.about-our-concept__item-overline {
+    margin-bottom: 16px;
+    color: #2E1A6E;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.about-our-concept__item-title {
+    margin-bottom: 16px;
+    color: #2E1A6E;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.about-our-concept__item-description {
+    color: #5C5C5C;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Section 4 — Our Team */
+.about-team {
+    padding: 20px 100px 80px;
+    color: #1E263A;
+}
+
+.about-team__container {
+    display: grid;
+    grid-template-columns: 35% 65%;
+    align-items: start;
+    gap: 0;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding-top: 24px;
+    border-top: 1px solid #2E1A6E;
+}
+
+.about-team__overline {
+    grid-column: 1;
+    grid-row: 1;
+    margin: 0;
+    color: #2E1A6E;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.about-team__title {
+    grid-column: 2;
+    grid-row: 1;
+    max-width: 800px;
+    margin: 0 0 48px;
+    color: #2E1A6E;
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.about-team__list {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+    margin: 24px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.about-team__item {
+    min-width: 0;
+}
+
+.about-team__image {
+    width: 100%;
+    height: 340px;
+    margin-bottom: 24px;
+    overflow: hidden;
+    border-radius: 4px;
+    background-color: #E7E2F5;
+}
+
+.about-team__image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-team__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.about-team__name {
+    margin-bottom: 8px;
+    color: #2E1A6E;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.about-team__role {
+    margin-bottom: 16px;
+    color: #03AAB0;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.about-team__description {
+    color: #5C5C5C;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/* Section 5 — Our Working Manner */
+.about-working-manner {
+    padding: 20px 100px 80px;
+    color: #1E263A;
+}
+
+.about-working-manner__container {
+    display: grid;
+    grid-template-columns: 35% 65%;
+    align-items: start;
+    gap: 0;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding-top: 24px;
+}
+
+.about-working-manner__overline {
+    grid-column: 1;
+    grid-row: 1;
+    margin: 0;
+    color: #2E1A6E;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.about-working-manner__title {
+    grid-column: 2;
+    grid-row: 1;
+    max-width: 800px;
+    margin: 0 0 48px;
+    color: #2E1A6E;
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.about-working-manner__list {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin: 24px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.about-working-manner__item {
+    display: grid;
+    grid-template-columns: 35% 65%;
+    align-items: center;
+    gap: 0;
+    min-width: 0;
+    padding: 24px 0 24px 35%;
+    border-top: none;
+    border-bottom: 1px solid #D1D1D1;
+}
+
+.about-working-manner__item-title {
+    grid-column: 1;
+    margin: 0;
+    padding: 0;
+    color: #2E1A6E;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.3;
+    text-align: left;
+}
+
+.about-working-manner__item-description {
+    grid-column: 2;
+    margin: 0;
+    padding-left: 24px;
+    color: #5C5C5C;
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: left;
+}
+
+/* Section — Project Idea */
+.about-project-idea {
+    width: 100%;
+    padding: 0 100px 120px;
+}
+
+.about-project-idea__box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 48px;
+    background-color: #2E1A6E;
+    border-radius: 4px;
+    padding: 64px 72px;
+}
+
+.about-project-idea__overline {
+    color: #4DD4D8;
+    margin-bottom: 16px;
+}
+
+.about-project-idea__title {
+    font-size: 44px;
+    line-height: 52px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-bottom: 16px;
+}
+
+.about-project-idea__info {
+    font-size: 17px;
+    line-height: 27px;
+    color: #DCDCDC;
+}
+
+.about-project-idea__buttons {
+    display: flex;
+    gap: 16px;
+    flex-shrink: 0;
+}
+
+.about-project-idea__btn-primary {
+    display: inline-block;
+    background-color: #03AAB0;
+    color: #1E263A;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 13px 24px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.about-project-idea__btn-primary:hover {
+    background-color: #4DD4D8;
+}
+
+.about-project-idea__btn-secondary {
+    display: inline-block;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 600;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 13px 24px;
+    border: 1px solid #FFFFFF;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.about-project-idea__btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
