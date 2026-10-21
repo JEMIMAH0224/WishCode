@@ -51,10 +51,26 @@ body.dark {
 }
 
 
-.footer-logo img {
-    display: block; /* enlève le petit espace sous l'image */
-    height: 70px;
+.footer__logo-link {
+    display: inline-flex;
+    text-decoration: none;
+}
+
+.footer__logo-img {
+    height: 2.125rem;
     width: auto;
+}
+
+.footer__logo-img--dark {
+    display: none;
+}
+
+body.dark .footer__logo-img--light {
+    display: none;
+}
+
+body.dark .footer__logo-img--dark {
+    display: block;
 }
 
 .footer-slogan {
