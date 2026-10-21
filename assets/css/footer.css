@@ -27,6 +27,11 @@ body.dark {
     font-family: "IBM Plex Sans", Arial, sans-serif;
 }
 
+body.dark footer img[src*="logos/icons/"] {
+    filter: invert(1);
+}
+
+
 /* Le conteneur : largeur max 1440px, centré, marges de 100px à gauche et à droite */
 .container,
 .footer-container-bottom {
