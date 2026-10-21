@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+
 /* Thème clair (par défaut) */
 :root {
     --footer-fond: #F6F8FB; /* Neutral 50  */
@@ -24,7 +26,6 @@ body.dark {
     border-top: 1px solid var(--footer-bordure);
     padding-top: 64px;
     padding-bottom: 32px;
-    font-family: "IBM Plex Sans", Arial, sans-serif;
 }
 
 body.dark footer img[src*="logos/icons/"] {
