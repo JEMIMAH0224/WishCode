@@ -31,9 +31,6 @@ function initHeaderEvents() {
     });
   }
 }
-
-initHeaderEvents();
-
 const headerElement = document.querySelector('.site-header');
 
 const fetchHeader = async () => {
@@ -46,4 +43,7 @@ const fetchHeader = async () => {
   }
 };
 
-fetchHeader(); // call to fetch header
+document.addEventListener('DOMContentLoaded', async () => {
+  await fetchHeader();
+  initHeaderEvents();
+});
