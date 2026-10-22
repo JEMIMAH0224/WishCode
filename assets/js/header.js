@@ -3,6 +3,10 @@ function initHeaderEvents() {
   const menuBtn = document.querySelector('#menu-toggle-btn');
   const themeBtn = document.querySelector('#theme-toggle-btn');
 
+  if (headerEl && document.body.classList.contains('dark')) {
+    headerEl.classList.add('header--dark');
+  }
+
   if (menuBtn && headerEl) {
     menuBtn.addEventListener('click', () => {
       const isOpen = headerEl.classList.toggle('header--open');
@@ -28,6 +32,8 @@ function initHeaderEvents() {
       const newThemeState = !isCurrentlyDark;
 
       setTheme(newThemeState);
+
+      localStorage.setItem('theme', newThemeState ? 'dark' : 'light');
     });
   }
 }
