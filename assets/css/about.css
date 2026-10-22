@@ -525,3 +525,207 @@ body {
 .about-project-idea__btn-secondary:hover {
     background-color: rgba(255, 255, 255, 0.1);
 }
+
+/* ==========================================================================
+   Thème Sombre 
+   ========================================================================== */
+
+body.dark {
+    background: radial-gradient(54.93% 54.93% at 90.42% 100%, rgba(3, 170, 176, 0.35) 0%, rgba(3, 170, 176, 0) 69.71%),
+    linear-gradient(135.13deg, #2E1A6E 0.76%, #1E263A 59.29%, #1E263A 98.94%);
+    color: #E3E6EC;
+    min-height: 100vh;
+}
+
+body.dark .about-banner {
+    color: #E3E6EC;
+}
+
+body.dark .about-banner__agency {
+    color: #4DD4D8; /* Viking */
+}
+
+body.dark .about-banner__title {
+    color: #FFFFFF;
+}
+
+body.dark .about-banner__title-underline {
+    text-decoration-color: #FFFFFF;
+}
+
+body.dark .about-banner__paragraph {
+    color: #E3E6EC; /* Athens Gray */
+}
+
+body.dark .about-banner__list-items {
+    border-bottom-color: rgba(255, 255, 255, 0.2);
+}
+
+body.dark .about-banner__list-item {
+    border-top-color: rgba(255, 255, 255, 0.2);
+}
+
+body.dark .about-banner__list-item:first-child {
+    border-top-color: #FFFFFF;
+}
+
+body.dark .about-banner__list-title {
+    color: #DCDCDC; /* Alto */
+}
+
+body.dark .about-banner__list-description {
+    color: #FFFFFF;
+}
+
+/* 2. Notre Histoire */
+body.dark .about-our-story {
+    color: #E3E6EC;
+}
+
+body.dark .about-our-story__container {
+    border-top-color: #FFFFFF;
+}
+
+body.dark .about-our-story__overline {
+    color: #4DD4D8; /* Viking */
+}
+
+body.dark .about-our-story__image {
+    background-color: rgba(92, 92, 92, 0.38); /* Scorpion 38% */
+}
+
+body.dark .about-our-story__title {
+    color: #FFFFFF;
+}
+
+body.dark .about-our-story__paragraph {
+    color: #E3E6EC;
+}
+
+body.dark .about-our-story__link {
+    color: #4DD4D8;
+    text-decoration-color: #4DD4D8;
+}
+
+body.dark .about-our-story__link:hover {
+    color: #FFFFFF;
+}
+
+body.dark .about-our-concept__container {
+    border-top-color: #FFFFFF;
+}
+
+body.dark .about-our-concept__overline {
+    color: #4DD4D8;
+}
+
+body.dark .about-our-concept__title {
+    color: #FFFFFF;
+}
+
+body.dark .about-our-concept__item {
+    border-top: 1px solid #FFFFFF;
+}
+
+body.dark .about-our-concept__item:first-child {
+    border-top: 2px solid #4DD4D8;
+}
+
+body.dark .about-our-concept__item-overline {
+    color: #4DD4D8;
+}
+
+body.dark .about-our-concept__item-title {
+    color: #FFFFFF;
+}
+
+body.dark .about-our-concept__item-description {
+    color: #DCDCDC;
+}
+
+body.dark .about-team__container {
+    border-top-color: #FFFFFF;
+}
+
+body.dark .about-team__overline {
+    color: #4DD4D8;
+}
+
+body.dark .about-team__title {
+    color: #FFFFFF;
+}
+
+body.dark .about-team__image {
+    background-color: rgba(92, 92, 92, 0.38);
+}
+
+body.dark .about-team__name {
+    color: #FFFFFF;
+}
+
+body.dark .about-team__role {
+    color: #4DD4D8;
+}
+
+body.dark .about-team__description {
+    color: #DCDCDC;
+}
+
+body.dark .about-working-manner__container {
+    border-top: 1px solid #FFFFFF;
+}
+
+body.dark .about-working-manner__overline {
+    color: #4DD4D8;
+}
+
+body.dark .about-working-manner__title {
+    color: #FFFFFF;
+}
+
+body.dark .about-working-manner__item {
+    border-bottom-color: rgba(255, 255, 255, 0.2);
+}
+
+body.dark .about-working-manner__item-title {
+    color: #FFFFFF;
+}
+
+body.dark .about-working-manner__item-description {
+    color: #E3E6EC;
+}
+
+body.dark .about-project-idea__box {
+    background-color: #2E1A6E; /* Meteorite */
+    border: 1px solid #4B2F94; /* Minsk */
+}
+
+body.dark .about-project-idea__overline {
+    color: #4DD4D8;
+}
+
+body.dark .about-project-idea__title {
+    color: #FFFFFF;
+}
+
+body.dark .about-project-idea__info {
+    color: #DCDCDC;
+}
+
+body.dark .about-project-idea__btn-primary {
+    background-color: #03AAB0; /* Bondi Blue */
+    color: #1E263A; /* Mirage */
+}
+
+body.dark .about-project-idea__btn-primary:hover {
+    background-color: #4DD4D8;
+}
+
+body.dark .about-project-idea__btn-secondary {
+    border-color: #FFFFFF;
+    color: #FFFFFF;
+}
+
+body.dark .about-project-idea__btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
