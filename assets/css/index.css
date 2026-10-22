@@ -11,10 +11,10 @@ body {
     overflow-x: hidden;
 
     background: linear-gradient(
-        135.13deg,
-        #E7E2F5 0.76%,
-        #FFFFFF 49.85%,
-        #CDEEEE 98.94%
+            135.13deg,
+            #E7E2F5 0.76%,
+            #FFFFFF 49.85%,
+            #CDEEEE 98.94%
     );
 
     font-family: 'IBM Plex Sans', sans-serif;
@@ -389,10 +389,9 @@ body {
 
     background: rgba(255, 255, 255, 0.45);
 
-    transition:
-        border-color 0.3s ease,
-        transform 0.3s ease,
-        background-color 0.3s ease;
+    transition: border-color 0.3s ease,
+    transform 0.3s ease,
+    background-color 0.3s ease;
 }
 
 .home-service__box:hover {
@@ -674,10 +673,9 @@ body {
     border-radius: 4px;
     background-color: rgba(255, 255, 255, 0.45);
 
-    transition:
-        border-color 0.3s ease,
-        transform 0.3s ease,
-        background-color 0.3s ease;
+    transition: border-color 0.3s ease,
+    transform 0.3s ease,
+    background-color 0.3s ease;
 }
 
 .home-project__smaller-box {
@@ -697,10 +695,9 @@ body {
     border-radius: 4px;
     background-color: rgba(255, 255, 255, 0.45);
 
-    transition:
-        border-color 0.3s ease,
-        transform 0.3s ease,
-        background-color 0.3s ease;
+    transition: border-color 0.3s ease,
+    transform 0.3s ease,
+    background-color 0.3s ease;
 }
 
 .home-project__box:hover,
@@ -861,8 +858,9 @@ body {
 
 
 /* ==========================================================================
-   Thème Sombre — Page d'Accueil
-   ========================================================================== */
+   Thème Sombre
+   ==========================================================================
+*/
 
 body.dark {
     background: radial-gradient(54.93% 54.93% at 90.42% 100%, rgba(3, 170, 176, 0.35) 0%, rgba(3, 170, 176, 0) 69.71%),

@@ -101,7 +101,7 @@ body {
     font-weight: 500;
     text-transform: uppercase;
     color: #4B2F94;
-    padding-top: 2px; 
+    padding-top: 2px;
 }
 
 .framework__value {
@@ -121,7 +121,7 @@ body {
     padding: 24px;
     background-color: #FFFFFF;
     border: 1px solid #E3E6EC;
-    border-top: 3px solid #03AAB0; 
+    border-top: 3px solid #03AAB0;
     border-radius: 8px;
 }
 
@@ -174,4 +174,86 @@ body {
 .framework__keyword {
     font-weight: 600;
     color: #2E1A6E;
+}
+
+/* ==========================================================================
+   Thème Sombre
+   ========================================================================== */
+
+body.dark {
+    background: radial-gradient(54.93% 54.93% at 90.42% 100%, rgba(3, 170, 176, 0.35) 0%, rgba(3, 170, 176, 0) 69.71%),
+    linear-gradient(135.13deg, #2E1A6E 0.76%, #1E263A 59.29%, #1E263A 98.94%);
+    color: #E3E6EC;
+    min-height: 100vh;
+}
+
+body.dark .framework-hero__overline {
+    color: #4DD4D8; /* Viking */
+}
+
+body.dark .framework-hero__title {
+    color: #FFFFFF;
+}
+
+body.dark .framework-hero__accent {
+    text-decoration-color: #FFFFFF;
+}
+
+body.dark .framework-hero__description {
+    color: #DCDCDC; /* Alto */
+}
+
+body.dark .framework__title {
+    color: #FFFFFF;
+}
+
+body.dark .framework__text {
+    color: #E3E6EC;
+}
+
+body.dark .framework__details {
+    border-color: #5C5C5C; /* Scorpion */
+    background-color: transparent;
+}
+
+body.dark .framework__detail {
+    border-bottom-color: rgba(255, 255, 255, 0.15);
+}
+
+body.dark .framework__detail:nth-child(odd) {
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+body.dark .framework__label {
+    color: #4DD4D8;
+}
+
+body.dark .framework__value {
+    color: #E3E6EC;
+}
+
+body.dark .framework__card {
+    background-color: rgba(30, 38, 58, 0.62); /* Mirage 62% */
+    border: 1px solid #5C5C5C;
+    border-top: 3px solid #03AAB0;
+}
+
+body.dark .framework__card-title {
+    color: #FFFFFF;
+}
+
+body.dark .framework__card-text {
+    color: #DCDCDC;
+}
+
+body.dark .framework__item {
+    color: #E3E6EC;
+}
+
+body.dark .framework__item::before {
+    background-color: #03AAB0;
+}
+
+body.dark .framework__keyword {
+    color: #4DD4D8;
 }
