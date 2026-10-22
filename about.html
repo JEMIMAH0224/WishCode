@@ -4,6 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About</title>
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+
+                document.addEventListener('DOMContentLoaded', () => document.body.classList.add('dark'));
+            }
+        })();
+    </script>
     <link rel="stylesheet" href="assets/css/about.css">
     <link rel="stylesheet" href="assets/css/about_responsive.css">
     <link rel="stylesheet" href="assets/css/footer.css">
@@ -21,7 +31,7 @@
         <div class="about-banner__container">
 
             <p class="about-banner__agency"><strong>À propos</strong></p>
-            <h1 class="about-banner__title">Trois associés, une même 
+            <h1 class="about-banner__title">Trois associés, une même
                 <span class="about-banner__title-underline">exigence.</span></h1>
             <p class="about-banner__paragraph">Une agence web et de communication fondée à La Rochelle, au service de la
                 mode, du luxe et de la création.</p>
