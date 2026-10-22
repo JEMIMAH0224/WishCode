@@ -12,6 +12,7 @@
 
     <script src="assets/js/header.js" defer></script>
     <script src="assets/js/footer.js" defer></script>
+    <script src="assets/js/contact.js" defer></script>
 
 </head>
 <body>
@@ -50,7 +51,7 @@
 
             <div class="contact-hero__form">
 
-                <form class="contact-form" action="https://formspree.io/f/xwlvdboz" method="POST">
+                <form class="contact-form" action="#" method="POST">
 
                     <div class="contact-form__header">
                         <h2 class="contact-form__title">Parlez-nous de votre projet</h2>
@@ -61,18 +62,21 @@
                         <div class="contact-form__field">
                             <label class="contact-form__label" for="contact-name">Nom <span class="contact-form__required">*</span></label>
                             <input class="contact-form__input" type="text" id="contact-name" name="nom" placeholder="Prénom Nom"  required>
+                            <p class="contact-form__error" id="contact-consent-error"></p>
                         </div>
 
                         <div class="contact-form__field">
                             <label class="contact-form__label" for="contact-email">E-mail <span class="contact-form__required">*</span></label>
                             <input class="contact-form__input" type="email" id="contact-email" name="email" placeholder="nom@marque.fr" required>
+                            <p class="contact-form__error" id="contact-consent-error"></p>
                         </div>
                     </div>
 
                     <div class="contact-form__row">
                         <div class="contact-form__field">
-                            <label class="contact-form__label" for="contact-phone">Téléphone (facultatif)</label>
+                            <label class="contact-form__label" for="contact-phone">Téléphone</label>
                             <input class="contact-form__input" type="tel" id="contact-phone" name="telephone" placeholder="06 00 00 00 00">
+                            <p class="contact-form__error" id="contact-consent-error"></p>
                         </div>
 
                         <div class="contact-form__field">
@@ -112,6 +116,7 @@
                         <label class="contact-form__label" for="contact-message">Message <span class="contact-form__required">*</span></label>
                         <textarea class="contact-form__input contact-form__input--textarea" id="contact-message" name="message"
                                  rows="5" placeholder="Votre marque, vos objectifs, vos délais…" required></textarea>
+                        <p class="contact-form__error" id="contact-consent-error"></p>
                     </div>
 
                     <div class="contact-form__consent">
@@ -121,6 +126,7 @@
                             <a class="contact-form__link" href="confidentialite.html" target="_blank" rel="noopener">politique de confidentialité</a>.
                         </label>
                     </div>
+                    <p class="contact-form__error" id="contact-consent-error"></p>
 
                     <button class="button button--dark contact-form__submit" type="submit">Envoyer ma demande →</button>
 
