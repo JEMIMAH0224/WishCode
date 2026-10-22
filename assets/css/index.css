@@ -7,15 +7,14 @@
 }
 
 body {
-    box-sizing: border-box;
-    overflow-x: hidden;
-
     background: linear-gradient(
             135.13deg,
             #E7E2F5 0.76%,
             #FFFFFF 49.85%,
             #CDEEEE 98.94%
     );
+
+    min-height: 100vh;
 
     font-family: 'IBM Plex Sans', sans-serif;
 }
@@ -29,7 +28,7 @@ body {
 
     width: 100%;
     margin: 0;
-    padding: 80px 100px 20px;
+    padding: 25px 100px 20px;
 
     overflow: hidden;
 }
@@ -48,7 +47,6 @@ body {
 
     font-weight: 500;
     font-size: 11px;
-    line-height: 16px;
     letter-spacing: 0.88px;
     text-transform: uppercase;
 
@@ -62,7 +60,6 @@ body {
 
     font-weight: 600;
     font-size: 56px;
-    line-height: 64px;
 
     color: #2E1A6E;
 }
@@ -91,7 +88,6 @@ body {
     margin: 0;
 
     font-size: 16px;
-    line-height: 24px;
 
     color: #1E263A;
 }
@@ -193,7 +189,7 @@ body {
 
     width: 100%;
     margin: 0;
-    padding: 20px 100px 80px;
+    padding: 20px 100px 60px;
 
     overflow: hidden;
 }
@@ -212,7 +208,6 @@ body {
 
     font-weight: 500;
     font-size: 11px;
-    line-height: 16px;
     letter-spacing: 0.88px;
     text-transform: uppercase;
 
@@ -226,7 +221,6 @@ body {
 
     font-weight: 600;
     font-size: 48px;
-    line-height: 56px;
 
     color: #2E1A6E;
 }
@@ -237,7 +231,6 @@ body {
     margin: 0;
 
     font-size: 16px;
-    line-height: 24px;
 
     color: #1E263A;
 }
@@ -285,7 +278,6 @@ body {
 
     font-weight: 600;
     font-size: 22px;
-    line-height: 28px;
 
     color: #2E1A6E;
 }
@@ -294,7 +286,6 @@ body {
     margin: 0;
 
     font-size: 14px;
-    line-height: 22px;
 
     color: #5C5C5C;
 }
@@ -304,7 +295,7 @@ body {
 .home-service {
     width: 100%;
     margin: 0;
-    padding: 80px 100px;
+    padding: 60px 100px;
     overflow: hidden;
 }
 
@@ -322,7 +313,6 @@ body {
 
     font-weight: 500;
     font-size: 11px;
-    line-height: 16px;
     letter-spacing: 0.88px;
     text-transform: uppercase;
 
@@ -345,7 +335,6 @@ body {
 
     font-weight: 600;
     font-size: 48px;
-    line-height: 56px;
     white-space: nowrap;
 
     color: #2E1A6E;
@@ -356,7 +345,6 @@ body {
 
     font-size: 18px;
     font-weight: 600;
-    line-height: 22px;
 
     color: #2E1A6E;
     text-decoration: none;
@@ -414,7 +402,6 @@ body {
 
     font-weight: 600;
     font-size: 25px;
-    line-height: 26px;
     letter-spacing: 1px;
 
     color: #4B2F94;
@@ -499,7 +486,7 @@ body {
 .home-client {
     width: 100%;
     margin: 0;
-    padding: 80px 100px;
+    padding: 60px 100px;
     overflow: hidden;
 }
 
@@ -591,7 +578,7 @@ body {
 .home-project {
     width: 100%;
     margin: 0;
-    padding: 80px 100px;
+    padding: 60px 100px;
     overflow: hidden;
 }
 
@@ -758,7 +745,7 @@ body {
 /* Section 6 Projet idée */
 .home-project-idea {
     width: 100%;
-    padding: 0 100px 120px;
+    padding: 0 100px 80px;
 }
 
 .home-project-idea__box {
