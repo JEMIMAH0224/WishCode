@@ -75,4 +75,20 @@
     .contact-info__value {
         font-size: 13px;
     }
+
+    /* boîte du message plus compacte */
+    .contact-form__status {
+        padding: 20px;
+        gap: 8px;
+    }
+
+    .contact-form__status-title {
+        font-size: 18px;
+        line-height: 26px;
+    }
+
+    .contact-form__status-text {
+        font-size: 13px;
+        line-height: 20px;
+    }
 }
