@@ -143,15 +143,26 @@ $body .= "consentement: " . $consent . "\r\n";
             <div class="contact-hero__form">
             <?php if ($message_sent): ?>
 
-                <h3>Votre message a été envoyé.</h3>
+                <div class="contact-form__status contact-form__status--success" role="status">
+                    <h2 class="contact-form__status-title">Votre message a été envoyé.</h2>
+                    <p class="contact-form__status-text">Merci ! Nous vous répondons sous 48&nbsp;h.</p>
+                </div>
 
             <?php elseif ($message_error): ?>
 
-                <p>Échec de l'envoi de l'e-mail. Vérifiez la configuration du serveur.</p>
+                <div class="contact-form__status contact-form__status--error" role="alert">
+                    <h2 class="contact-form__status-title">Échec de l’envoi.</h2>
+                    <p class="contact-form__status-text">Votre message n’a pas pu être envoyé. Réessayez ou écrivez-nous à contact.wishcode@gmail.com.</p>
+                    <a class="contact-form__link" href="contact.php">Revenir au formulaire</a>
+                </div>
 
             <?php elseif ($form_error): ?>
 
-                 <p>Veuillez vérifier les informations saisies et réessayer.</p>
+                <div class="contact-form__status contact-form__status--error" role="alert">
+                    <h2 class="contact-form__status-title">Formulaire incomplet.</h2>
+                    <p class="contact-form__status-text">Veuillez vérifier les informations saisies et réessayer.</p>
+                    <a class="contact-form__link" href="contact.php">Revenir au formulaire</a>
+                </div>
 
             <?php else: ?>
 

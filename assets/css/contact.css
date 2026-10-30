@@ -272,3 +272,49 @@ body {
     outline: 2px solid #D64545;
     outline-offset: 2px;
 }
+
+
+
+/* la boîte du message */
+.contact-form__status {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 32px;
+    border-radius: 8px;
+    border-left: 4px solid; /* la couleur vient du modificateur */
+}
+
+/* envoi réussi : vert */
+.contact-form__status--success {
+    background-color: #E8F6EE;
+    border-left-color: #1F9D55; /* success de la charte */
+}
+
+/* erreur : rouge */
+.contact-form__status--error {
+    background-color: #FBECEC;
+    border-left-color: #D64545; /* error de la charte */
+}
+
+/* titre du message */
+.contact-form__status-title {
+    font-size: 21px;
+    font-weight: 600;
+    color: #2E1A6E; 
+}
+
+/* le titre prend la couleur du message */
+.contact-form__status--success .contact-form__status-title {
+    color: #1F9D55;
+}
+
+.contact-form__status--error .contact-form__status-title {
+    color: #D64545;
+}
+
+/* texte du message */
+.contact-form__status-text {
+    font-size: 15px;
+    color: #1E263A; 
+}
