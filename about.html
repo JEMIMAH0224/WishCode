@@ -4,6 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About</title>
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+
+                document.addEventListener('DOMContentLoaded', () => document.body.classList.add('dark'));
+            }
+        })();
+    </script>
     <link rel="stylesheet" href="assets/css/about.css">
     <link rel="stylesheet" href="assets/css/about_responsive.css">
     <link rel="stylesheet" href="assets/css/footer.css">
@@ -21,7 +31,7 @@
         <div class="about-banner__container">
 
             <p class="about-banner__agency"><strong>À propos</strong></p>
-            <h1 class="about-banner__title">Trois associés, une même 
+            <h1 class="about-banner__title">Trois associés, une même
                 <span class="about-banner__title-underline">exigence.</span></h1>
             <p class="about-banner__paragraph">Une agence web et de communication fondée à La Rochelle, au service de la
                 mode, du luxe et de la création.</p>
@@ -125,6 +135,122 @@
                 </li>
             </ul>
 
+        </div>
+    </section>
+
+    <section class="about-team">
+        <div class="about-team__container">
+
+            <p class="about-team__overline">
+                <strong>4.3 — L’équipe</strong>
+            </p>
+
+            <h2 class="about-team__title">
+                Les fondateurs
+            </h2>
+
+            <ul class="about-team__list">
+
+                <li class="about-team__item">
+                    <div class="about-team__image">
+                        <img src="assets/images/team-member-1.jpg" alt="Portrait du premier membre de WishCode">
+                    </div>
+
+                    <div class="about-team__content">
+                        <h3 class="about-team__name">Cristiano</h3>
+                        <p class="about-team__role">Président · Product Owner</p>
+                        <p class="about-team__description">
+                            Représentation, vision produit et relation client.
+                        </p>
+                    </div>
+                </li>
+
+                <li class="about-team__item">
+                    <div class="about-team__image">
+                        <img src="assets/images/team-member-2.jpg" alt="Portrait du deuxième membre de WishCode">
+                    </div>
+
+                    <div class="about-team__content">
+                        <h3 class="about-team__name">Ethan</h3>
+                        <p class="about-team__role">Scrum Master · Opérations</p>
+                        <p class="about-team__description">
+                            Méthode agile, organisation et suivi des projets.
+                        </p>
+                    </div>
+                </li>
+
+                <li class="about-team__item">
+                    <div class="about-team__image">
+                        <img src="assets/images/team-member-3.jpg" alt="Portrait du troisième membre de WishCode">
+                    </div>
+
+                    <div class="about-team__content">
+                        <h3 class="about-team__name">Jemimah</h3>
+                        <p class="about-team__role">CTO · Lead Dev · GitMaster</p>
+                        <p class="about-team__description">
+                            Architecture technique et qualité du code.
+                        </p>
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+    </section>
+
+    <section class="about-working-manner">
+        <div class="about-working-manner__container">
+
+            <p class="about-working-manner__overline"><strong>4.4 — Méthode</strong></p>
+
+            <h2 class="about-working-manner__title">
+                Notre façon de travailler
+            </h2>
+
+            <ul class="about-working-manner__list">
+
+                <li class="about-working-manner__item">
+                    <h3 class="about-working-manner__item-title">Méthodoligie</h3>
+                    <p class="about-working-manner__item-description">
+                        Scrum : sprints, daily, sprint review et rétrospective.
+                    </p>
+                </li>
+
+                <li class="about-working-manner__item">
+                    <h3 class="about-working-manner__item-title">Qualité</h3>
+                    <p class="about-working-manner__item-description">
+                        Definition of Ready et Definition of Done pour chaque livrable.
+                    </p>
+                </li>
+
+                <li class="about-working-manner__item">
+                    <h3 class="about-working-manner__item-title">Communication</h3>
+                    <p class="about-working-manner__item-description">
+                        Réunions, Discord et échanges réguliers avec vous.
+                    </p>
+                </li>
+
+            </ul>
+        </div>
+    </section>
+
+    <section class="about-project-idea">
+        <div class="about-project-idea__box">
+            <div class="about-project-idea__details">
+                <p class="about-project-idea__overline">Rencontrons-nous</p>
+                <h3 class="about-project-idea__title">Faisons connaissance.</h3>
+                <p class="about-project-idea__info">
+                    Racontez-nous votre marque : nous vous répondons sous 48 h.
+                </p>
+            </div>
+
+            <div class="about-project-idea__buttons">
+                <a class="about-project-idea__btn-primary" href="contact.html">
+                    Nous contacter →
+                </a>
+                <a class="about-project-idea__btn-secondary" href="project.html">
+                    Nos services
+                </a>
+            </div>
         </div>
     </section>
     </main>

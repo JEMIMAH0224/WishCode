@@ -3,6 +3,10 @@ function initHeaderEvents() {
   const menuBtn = document.querySelector('#menu-toggle-btn');
   const themeBtn = document.querySelector('#theme-toggle-btn');
 
+  if (headerEl && document.body.classList.contains('dark')) {
+    headerEl.classList.add('header--dark');
+  }
+
   if (menuBtn && headerEl) {
     menuBtn.addEventListener('click', () => {
       const isOpen = headerEl.classList.toggle('header--open');
@@ -28,22 +32,23 @@ function initHeaderEvents() {
       const newThemeState = !isCurrentlyDark;
 
       setTheme(newThemeState);
+
+      localStorage.setItem('theme', newThemeState ? 'dark' : 'light');
     });
   }
 }
-
-initHeaderEvents();
-
 const headerElement = document.querySelector('.site-header');
 
 const fetchHeader = async () => {
   try {
     const response = await fetch('components/header.html'); // fetch the header content
-    const template = await response.text(); // get the text from the response
-    headerElement.innerHTML = template; // insert it into the header element
+    headerElement.innerHTML = await response.text(); // insert it into the header element
   } catch (error) {
     console.log(error);
   }
 };
 
-fetchHeader(); // call to fetch header
+document.addEventListener('DOMContentLoaded', async () => {
+  await fetchHeader();
+  initHeaderEvents();
+});

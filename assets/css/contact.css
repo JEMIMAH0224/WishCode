@@ -8,7 +8,7 @@
 
 body {
     font-family: 'IBM Plex Sans', sans-serif;
-    color: #1E263A; 
+    color: #1E263A;
     background: linear-gradient(135deg, #E7E2F5 0%, #FFFFFF 50%, #CDEEEE 100%);
     min-height: 100vh;
 }
@@ -25,20 +25,20 @@ body {
     font-size: 11px;
     font-weight: 500;
     text-transform: uppercase;
-    color: #4B2F94; 
+    color: #4B2F94;
     margin-bottom: 24px;
 }
 
 .contact-hero__title {
     font-size: 56px;
     font-weight: 600;
-    color: #2E1A6E; 
+    color: #2E1A6E;
     margin-bottom: 24px;
 }
 
 .contact-hero__accent {
     text-decoration: underline;
-    text-decoration-color: #2E1A6E; 
+    text-decoration-color: #2E1A6E;
     text-decoration-thickness: 3px;
 }
 
@@ -48,7 +48,7 @@ body {
 }
 
 .contact-hero__promises {
-    border-top: 1px solid #2E1A6E; 
+    border-top: 1px solid #2E1A6E;
 }
 
 .contact-hero__promise {
@@ -56,12 +56,12 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 14px 0;
-    border-bottom: 1px solid #E3E6EC; 
+    border-bottom: 1px solid #E3E6EC;
 }
 
 .contact-hero__promise-label {
     font-size: 13px;
-    color: #5C5C5C; 
+    color: #5C5C5C;
 }
 
 .contact-hero__promise-value {
@@ -95,11 +95,11 @@ body {
 
 .contact-form__hint {
     font-size: 13px;
-    color: #5C5C5C; 
+    color: #5C5C5C;
 }
 
 .contact-form__required {
-    color: #03AAB0; 
+    color: #03AAB0;
 }
 
 .contact-form__row {
@@ -124,11 +124,11 @@ body {
     width: 100%;
     height: 48px;
     padding: 0 16px;
-    font-family: inherit; 
+    font-family: inherit;
     font-size: 15px;
-    color: #1E263A; 
+    color: #1E263A;
     background-color: #FFFFFF;
-    border: 1px solid #5C5C5C; 
+    border: 1px solid #5C5C5C;
     border-radius: 4px;
 }
 
@@ -189,14 +189,14 @@ body {
 }
 
 .button--dark {
-    background-color: #2E1A6E; 
+    background-color: #2E1A6E;
     color: #FFFFFF;
     align-self: flex-start;
 
 }
 
 .button--dark:hover {
-    background-color: #4B2F94; 
+    background-color: #4B2F94;
 }
 
 .contact-info {
@@ -207,14 +207,14 @@ body {
     font-size: 11px;
     font-weight: 500;
     text-transform: uppercase;
-    color: #4B2F94; 
+    color: #4B2F94;
     margin-bottom: 12px;
 }
 
 .contact-info__title {
     font-size: 34px;
     font-weight: 600;
-    color: #2E1A6E; 
+    color: #2E1A6E;
     margin-bottom: 40px;
 }
 
@@ -230,7 +230,7 @@ body {
     flex-direction: column;
     gap: 8px;
     padding-top: 20px;
-    border-top: 2px solid #03AAB0; 
+    border-top: 2px solid #03AAB0;
 }
 
 .contact-info__label {
