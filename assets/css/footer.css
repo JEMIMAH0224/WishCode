@@ -57,13 +57,13 @@ body.dark footer img[src*="logos/icons/"] {
 }
 
 
-.footer__logo-link {
+.footer__logo {
     display: inline-flex;
     text-decoration: none;
 }
 
 .footer__logo-img {
-    height: 2.125rem;
+    height: 5rem;
     width: auto;
 }
 
