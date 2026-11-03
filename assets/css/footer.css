@@ -83,7 +83,7 @@ body.dark .footer__logo-img--dark {
     margin-top: 16px;
     margin-bottom: 0;
     max-width: 240px;
-    font-size: 13px; /* type/body-sm */
+    font-size: 15px; /* type/body-sm */
     line-height: 20px;
     color: var(--footer-texte);
 }
