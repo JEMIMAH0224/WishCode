@@ -1,3 +1,81 @@
+<?php
+
+$message_sent = false;
+$message_error = false;
+$form_error = false;
+//i want this code to run if the the data is valide and true ,and also if the user has submitted the form.
+if( $_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit'])){
+    
+//if the form is valide
+//isset() only checks that the field exists, not that it contains something. 
+//A name made only of spaces passes. Your JS blocks it, but anyone can switch the JS off. 
+//Add 2 checks to your if. thats why you are supposed to use the trim function for it removes whitespace from the beginning and end of a string.
+if (
+        isset($_POST['nom'], 
+              $_POST['email'],
+              $_POST['demande'],
+              $_POST['type-projet'], 
+              $_POST['budget'],
+              $_POST['message'], 
+              $_POST['consentement'])
+        && filter_var($_POST['email'], FILTER_VALIDATE_EMAIL)
+        && trim($_POST['nom']) !== ''
+        && trim($_POST['message']) !== ''
+        //!== means not identical to.'' represents an empty string.
+        //After removing spaces from the submitted name, check that something is still there.
+    ){
+    
+//submit the form
+$name      = $_POST['nom'];
+$email     = $_POST['email'];
+$telephone = $_POST['telephone'] ?? '';
+$subject1  = $_POST['demande'];
+$subject2  = $_POST['type-projet'];
+$subject3  = $_POST['budget'];
+$message   = $_POST['message'];
+$consent   = $_POST['consentement'];
+
+
+$to = "contact.wishcode@gmail.com";
+$body = "";
+
+$body .= "from: " . $name . "\r\n";
+$body .= "email: " . $email . "\r\n";
+$body .= "telephone: " . $telephone . "\r\n";
+$body .= "demande: " . $subject1 . "\r\n";
+$body .= "type-projet: " . $subject2 . "\r\n";
+$body .= "budget: " . $subject3 . "\r\n";
+$body .= "message: " . $message . "\r\n";
+$body .= "consentement: " . $consent . "\r\n";
+
+
+    $subject = "Nouvelle demande depuis le site WishCode";
+
+      // Replace this address with an email address
+        // belonging to your own domain, if you have one.
+        $headers = "From: WishCode <no-reply@agence-wishcode.lpmiaw.univ-lr.fr>\r\n";
+        $headers .= "Reply-To: $email\r\n";
+        $headers .= "Content-Type: text/plain; charset=UTF-8\r\n";
+
+        if (mail($to, $subject, $body, $headers)) {
+            $message_sent = true;
+        } else {
+            $message_error = true;
+            error_log("WishCode: PHP mail() failed.");
+        }
+
+    } else {
+        $form_error = true;
+    }
+}
+
+
+
+
+?>
+
+
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -22,6 +100,20 @@
 
     <script src="assets/js/header.js" defer></script>
     <script src="assets/js/footer.js" defer></script>
+
+    <!--
+    The idea is to load your JavaScript validation only when the form is still available for the user to complete.
+
+        For example:
+        - Before submission: load JavaScript.
+        - After successful submission: don't load it.
+        - When displaying an error: don't load it.
+    
+
+    -->   
+    <?php if (!$message_sent && !$message_error && !$form_error): ?>
+        <script src="assets/js/contact.js" defer></script>
+    <?php endif; ?>
 
 </head>
 <body>
@@ -59,8 +151,32 @@
             </div>
 
             <div class="contact-hero__form">
+            <?php if ($message_sent): ?>
 
-                <form class="contact-form" action="#" method="post">
+                <div class="contact-form__status contact-form__status--success" role="status">
+                    <h2 class="contact-form__status-title">Votre message a été envoyé.</h2>
+                    <p class="contact-form__status-text">Merci ! Nous vous répondons sous 48&nbsp;h.</p>
+                </div>
+
+            <?php elseif ($message_error): ?>
+
+                <div class="contact-form__status contact-form__status--error" role="alert">
+                    <h2 class="contact-form__status-title">Échec de l’envoi.</h2>
+                    <p class="contact-form__status-text">Votre message n’a pas pu être envoyé. Réessayez ou écrivez-nous à contact.wishcode@gmail.com.</p>
+                    <a class="contact-form__link" href="contact.php">Revenir au formulaire</a>
+                </div>
+
+            <?php elseif ($form_error): ?>
+
+                <div class="contact-form__status contact-form__status--error" role="alert">
+                    <h2 class="contact-form__status-title">Formulaire incomplet.</h2>
+                    <p class="contact-form__status-text">Veuillez vérifier les informations saisies et réessayer.</p>
+                    <a class="contact-form__link" href="contact.php">Revenir au formulaire</a>
+                </div>
+
+            <?php else: ?>
+
+                <form class="contact-form" action="contact.php" method="POST">
 
                     <div class="contact-form__header">
                         <h2 class="contact-form__title">Parlez-nous de votre projet</h2>
@@ -71,18 +187,21 @@
                         <div class="contact-form__field">
                             <label class="contact-form__label" for="contact-name">Nom <span class="contact-form__required">*</span></label>
                             <input class="contact-form__input" type="text" id="contact-name" name="nom" placeholder="Prénom Nom"  required>
+                            <p class="contact-form__error" id="contact-consent-error"></p>
                         </div>
 
                         <div class="contact-form__field">
                             <label class="contact-form__label" for="contact-email">E-mail <span class="contact-form__required">*</span></label>
                             <input class="contact-form__input" type="email" id="contact-email" name="email" placeholder="nom@marque.fr" required>
+                            <p class="contact-form__error" id="contact-consent-error"></p>
                         </div>
                     </div>
 
                     <div class="contact-form__row">
                         <div class="contact-form__field">
-                            <label class="contact-form__label" for="contact-phone">Téléphone (facultatif)</label>
+                            <label class="contact-form__label" for="contact-phone">Téléphone</label>
                             <input class="contact-form__input" type="tel" id="contact-phone" name="telephone" placeholder="06 00 00 00 00">
+                            <p class="contact-form__error" id="contact-consent-error"></p>
                         </div>
 
                         <div class="contact-form__field">
@@ -122,19 +241,24 @@
                         <label class="contact-form__label" for="contact-message">Message <span class="contact-form__required">*</span></label>
                         <textarea class="contact-form__input contact-form__input--textarea" id="contact-message" name="message"
                                  rows="5" placeholder="Votre marque, vos objectifs, vos délais…" required></textarea>
+                        <p class="contact-form__error" id="contact-consent-error"></p>
                     </div>
 
                     <div class="contact-form__consent">
                         <input class="contact-form__checkbox" type="checkbox" id="contact-consent" name="consentement" required>
                         <label class="contact-form__consent-label" for="contact-consent">
                             J’accepte que mes données soient utilisées pour traiter ma demande, conformément à la
-                            <a class="contact-form__link" href="confidentialite.html" target="_blank" rel="noopener">politique de confidentialité</a>.
+                            <a class="contact-form__link" href="privacy-policy.html" target="_blank" rel="noopener">politique de confidentialité</a>.
                         </label>
                     </div>
+                    <p class="contact-form__error" id="contact-consent-error"></p>
 
-                    <button class="button button--dark contact-form__submit" type="submit">Envoyer ma demande →</button>
+                    <button class="button button--dark contact-form__submit" type="submit" name="submit">Envoyer ma demande →</button>
 
                 </form>
+                <?php 
+                endif; 
+                ?>
 
             </div>
         </section>
