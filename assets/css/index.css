@@ -84,7 +84,7 @@ body {
 
 .home-banner__paragraph {
     width: 100%;
-    max-width: 713px;
+    max-width: 525px;
     margin: 0;
 
     font-size: 16px;
@@ -96,10 +96,10 @@ body {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 196px));
     gap: 16px;
+    padding: 15px 0 15px 0;
 
     width: 100%;
     margin: 0;
-    padding: 0;
 
     list-style: none;
 }
@@ -155,12 +155,26 @@ body {
 
 .home-banner__list li {
     min-width: 0;
+    position: relative;
+    padding-left: 18px;
     transform: translateX(8px);
 }
 
 .home-banner__list li::marker {
-    color: #03AAB0;
-    font-size: 25px;
+    content: "";
+}
+
+.home-banner__list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #03AAB0;
 }
 
 .home-banner__image {
@@ -227,7 +241,7 @@ body {
 
 .home-concept__paragraph {
     width: 100%;
-    max-width: 560px;
+    max-width: 485px;
     margin: 0;
 
     font-size: 16px;
@@ -274,7 +288,7 @@ body {
 }
 
 .home-concept__value-title {
-    margin: 0;
+    margin-left: 6rem;
 
     font-weight: 600;
     font-size: 22px;
@@ -283,7 +297,8 @@ body {
 }
 
 .home-concept__value-paragraph {
-    margin: 0;
+    max-width: 320px;
+    margin-left: 6rem;
 
     font-size: 14px;
 
@@ -344,9 +359,10 @@ body {
     flex-shrink: 0;
 
     font-size: 18px;
-    font-weight: 600;
+    font-weight: 500;
 
     color: #2E1A6E;
+
     text-decoration: none;
 }
 
@@ -412,7 +428,6 @@ body {
 
     font-weight: 600;
     font-size: 30px;
-    line-height: 32px;
 
     color: #2E1A6E;
 }
@@ -421,7 +436,6 @@ body {
     margin: 0;
 
     font-size: 14px;
-    line-height: 22px;
 
     color: #5C5C5C;
 }
@@ -442,9 +456,7 @@ body {
 .home-service__price {
     margin: 0;
 
-    font-weight: 600;
     font-size: 16px;
-    line-height: 24px;
 
     color: #1E263A;
 }
@@ -454,7 +466,6 @@ body {
 
     font-weight: 600;
     font-size: 14px;
-    line-height: 22px;
 
     color: #2E1A6E;
     text-decoration: none;
@@ -471,7 +482,6 @@ body {
 .home-service__link-mobile a {
     font-size: 15px;
     font-weight: 600;
-    line-height: 22px;
 
     color: #2E1A6E;
     text-decoration: none;
@@ -578,7 +588,7 @@ body {
 .home-project {
     width: 100%;
     margin: 0;
-    padding: 60px 100px;
+    padding: 60px 100px 80px 100px;
     overflow: hidden;
 }
 
@@ -633,10 +643,11 @@ body {
     flex-shrink: 0;
 
     font-size: 18px;
-    font-weight: 600;
+    font-weight: 500;
     line-height: 22px;
 
     color: #2E1A6E;
+
     text-decoration: none;
 }
 
@@ -656,10 +667,6 @@ body {
     min-width: 0;
     height: 100%;
 
-    border: 1px solid #E3E6EC;
-    border-radius: 4px;
-    background-color: rgba(255, 255, 255, 0.45);
-
     transition: border-color 0.3s ease,
     transform 0.3s ease,
     background-color 0.3s ease;
@@ -677,10 +684,6 @@ body {
 
     min-width: 0;
     height: auto;
-
-    border: 1px solid #E3E6EC;
-    border-radius: 4px;
-    background-color: rgba(255, 255, 255, 0.45);
 
     transition: border-color 0.3s ease,
     transform 0.3s ease,
@@ -745,7 +748,7 @@ body {
 /* Section 6 Projet idée */
 .home-project-idea {
     width: 100%;
-    padding: 0 100px 80px;
+    padding: 0 100px 100px;
 }
 
 .home-project-idea__box {
