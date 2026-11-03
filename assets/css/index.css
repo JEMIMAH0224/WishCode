@@ -504,7 +504,6 @@ body {
 
     font-weight: 500;
     font-size: 11px;
-    line-height: 16px;
     letter-spacing: 0.88px;
     text-transform: uppercase;
 
@@ -521,7 +520,6 @@ body {
 
     font-weight: 600;
     font-size: 48px;
-    line-height: 56px;
     white-space: nowrap;
 
     color: #2E1A6E;
@@ -559,7 +557,6 @@ body {
 .home-client__list-items .home-client__title {
     font-weight: 600;
     font-size: 22px;
-    line-height: 28px;
 
     color: #2E1A6E;
 }
@@ -568,7 +565,6 @@ body {
     margin: 0;
 
     font-size: 14px;
-    line-height: 22px;
 
     color: #5C5C5C;
 }
@@ -598,7 +594,6 @@ body {
 
     font-weight: 500;
     font-size: 11px;
-    line-height: 16px;
     letter-spacing: 0.88px;
     text-transform: uppercase;
 
@@ -623,7 +618,6 @@ body {
 
     font-weight: 600;
     font-size: 48px;
-    line-height: 56px;
     white-space: nowrap;
 
     color: #2E1A6E;
@@ -634,7 +628,6 @@ body {
 
     font-size: 18px;
     font-weight: 500;
-    line-height: 22px;
 
     color: #2E1A6E;
 
@@ -704,7 +697,6 @@ body {
 
     font-weight: 500;
     font-size: 11px;
-    line-height: 16px;
     letter-spacing: 0.88px;
     text-transform: uppercase;
 
@@ -716,7 +708,6 @@ body {
 
     font-weight: 600;
     font-size: 30px;
-    line-height: 36px;
 
     color: #2E1A6E;
 }
@@ -725,13 +716,24 @@ body {
     margin: 0 24px 24px;
 
     font-size: 14px;
-    line-height: 22px;
 
     color: #5C5C5C;
 }
 
 .home-project__link-mobile {
     display: none;
+}
+
+.home-project__link-mobile a {
+    font-size: 15px;
+    font-weight: 600;
+
+    color: #2E1A6E;
+    text-decoration: none;
+}
+
+.home-project__link-mobile a:hover {
+    text-decoration: underline;
 }
 
 
@@ -762,7 +764,6 @@ body {
 
     font-weight: 500;
     font-size: 11px;
-    line-height: 16px;
     letter-spacing: 0.88px;
     text-transform: uppercase;
 
@@ -773,7 +774,6 @@ body {
     margin: 0 0 16px;
 
     font-size: 44px;
-    line-height: 52px;
     font-weight: 600;
 
     color: #FFFFFF;
@@ -783,7 +783,6 @@ body {
     margin: 0;
 
     font-size: 17px;
-    line-height: 27px;
 
     color: #DCDCDC;
 }
@@ -805,7 +804,6 @@ body {
     border-radius: 4px;
 
     font-size: 14px;
-    line-height: 20px;
     font-weight: 600;
 
     color: #1E263A;
@@ -827,7 +825,6 @@ body {
     border-radius: 4px;
 
     font-size: 14px;
-    line-height: 20px;
     font-weight: 600;
 
     color: #FFFFFF;
@@ -931,6 +928,10 @@ body.dark .home-service__title a {
     color: #4DD4D8;
 }
 
+body.dark .home-service__link-mobile a {
+    color: #4DD4D8;
+}
+
 body.dark .home-service__box {
     background: rgba(30, 38, 58, 0.62); /* Mirage 62% */
     border-color: #5C5C5C;
@@ -971,6 +972,10 @@ body.dark .home-client__container > .home-client__title h2 {
 
 body.dark .home-client__list-items li {
     border-left-color: #4DD4D8;
+}
+
+body.dark .home-project__link-mobile a {
+    color: #4DD4D8;
 }
 
 body.dark .home-client__list-items .home-client__title {
