@@ -2,23 +2,24 @@
 
 /* Thème clair (par défaut) */
 :root {
-    --footer-fond: #F6F8FB;
-    --footer-bordure: #E3E6EC;
-    --footer-titre: #4B2F94;
-    --footer-lien: #1E263A;
-    --footer-texte: #5C5C5C;
-    --footer-survol: #03AAB0;
+    --footer-fond: #F6F8FB; /* Neutral 50  */
+    --footer-bordure: #E3E6EC; /* Neutral 200 */
+    --footer-titre: #4B2F94; /* Indigo 700  */
+    --footer-lien: #1E263A; /* Ink 900     */
+    --footer-texte: #5C5C5C; /* Ink 600     */
+    --footer-survol: #03AAB0; /* Teal 500    */
 }
 
 /* Thème sombre : activé via body.dark */
 body.dark {
-    --footer-fond: #2E1A6E;
-    --footer-bordure: #4B2F94;
-    --footer-titre: #4DD4D8;
-    --footer-lien: #FFFFFF;
-    --footer-texte: #DCDCDC;
-    --footer-survol: #4DD4D8;
+    --footer-fond: #2E1A6E; /* Indigo 900  */
+    --footer-bordure: #4B2F94; /* Indigo 700  */
+    --footer-titre: #4DD4D8; /* Teal 300    */
+    --footer-lien: #FFFFFF; /* White       */
+    --footer-texte: #DCDCDC; /* Neutral 300 */
+    --footer-survol: #4DD4D8; /* Teal 300    */
 }
+
 
 .footer {
     background-color: var(--footer-fond);
@@ -31,72 +32,74 @@ body.dark footer img[src*="logos/icons/"] {
     filter: invert(1);
 }
 
+
+/* Le conteneur : largeur max 1440px, centré, marges de 100px à gauche et à droite */
 .container,
 .footer-container-bottom {
-    max-width: 1440px;
-    margin-left: auto;
-    margin-right: auto;
     padding-left: 100px;
     padding-right: 100px;
     box-sizing: border-box;
 }
 
+
 .container {
     display: grid;
-    grid-template-columns: 2.5fr 1.5fr 2fr 1.5fr;
-    column-gap: 32px;
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: 24px;;
     row-gap: 40px;
 }
 
-/* Gestion des logos */
+.footer-brand,
+.footer-nav,
+.footer-contact,
+.footer-legal {
+    grid-column: span 3; /* span is shorthand for grid-column-start and grid-column-end */
+}
+
+
 .footer__logo-link {
-    display: inline-block;
+    display: inline-flex;
     text-decoration: none;
 }
 
 .footer__logo-img {
-    height: 4rem;
+    height: 2.125rem;
     width: auto;
-    max-width: 200px;
-    object-fit: contain;
-    display: block;
 }
 
-.footer__logo-img--light {
-    display: none;
-}
 .footer__logo-img--dark {
-    display: block;
+    display: none;
 }
 
 body.dark .footer__logo-img--light {
-    display: block !important;
+    display: none;
 }
+
 body.dark .footer__logo-img--dark {
-    display: none !important;
+    display: block;
 }
 
 .footer-slogan {
     margin-top: 16px;
     margin-bottom: 0;
     max-width: 240px;
-    font-size: 13px;
+    font-size: 13px; /* type/body-sm */
     line-height: 20px;
     color: var(--footer-texte);
 }
 
 .footer-social {
-    display: flex;
+    display: flex; /* met les icônes côte à côte */
     gap: 8px;
     margin-top: 16px;
     padding: 0;
-    list-style: none;
+    list-style: none; /* enlève les puces */
 }
 
 .footer-social a {
     display: flex;
-    align-items: center;
-    justify-content: center;
+    align-items: center; /* centre l'icône verticalement */
+    justify-content: center; /* centre l'icône horizontalement */
     width: 36px;
     height: 36px;
     border: 1px solid var(--footer-bordure);
@@ -106,6 +109,7 @@ body.dark .footer__logo-img--dark {
 .footer-social a:hover {
     border-color: var(--footer-survol);
 }
+
 
 .footer-title,
 .footer-contact-title {
@@ -119,31 +123,28 @@ body.dark .footer__logo-img--dark {
     color: var(--footer-titre);
 }
 
+
 .footer-nav ul,
 .footer-legal ul {
     margin: 0;
     padding: 0;
-    list-style: none;
+    list-style: none; /* enlève les puces */
 }
 
 .footer-nav li,
 .footer-legal li {
-    margin-bottom: 10px;
+    margin-bottom: 10px; /* espace entre les liens */
 }
+
 
 .footer-contact address {
     display: flex;
-    flex-direction: column;
+    flex-direction: column; /* met l'adresse, l'e-mail et le téléphone l'un sous l'autre */
     gap: 10px;
-    font-style: normal;
+    font-style: normal; /* <address> est en italique par défaut */
     color: var(--footer-texte);
 }
 
-/* Évite la chevauchement du mail sur iPad */
-.footer-email {
-    overflow-wrap: anywhere;
-    word-break: break-word;
-}
 
 .footer-nav a,
 .footer-legal a,
@@ -156,7 +157,7 @@ body.dark .footer__logo-img--dark {
 .footer-legal a,
 .footer-contact a {
     color: var(--footer-lien);
-    text-decoration: none;
+    text-decoration: none; /* enlève le soulignement */
 }
 
 .footer-nav a:hover,
@@ -165,14 +166,16 @@ body.dark .footer__logo-img--dark {
     color: var(--footer-survol);
 }
 
+/* Contour visible quand on navigue au clavier (accessibilité) */
 .footer a:focus-visible {
     outline: 2px solid var(--footer-survol);
     outline-offset: 3px;
 }
 
+
 .footer-container-bottom {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-between; /* un texte à gauche, l'autre à droite */
     margin-top: 56px;
 }
 
@@ -180,38 +183,16 @@ body.dark .footer__logo-img--dark {
     margin: 0;
     padding-top: 20px;
     border-top: 1px solid var(--footer-bordure);
-    font-size: 12px;
+    font-size: 12px; /* type/caption */
     line-height: 18px;
     color: var(--footer-texte);
-    flex: 1;
+    flex: 1; /* la ligne du haut fait toute la largeur */
 }
 
 .footer-container-bottom p:last-child {
     text-align: right;
 }
 
-/* Tablettes*/
-@media (max-width: 1024px) {
-    .container,
-    .footer-container-bottom {
-        padding-left: 40px;
-        padding-right: 40px;
-    }
-
-    .container {
-        grid-template-columns: repeat(2, 1fr);
-        column-gap: 24px;
-    }
-
-    .footer-brand,
-    .footer-contact,
-    .footer-nav,
-    .footer-legal {
-        grid-column: span 1;
-    }
-}
-
-/* Mobiles */
 @media (max-width: 767px) {
     .footer {
         padding-top: 40px;
@@ -225,19 +206,26 @@ body.dark .footer__logo-img--dark {
     }
 
     .container {
-        grid-template-columns: 1fr;
-        row-gap: 32px;
+        grid-template-columns: repeat(1, 1fr);
+        column-gap: 16px;
     }
 
     .footer-brand,
-    .footer-contact,
+    .footer-contact {
+        grid-column: span 3; /* toute la largeur */
+    }
+
+    .footer-contact {
+        order: 1; /* passe après Navigation et Légal */
+    }
+
     .footer-nav,
     .footer-legal {
-        grid-column: span 1;
+        grid-column: span 2; /* côte à côte, moitié-moitié */
     }
 
     .footer-container-bottom {
-        flex-direction: column;
+        flex-direction: column; /* les deux textes l'un sous l'autre */
         margin-top: 32px;
     }
 
@@ -248,6 +236,7 @@ body.dark .footer__logo-img--dark {
     .footer-container-bottom p:last-child {
         text-align: left;
         padding-top: 4px;
-        border-top: none;
+        border-top: none; /* une seule ligne de séparation */
     }
 }
+
