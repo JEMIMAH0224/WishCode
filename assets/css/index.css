@@ -7,15 +7,14 @@
 }
 
 body {
-    box-sizing: border-box;
-    overflow-x: hidden;
-
     background: linear-gradient(
             135.13deg,
             #E7E2F5 0.76%,
             #FFFFFF 49.85%,
             #CDEEEE 98.94%
     );
+
+    min-height: 100vh;
 
     font-family: 'IBM Plex Sans', sans-serif;
 }
@@ -29,7 +28,7 @@ body {
 
     width: 100%;
     margin: 0;
-    padding: 80px 100px 20px;
+    padding: 25px 100px 20px;
 
     overflow: hidden;
 }
@@ -48,7 +47,6 @@ body {
 
     font-weight: 500;
     font-size: 11px;
-    line-height: 16px;
     letter-spacing: 0.88px;
     text-transform: uppercase;
 
@@ -62,7 +60,6 @@ body {
 
     font-weight: 600;
     font-size: 56px;
-    line-height: 64px;
 
     color: #2E1A6E;
 }
@@ -87,11 +84,10 @@ body {
 
 .home-banner__paragraph {
     width: 100%;
-    max-width: 713px;
+    max-width: 525px;
     margin: 0;
 
     font-size: 16px;
-    line-height: 24px;
 
     color: #1E263A;
 }
@@ -100,10 +96,10 @@ body {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 196px));
     gap: 16px;
+    padding: 15px 0 15px 0;
 
     width: 100%;
     margin: 0;
-    padding: 0;
 
     list-style: none;
 }
@@ -159,12 +155,26 @@ body {
 
 .home-banner__list li {
     min-width: 0;
+    position: relative;
+    padding-left: 18px;
     transform: translateX(8px);
 }
 
 .home-banner__list li::marker {
-    color: #03AAB0;
-    font-size: 25px;
+    content: "";
+}
+
+.home-banner__list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #03AAB0;
 }
 
 .home-banner__image {
@@ -193,7 +203,7 @@ body {
 
     width: 100%;
     margin: 0;
-    padding: 20px 100px 80px;
+    padding: 20px 100px 60px;
 
     overflow: hidden;
 }
@@ -212,7 +222,6 @@ body {
 
     font-weight: 500;
     font-size: 11px;
-    line-height: 16px;
     letter-spacing: 0.88px;
     text-transform: uppercase;
 
@@ -226,18 +235,16 @@ body {
 
     font-weight: 600;
     font-size: 48px;
-    line-height: 56px;
 
     color: #2E1A6E;
 }
 
 .home-concept__paragraph {
     width: 100%;
-    max-width: 560px;
+    max-width: 485px;
     margin: 0;
 
     font-size: 16px;
-    line-height: 24px;
 
     color: #1E263A;
 }
@@ -281,20 +288,19 @@ body {
 }
 
 .home-concept__value-title {
-    margin: 0;
+    margin-left: 6rem;
 
     font-weight: 600;
     font-size: 22px;
-    line-height: 28px;
 
     color: #2E1A6E;
 }
 
 .home-concept__value-paragraph {
-    margin: 0;
+    max-width: 320px;
+    margin-left: 6rem;
 
     font-size: 14px;
-    line-height: 22px;
 
     color: #5C5C5C;
 }
@@ -304,7 +310,7 @@ body {
 .home-service {
     width: 100%;
     margin: 0;
-    padding: 80px 100px;
+    padding: 60px 100px;
     overflow: hidden;
 }
 
@@ -322,7 +328,6 @@ body {
 
     font-weight: 500;
     font-size: 11px;
-    line-height: 16px;
     letter-spacing: 0.88px;
     text-transform: uppercase;
 
@@ -345,7 +350,6 @@ body {
 
     font-weight: 600;
     font-size: 48px;
-    line-height: 56px;
     white-space: nowrap;
 
     color: #2E1A6E;
@@ -355,10 +359,10 @@ body {
     flex-shrink: 0;
 
     font-size: 18px;
-    font-weight: 600;
-    line-height: 22px;
+    font-weight: 500;
 
     color: #2E1A6E;
+
     text-decoration: none;
 }
 
@@ -381,7 +385,7 @@ body {
     gap: 40px;
 
     min-width: 0;
-    min-height: 360px;
+    min-height: 300px;
     padding: 32px;
 
     border: 1px solid #E3E6EC;
@@ -409,23 +413,11 @@ body {
     width: 100%;
 }
 
-.home-service__number {
-    margin: 0;
-
-    font-weight: 600;
-    font-size: 25px;
-    line-height: 26px;
-    letter-spacing: 1px;
-
-    color: #4B2F94;
-}
-
 .home-service__name {
     margin: 0;
 
     font-weight: 600;
     font-size: 30px;
-    line-height: 32px;
 
     color: #2E1A6E;
 }
@@ -434,7 +426,6 @@ body {
     margin: 0;
 
     font-size: 14px;
-    line-height: 22px;
 
     color: #5C5C5C;
 }
@@ -455,9 +446,7 @@ body {
 .home-service__price {
     margin: 0;
 
-    font-weight: 600;
     font-size: 16px;
-    line-height: 24px;
 
     color: #1E263A;
 }
@@ -467,7 +456,6 @@ body {
 
     font-weight: 600;
     font-size: 14px;
-    line-height: 22px;
 
     color: #2E1A6E;
     text-decoration: none;
@@ -484,7 +472,6 @@ body {
 .home-service__link-mobile a {
     font-size: 15px;
     font-weight: 600;
-    line-height: 22px;
 
     color: #2E1A6E;
     text-decoration: none;
@@ -499,7 +486,7 @@ body {
 .home-client {
     width: 100%;
     margin: 0;
-    padding: 80px 100px;
+    padding: 60px 100px;
     overflow: hidden;
 }
 
@@ -517,7 +504,6 @@ body {
 
     font-weight: 500;
     font-size: 11px;
-    line-height: 16px;
     letter-spacing: 0.88px;
     text-transform: uppercase;
 
@@ -534,7 +520,6 @@ body {
 
     font-weight: 600;
     font-size: 48px;
-    line-height: 56px;
     white-space: nowrap;
 
     color: #2E1A6E;
@@ -572,7 +557,6 @@ body {
 .home-client__list-items .home-client__title {
     font-weight: 600;
     font-size: 22px;
-    line-height: 28px;
 
     color: #2E1A6E;
 }
@@ -581,7 +565,6 @@ body {
     margin: 0;
 
     font-size: 14px;
-    line-height: 22px;
 
     color: #5C5C5C;
 }
@@ -591,7 +574,7 @@ body {
 .home-project {
     width: 100%;
     margin: 0;
-    padding: 80px 100px;
+    padding: 60px 100px 80px 100px;
     overflow: hidden;
 }
 
@@ -611,7 +594,6 @@ body {
 
     font-weight: 500;
     font-size: 11px;
-    line-height: 16px;
     letter-spacing: 0.88px;
     text-transform: uppercase;
 
@@ -636,7 +618,6 @@ body {
 
     font-weight: 600;
     font-size: 48px;
-    line-height: 56px;
     white-space: nowrap;
 
     color: #2E1A6E;
@@ -646,10 +627,10 @@ body {
     flex-shrink: 0;
 
     font-size: 18px;
-    font-weight: 600;
-    line-height: 22px;
+    font-weight: 500;
 
     color: #2E1A6E;
+
     text-decoration: none;
 }
 
@@ -669,10 +650,6 @@ body {
     min-width: 0;
     height: 100%;
 
-    border: 1px solid #E3E6EC;
-    border-radius: 4px;
-    background-color: rgba(255, 255, 255, 0.45);
-
     transition: border-color 0.3s ease,
     transform 0.3s ease,
     background-color 0.3s ease;
@@ -690,10 +667,6 @@ body {
 
     min-width: 0;
     height: auto;
-
-    border: 1px solid #E3E6EC;
-    border-radius: 4px;
-    background-color: rgba(255, 255, 255, 0.45);
 
     transition: border-color 0.3s ease,
     transform 0.3s ease,
@@ -724,7 +697,6 @@ body {
 
     font-weight: 500;
     font-size: 11px;
-    line-height: 16px;
     letter-spacing: 0.88px;
     text-transform: uppercase;
 
@@ -736,7 +708,6 @@ body {
 
     font-weight: 600;
     font-size: 30px;
-    line-height: 36px;
 
     color: #2E1A6E;
 }
@@ -745,7 +716,6 @@ body {
     margin: 0 24px 24px;
 
     font-size: 14px;
-    line-height: 22px;
 
     color: #5C5C5C;
 }
@@ -754,11 +724,23 @@ body {
     display: none;
 }
 
+.home-project__link-mobile a {
+    font-size: 15px;
+    font-weight: 600;
+
+    color: #2E1A6E;
+    text-decoration: none;
+}
+
+.home-project__link-mobile a:hover {
+    text-decoration: underline;
+}
+
 
 /* Section 6 Projet idée */
 .home-project-idea {
     width: 100%;
-    padding: 0 100px 120px;
+    padding: 0 100px 100px;
 }
 
 .home-project-idea__box {
@@ -782,7 +764,6 @@ body {
 
     font-weight: 500;
     font-size: 11px;
-    line-height: 16px;
     letter-spacing: 0.88px;
     text-transform: uppercase;
 
@@ -793,7 +774,6 @@ body {
     margin: 0 0 16px;
 
     font-size: 44px;
-    line-height: 52px;
     font-weight: 600;
 
     color: #FFFFFF;
@@ -803,7 +783,6 @@ body {
     margin: 0;
 
     font-size: 17px;
-    line-height: 27px;
 
     color: #DCDCDC;
 }
@@ -825,7 +804,6 @@ body {
     border-radius: 4px;
 
     font-size: 14px;
-    line-height: 20px;
     font-weight: 600;
 
     color: #1E263A;
@@ -847,7 +825,6 @@ body {
     border-radius: 4px;
 
     font-size: 14px;
-    line-height: 20px;
     font-weight: 600;
 
     color: #FFFFFF;
@@ -951,6 +928,10 @@ body.dark .home-service__title a {
     color: #4DD4D8;
 }
 
+body.dark .home-service__link-mobile a {
+    color: #4DD4D8;
+}
+
 body.dark .home-service__box {
     background: rgba(30, 38, 58, 0.62); /* Mirage 62% */
     border-color: #5C5C5C;
@@ -959,10 +940,6 @@ body.dark .home-service__box {
 body.dark .home-service__box:hover {
     border-color: #4DD4D8;
     background: rgba(30, 38, 58, 0.88);
-}
-
-body.dark .home-service__number {
-    color: #4DD4D8;
 }
 
 body.dark .home-service__name {
@@ -995,6 +972,10 @@ body.dark .home-client__container > .home-client__title h2 {
 
 body.dark .home-client__list-items li {
     border-left-color: #4DD4D8;
+}
+
+body.dark .home-project__link-mobile a {
+    color: #4DD4D8;
 }
 
 body.dark .home-client__list-items .home-client__title {
