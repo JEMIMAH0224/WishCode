@@ -2,13 +2,10 @@
 @media (max-width: 768px) {
 
     .service-hero {
-        padding: 32px 24px 64px 24px;
+        padding: 32px 0 32px 0;
     }
 
-    .service-hero__main {
-        flex-direction: column;
-        align-items: flex-start;
-    }
+   
 
     .eyebrow {
         margin-bottom: 16px;
@@ -16,11 +13,6 @@
 
     .service-hero__title {
         font-size: 44px;
-        line-height: 52px;
-    }
-
-    .service-hero__intro {
-        width: 100%;
     }
 
     .service-hero__description {
@@ -37,31 +29,21 @@
         padding-top: 8px;
     }
 
-    .service-hero__nav-list {
-        flex-direction: column;
-        gap: 0;
-        padding: 0 24px;
-    }
-
-    .service-hero__nav-list li {
-        padding: 12px 0;
-        border-bottom: 1px solid #E3E6EC;
-    }
-
 
     .service-detail {
-        padding: 0 24px 64px 24px;
+        padding: 0 0 24px 0;
     }
 
     .service-detail__content {
         display: flex;
         flex-direction: column;
         padding-top: 32px;
+        padding-bottom: 12px !important;
+
     }
 
     .service-detail__title {
         font-size: 26px;
-        line-height: 34px;
     }
 
     .service-detail__tags {
@@ -85,11 +67,10 @@
 
     .service-offer__price {
         font-size: 13px;
-        line-height: 18px;
     }
 
     .technology-section {
-        padding: 0 24px 72px 24px;
+        padding: 30px 0 24px;
     }
 
     .technology-section__list {
@@ -104,7 +85,6 @@
 
     .technology-section__list li {
         font-size: 13px;
-        line-height: 18px;
         padding: 10px 12px;
         background-color: rgba(255, 255, 255, 0.72);
         border: 1px solid #E3E6EC;
@@ -113,12 +93,11 @@
 
 
     .working-methods {
-        padding: 0 24px 72px 24px;
+        padding: 30px 0 24px 0;
     }
 
     .working-methods__title {
         font-size: 26px;
-        line-height: 34px;
         margin-bottom: 32px;
     }
 
@@ -132,7 +111,7 @@
     }
 
     .quote-cta {
-        padding: 0 24px 72px 24px;
+        padding: 0 0 72px 0;
     }
 
     .quote-cta__box {
@@ -144,7 +123,6 @@
 
     .quote-cta__title {
         font-size: 34px;
-        line-height: 42px;
     }
 
     .quote-cta__actions {
