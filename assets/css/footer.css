@@ -193,6 +193,27 @@ body.dark .footer__logo-img--dark {
     text-align: right;
 }
 
+@media (min-width: 768px) and (max-width: 1024px) {
+    .container {
+        grid-template-columns: repeat(12, 1fr);
+        column-gap: 1.5rem;
+        row-gap: 2rem;
+    }
+
+    .footer-brand {
+        grid-column: span 6;
+    }
+    .footer-contact {
+        grid-column: span 6;
+    }
+    .footer-nav {
+        grid-column: span 6;
+    }
+    .footer-legal {
+        grid-column: span 6;
+    }
+}
+
 @media (max-width: 767px) {
     .footer {
         padding-top: 40px;
