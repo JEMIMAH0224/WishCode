@@ -197,7 +197,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit'])) {
 
                     <div class="contact-form__header">
                         <h2 class="contact-form__title">Parlez-nous de votre projet</h2>
-                        <p class="contact-form__hint">Les champs marqués d’un <span
+                        <p class="contact-form__hint">Les champs marqués d’une <span
                                     class="contact-form__required">*</span> sont obligatoires.</p>
                     </div>
 
@@ -317,9 +317,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit'])) {
 
             <div class="contact-info__item">
                 <p class="contact-info__label">Réseaux sociaux</p>
-                <a class="contact-info__value" href="https://www.instagram.com/[compte]" target="_blank" rel="noopener">Instagram</a>
-                <a class="contact-info__value" href="https://www.linkedin.com/company/[page]" target="_blank"
-                   rel="noopener">LinkedIn</a>
+                <a class="contact-info__value" href="https://www.instagram.com/contact.wishcode/" target="_blank" rel="noopener">Instagram</a>
+                <a class="contact-info__value" href="https://www.linkedin.com/in/wishcode-lr-2a479843a/" target="_blank" rel="noopener">LinkedIn</a>
             </div>
 
             <div class="contact-info__item">
