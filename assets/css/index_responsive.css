@@ -1,20 +1,189 @@
-@media (max-width: 768px) {
+@media (width <= 68em) {
 
-    /* Section 1 — Banner */
+    .home-banner,
+    .home-concept,
+    .home-service,
+    .home-client,
+    .home-project__container,
+    .home-project-idea {
+        width: auto;
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+
+
+    /* Section 1 */
+    .home-banner {
+        gap: 48px;
+        padding-top: 48px;
+        padding-bottom: 40px;
+    }
+
+    .home-banner__container h1 {
+        font-size: 44px;
+    }
+
+    .home-banner__slogan-underline::after {
+        height: 4px;
+        bottom: 4px;
+    }
+
+    .home-banner__paragraph {
+        font-size: 17px;
+    }
+
+    .home-banner__list {
+        gap: 20px;
+    }
+
+    .home-banner__list li {
+        font-size: 14px;
+        transform: none;
+    }
+
+
+    /* Section 2 */
+    .home-concept {
+        gap: 48px;
+        padding-top: 40px;
+        padding-bottom: 60px;
+    }
+
+    .home-concept__title {
+        font-size: 40px;
+    }
+
+    .home-concept__paragraph {
+        font-size: 17px;
+    }
+
+    .home-concept__values-list li {
+        gap: 16px;
+    }
+
+    .home-concept__value-title {
+        font-size: 22px;
+    }
+
+    .home-concept__value-paragraph {
+        font-size: 16px;
+    }
+
+
+    /* Section 3 */
+    .home-service__title {
+        gap: 24px;
+    }
+
+    .home-service__title h2 {
+        font-size: 40px;
+        white-space: normal;
+    }
+
+    .home-service__boxes {
+        gap: 20px;
+    }
+
+    .home-service__box {
+        min-height: 280px;
+        padding: 24px;
+    }
+
+    .home-service__name {
+        font-size: 25px;
+    }
+
+    .home-service__description {
+        font-size: 17px;
+    }
+
+    .home-service__box-footer {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+
+    /* Section 4 */
+    .home-client__container > .home-client__title h2 {
+        font-size: 40px;
+        white-space: normal;
+    }
+
+    .home-client__list-items {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .home-client__list-items .home-client__title {
+        font-size: 22px;
+    }
+
+
+    /* Section 5 */
+    .home-project__title h2 {
+        font-size: 40px;
+        white-space: normal;
+    }
+
+    .home-project__name {
+        font-size: 26px;
+    }
+
+    .home-project__description {
+        font-size: 17px;
+    }
+
+
+    /* Section 6 */
+    .home-project-idea__box {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 32px;
+        padding: 48px;
+    }
+
+    .home-project-idea__title {
+        font-size: 38px;
+    }
+
+    .home-project-idea__info {
+        font-size: 17px;
+    }
+}
+
+@media (width <= 48em) {
+
+    .home-banner,
+    .home-concept,
+    .home-service,
+    .home-client,
+    .home-project__container,
+    .home-project-idea {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .home-banner__agency,
+    .home-concept__agency,
+    .home-service__agency,
+    .home-client__agency,
+    .home-project__agency,
+    .home-project-idea__overline {
+        font-size: 11px;
+    }
+
+
+    /* Section 1 */
     .home-banner {
         display: flex;
         flex-direction: column;
         gap: 32px;
-        padding: 32px 24px 40px;
+        padding-top: 32px;
+        padding-bottom: 40px;
     }
 
     .home-banner__container {
         gap: 20px;
         width: 100%;
-    }
-
-    .home-banner__agency {
-        font-size: 10px;
     }
 
     .home-banner__container h1 {
@@ -42,16 +211,11 @@
         text-align: center;
     }
 
+    /* les 3 points l'un sous l'autre */
     .home-banner__list {
         grid-template-columns: 1fr;
         gap: 16px;
         padding-top: 20px;
-        font-size: 14px;
-    }
-
-    .home-banner__list li {
-        transform: none;
-        padding-left: 18px;
     }
 
     .home-banner__image {
@@ -65,21 +229,18 @@
     }
 
 
-    /* Section 2 — Concept */
+    /* Section 2 */
     .home-concept {
         display: flex;
         flex-direction: column;
         gap: 32px;
-        padding: 40px 24px;
+        padding-top: 40px;
+        padding-bottom: 40px;
     }
 
     .home-concept__container {
         gap: 20px;
         width: 100%;
-    }
-
-    .home-concept__agency {
-        font-size: 10px;
     }
 
     .home-concept__title {
@@ -90,19 +251,9 @@
         font-size: 15px;
     }
 
-    .home-concept__values {
-        width: 100%;
-        margin-right: 0;
-        transform: none;
-    }
-
-    .home-concept__values-list {
-        width: 100%;
-    }
-
     .home-concept__values-list li {
         grid-template-columns: 1fr;
-        gap: 12px;
+        gap: 8px;
         padding: 20px 0;
     }
 
@@ -111,28 +262,23 @@
     }
 
     .home-concept__value-title {
-        margin-left: 0;
         font-size: 20px;
     }
 
     .home-concept__value-paragraph {
         max-width: none;
-        margin-left: 0;
         font-size: 14px;
     }
 
 
-    /* Section 3 — Services */
+    /* Section 3 */
     .home-service {
-        padding: 40px 24px;
+        padding-top: 40px;
+        padding-bottom: 40px;
     }
 
     .home-service__container {
         gap: 20px;
-    }
-
-    .home-service__agency {
-        font-size: 10px;
     }
 
     .home-service__title {
@@ -144,11 +290,15 @@
 
     .home-service__title h2 {
         font-size: 34px;
-        white-space: normal;
     }
 
     .home-service__title > a {
         display: none;
+    }
+
+    .home-service__link-mobile {
+        display: block;
+        margin-top: 8px;
     }
 
     .home-service__boxes {
@@ -157,7 +307,7 @@
     }
 
     .home-service__box {
-        min-height: 250px;
+        min-height: auto;
         gap: 32px;
         padding: 24px;
     }
@@ -167,7 +317,7 @@
     }
 
     .home-service__name {
-        font-size: 25px;
+        font-size: 22px;
     }
 
     .home-service__description {
@@ -175,31 +325,24 @@
     }
 
     .home-service__box-footer {
+        flex-direction: row;
+        align-items: center;
         padding-top: 20px;
     }
 
-    .home-service__link-mobile {
-        display: block;
-        margin-top: 8px;
-    }
 
-
-    /* Section 4 — Client */
+    /* Section 4 */
     .home-client {
-        padding: 40px 24px;
+        padding-top: 40px;
+        padding-bottom: 40px;
     }
 
     .home-client__container {
         gap: 20px;
     }
 
-    .home-client__agency {
-        font-size: 10px;
-    }
-
     .home-client__container > .home-client__title h2 {
         font-size: 34px;
-        white-space: normal;
     }
 
     .home-client__list {
@@ -208,11 +351,10 @@
 
     .home-client__list-items {
         grid-template-columns: 1fr;
-        gap: 24px;
     }
 
     .home-client__list-items li {
-        gap: 12px;
+        gap: 8px;
         padding: 8px 0 8px 16px;
     }
 
@@ -225,19 +367,15 @@
     }
 
 
-    /* Section 5 — Project */
+    /* Section 5 */
     .home-project {
-        padding: 40px 24px 48px;
+        padding: 40px 0 48px;
     }
 
     .home-project__container {
         display: flex;
         flex-direction: column;
         gap: 24px;
-    }
-
-    .home-project__agency {
-        font-size: 10px;
     }
 
     .home-project__title {
@@ -249,11 +387,15 @@
 
     .home-project__title h2 {
         font-size: 34px;
-        white-space: normal;
     }
 
     .home-project__title > a {
         display: none;
+    }
+
+    .home-project__link-mobile {
+        display: block;
+        margin-top: 8px;
     }
 
     .home-project__box,
@@ -263,20 +405,13 @@
         gap: 12px;
     }
 
-    .home-project__box img,
-    .home-project__smaller-box img {
-        width: 100%;
-        aspect-ratio: 16 / 9;
-        object-fit: cover;
-    }
-
     .home-project__type {
         margin: 8px 16px 0;
     }
 
     .home-project__name {
         margin: 0 16px;
-        font-size: 24px;
+        font-size: 22px;
     }
 
     .home-project__description {
@@ -284,30 +419,20 @@
         font-size: 14px;
     }
 
-    .home-project__link-mobile {
-        display: block;
-        margin-top: 8px;
-    }
 
-
-    /* Section 6 — Project Idea */
+    /* Section 6 */
     .home-project-idea {
-        padding: 0 24px 72px;
+        padding-bottom: 72px;
     }
 
     .home-project-idea__box {
-        flex-direction: column;
         align-items: stretch;
         gap: 24px;
         padding: 40px 24px;
     }
 
-    .home-project-idea__overline {
-        font-size: 10px;
-    }
-
     .home-project-idea__title {
-        font-size: 34px;
+        font-size: 26px;
     }
 
     .home-project-idea__info {
@@ -324,5 +449,6 @@
     .home-project-idea__btn-secondary {
         display: block;
         text-align: center;
+        overflow-wrap: anywhere;
     }
 }
