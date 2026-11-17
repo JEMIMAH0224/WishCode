@@ -26,9 +26,9 @@ body {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     gap: 64px;
 
-    width: 100%;
-    margin: 0;
-    padding: 25px 100px 20px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 25px 0 20px;
 
     overflow: hidden;
 }
@@ -46,8 +46,7 @@ body {
     margin: 0;
 
     font-weight: 500;
-    font-size: 11px;
-    letter-spacing: 0.88px;
+    font-size: 14px;
     text-transform: uppercase;
 
     color: #4B2F94;
@@ -87,7 +86,7 @@ body {
     max-width: 525px;
     margin: 0;
 
-    font-size: 16px;
+    font-size: 20px;
 
     color: #1E263A;
 }
@@ -154,6 +153,7 @@ body {
 }
 
 .home-banner__list li {
+    font-size: 19px;
     min-width: 0;
     position: relative;
     padding-left: 18px;
@@ -201,9 +201,9 @@ body {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     gap: 64px;
 
-    width: 100%;
-    margin: 0;
-    padding: 20px 100px 60px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px 0 60px;
 
     overflow: hidden;
 }
@@ -221,8 +221,7 @@ body {
     margin: 0;
 
     font-weight: 500;
-    font-size: 11px;
-    letter-spacing: 0.88px;
+    font-size: 14px;
     text-transform: uppercase;
 
     color: #4B2F94;
@@ -241,10 +240,10 @@ body {
 
 .home-concept__paragraph {
     width: 100%;
-    max-width: 485px;
+    max-width: 650px;
     margin: 0;
 
-    font-size: 16px;
+    font-size: 20px;
 
     color: #1E263A;
 }
@@ -254,8 +253,7 @@ body {
     align-items: center;
 
     min-width: 0;
-    transform: translateX(0);
-    margin-right: -16px;
+    width: 100%;
 }
 
 .home-concept__values-list {
@@ -272,8 +270,9 @@ body {
 
 .home-concept__values-list li {
     display: grid;
-    grid-template-columns: minmax(120px, 0.7fr) minmax(0, 1.3fr);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
     align-items: center;
+    justify-items: center;
     gap: 24px;
 
     width: 100%;
@@ -288,19 +287,19 @@ body {
 }
 
 .home-concept__value-title {
-    margin-left: 6rem;
+    margin: 0;
 
     font-weight: 600;
-    font-size: 22px;
+    font-size: 25px;
 
     color: #2E1A6E;
 }
 
 .home-concept__value-paragraph {
-    max-width: 320px;
-    margin-left: 6rem;
+    max-width: 420px;
+    margin: 0;
 
-    font-size: 14px;
+    font-size: 17px;
 
     color: #5C5C5C;
 }
@@ -308,9 +307,9 @@ body {
 
 /* Section 3 Services */
 .home-service {
-    width: 100%;
-    margin: 0;
-    padding: 60px 100px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 60px 0;
     overflow: hidden;
 }
 
@@ -327,8 +326,7 @@ body {
     margin: 0;
 
     font-weight: 500;
-    font-size: 11px;
-    letter-spacing: 0.88px;
+    font-size: 14px;
     text-transform: uppercase;
 
     color: #4B2F94;
@@ -425,7 +423,7 @@ body {
 .home-service__description {
     margin: 0;
 
-    font-size: 14px;
+    font-size: 20px;
 
     color: #5C5C5C;
 }
@@ -484,9 +482,9 @@ body {
 
 /* Section 4 Client */
 .home-client {
-    width: 100%;
-    margin: 0;
-    padding: 60px 100px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 60px 0;
     overflow: hidden;
 }
 
@@ -503,8 +501,7 @@ body {
     margin: 0;
 
     font-weight: 500;
-    font-size: 11px;
-    letter-spacing: 0.88px;
+    font-size: 14px;
     text-transform: uppercase;
 
     color: #4B2F94;
@@ -556,7 +553,7 @@ body {
 
 .home-client__list-items .home-client__title {
     font-weight: 600;
-    font-size: 22px;
+    font-size: 25px;
 
     color: #2E1A6E;
 }
@@ -564,7 +561,7 @@ body {
 .home-client__paragraph {
     margin: 0;
 
-    font-size: 14px;
+    font-size: 17px;
 
     color: #5C5C5C;
 }
@@ -573,8 +570,8 @@ body {
 /* Section 5 Projet */
 .home-project {
     width: 100%;
-    margin: 0;
-    padding: 60px 100px 80px 100px;
+    margin: auto;
+    padding: 60px 0 80px 0;
     overflow: hidden;
 }
 
@@ -583,7 +580,8 @@ body {
     grid-template-columns: 1.6fr 1fr;
     gap: 24px;
 
-    width: 100%;
+    width: 80%;
+    margin: auto;
     min-width: 0;
 }
 
@@ -593,8 +591,7 @@ body {
     margin: 0;
 
     font-weight: 500;
-    font-size: 11px;
-    letter-spacing: 0.88px;
+    font-size: 14px;
     text-transform: uppercase;
 
     color: #4B2F94;
@@ -649,6 +646,9 @@ body {
 
     min-width: 0;
     height: 100%;
+    border: 1px solid #E3E6EC;
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.45);
 
     transition: border-color 0.3s ease,
     transform 0.3s ease,
@@ -667,6 +667,9 @@ body {
 
     min-width: 0;
     height: auto;
+    border: 1px solid #E3E6EC;
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.45);
 
     transition: border-color 0.3s ease,
     transform 0.3s ease,
@@ -696,8 +699,7 @@ body {
     margin: 8px 24px 0;
 
     font-weight: 500;
-    font-size: 11px;
-    letter-spacing: 0.88px;
+    font-size: 14px;
     text-transform: uppercase;
 
     color: #4B2F94;
@@ -715,7 +717,7 @@ body {
 .home-project__description {
     margin: 0 24px 24px;
 
-    font-size: 14px;
+    font-size: 20px;
 
     color: #5C5C5C;
 }
@@ -739,8 +741,9 @@ body {
 
 /* Section 6 Projet idée */
 .home-project-idea {
-    width: 100%;
-    padding: 0 100px 100px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 0 0 100px;
 }
 
 .home-project-idea__box {
@@ -763,8 +766,7 @@ body {
     margin: 0 0 16px;
 
     font-weight: 500;
-    font-size: 11px;
-    letter-spacing: 0.88px;
+    font-size: 14px;
     text-transform: uppercase;
 
     color: #4DD4D8;
@@ -782,7 +784,7 @@ body {
 .home-project-idea__info {
     margin: 0;
 
-    font-size: 17px;
+    font-size: 20px;
 
     color: #DCDCDC;
 }
@@ -803,7 +805,7 @@ body {
     background-color: #03AAB0;
     border-radius: 4px;
 
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 600;
 
     color: #1E263A;
@@ -847,7 +849,7 @@ body.dark {
 }
 
 body.dark .home-banner__agency {
-    color: #4DD4D8; /* Viking */
+    color: #4DD4D8;
 }
 
 body.dark .home-banner__container h1 {
@@ -859,15 +861,15 @@ body.dark .home-banner__slogan-underline::after {
 }
 
 body.dark .home-banner__paragraph {
-    color: #E3E6EC; /* Athens Gray */
+    color: #E3E6EC;
 }
 
 body.dark .home-banner__buttons-contact {
-    background: #03AAB0; /* Bondi Blue */
+    background: #03AAB0;
 }
 
 body.dark .home-banner__buttons-contact a {
-    color: #1E263A; /* Mirage */
+    color: #1E263A;
 }
 
 body.dark .home-banner__buttons-project {
@@ -880,8 +882,8 @@ body.dark .home-banner__buttons-project a {
 }
 
 body.dark .home-banner__list {
-    border-top-color: #5C5C5C; /* Scorpion */
-    color: #DCDCDC; /* Alto */
+    border-top-color: #5C5C5C;
+    color: #DCDCDC;
 }
 
 body.dark .home-banner__list li::marker {
