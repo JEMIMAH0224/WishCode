@@ -36,7 +36,8 @@ body.dark footer img[src*="logos/icons/"] {
 /* Le conteneur : largeur max 1440px, centré, marges de 100px à gauche et à droite */
 .container,
 .footer-container-bottom {
-    padding-left: 100px;
+
+    padding-left: 10%;
     padding-right: 100px;
     box-sizing: border-box;
 }
