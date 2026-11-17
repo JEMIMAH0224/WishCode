@@ -12,7 +12,6 @@
 
     .service-hero__title {
         font-size: 44px;
-        line-height: 52px;
     }
 
 
@@ -23,12 +22,10 @@
 
     .service-detail__title {
         font-size: 28px;
-        line-height: 36px;
     }
 
     .service-detail__description {
         font-size: 17px;
-        line-height: 27px;
     }
 
     .service-detail__tags {
@@ -51,13 +48,11 @@
 
     .service-offer__title {
         font-size: 21px;
-        line-height: 28px;
     }
 
     .service-offer__description,
     .service-offer__price {
         font-size: 17px;
-        line-height: 27px;
     }
 
 
@@ -83,12 +78,10 @@
 
     .method-card__title {
         font-size: 21px;
-        line-height: 28px;
     }
 
     .method-card__description {
         font-size: 17px;
-        line-height: 27px;
     }
 
 
@@ -101,12 +94,10 @@
 
     .quote-cta__title {
         font-size: 34px;
-        line-height: 42px;
     }
 
     .quote-cta__info {
         font-size: 17px;
-        line-height: 27px;
     }
 
     .quote-cta__actions {
@@ -146,7 +137,6 @@
 
     .service-hero__title {
         font-size: 34px;
-        line-height: 42px;
     }
 
 
@@ -157,12 +147,10 @@
 
     .service-detail__title {
         font-size: 26px;
-        line-height: 34px;
     }
 
     .service-detail__description {
         font-size: 15px;
-        line-height: 24px;
     }
 
     .service-detail__tags li {
@@ -184,17 +172,14 @@
 
     .service-offer__title {
         font-size: 17px;
-        line-height: 24px;
     }
 
     .service-offer__description {
         font-size: 13px;
-        line-height: 20px;
     }
 
     .service-offer__price {
         font-size: 13px;
-        line-height: 20px;
     }
 
 
@@ -225,7 +210,6 @@
 
     .working-methods__title {
         font-size: 26px;
-        line-height: 34px;
         margin-bottom: 32px;
     }
 
@@ -241,12 +225,10 @@
 
     .method-card__title {
         font-size: 18px;
-        line-height: 26px;
     }
 
     .method-card__description {
         font-size: 15px;
-        line-height: 24px;
     }
 
 
@@ -263,11 +245,9 @@
 
     .quote-cta__title {
         font-size: 26px;
-        line-height: 34px;
     }
 
     .quote-cta__info {
         font-size: 15px;
-        line-height: 24px;
     }
 }

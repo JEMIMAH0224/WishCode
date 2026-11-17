@@ -138,7 +138,6 @@ body {
 
 .project-details__resume {
     font-size: 20px;
-    line-height: 24px;
     color: #5C5C5C;
     margin-bottom: 24px;
 }
@@ -161,7 +160,6 @@ body {
     flex-shrink: 0;       /* le titre ne rétrécit jamais */
     margin-right: 60px;   /* espace entre le titre et la valeur (à la place de gap) */
     font-size: 25px;
-    line-height: 20px;    /* même hauteur de ligne que la valeur : ils sont alignés */
     font-weight: 600;
     color: #2E1A6E;
 }
