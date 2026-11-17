@@ -14,15 +14,17 @@ body {
 }
 
 .contact-hero {
+    width: 80%;
+    margin: 0 auto;
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    gap: 24px;
-    padding: 72px 100px 120px 100px;
+    gap: 48px;
+    padding: 72px 0 120px 0;  
 }
 
 .contact-hero__overline {
-    font-size: 11px;
+    font-size: 14px;
     font-weight: 500;
     text-transform: uppercase;
     color: #4B2F94;
@@ -43,7 +45,7 @@ body {
 }
 
 .contact-hero__description {
-    font-size: 17px;
+    font-size: 20px;
     margin-bottom: 40px;
 }
 
@@ -60,18 +62,19 @@ body {
 }
 
 .contact-hero__promise-label {
-    font-size: 13px;
+    font-size: 17px;
     color: #5C5C5C;
 }
 
 .contact-hero__promise-value {
-    font-size: 13px;
+    font-size: 17px;
     font-weight: 600;
     color: #2E1A6E;
 }
 
 .contact-hero__form {
     width: 600px;
+    flex-shrink: 0;
 }
 
 .contact-form {
@@ -85,7 +88,7 @@ body {
 }
 
 .contact-form__title {
-    font-size: 26px;
+    font-size: 30px;
     line-height: 34px;
     font-weight: 600;
     color: #2E1A6E;
@@ -93,7 +96,7 @@ body {
 }
 
 .contact-form__hint {
-    font-size: 13px;
+    font-size: 17px;
     color: #5C5C5C;
 }
 
@@ -114,7 +117,7 @@ body {
 }
 
 .contact-form__label {
-    font-size: 13px;
+    font-size: 17px;
     font-weight: 600;
     color: #2E1A6E;
 }
@@ -124,7 +127,7 @@ body {
     height: 48px;
     padding: 0 16px;
     font-family: inherit;
-    font-size: 15px;
+    font-size: 17px;
     color: #1E263A;
     background-color: #FFFFFF;
     border: 1px solid #5C5C5C;
@@ -165,7 +168,7 @@ body {
 }
 
 .contact-form__consent-label {
-    font-size: 13px;
+    font-size: 17px;
     color: #1E263A;
 }
 
@@ -178,7 +181,7 @@ body {
 .button {
     display: block;
     font-family: inherit;
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 600;
     padding: 14px 24px;
     border: none;
@@ -197,7 +200,9 @@ body {
 }
 
 .contact-info {
-    padding: 0 100px 120px 100px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 0 0 120px 0;
 }
 
 .contact-info__overline {
@@ -209,7 +214,7 @@ body {
 }
 
 .contact-info__title {
-    font-size: 34px;
+    font-size: 40px;
     font-weight: 600;
     color: #2E1A6E;
     margin-bottom: 40px;
@@ -231,21 +236,21 @@ body {
 }
 
 .contact-info__label {
-    font-size: 11px;
+    font-size: 14px;
     font-weight: 500;
     text-transform: uppercase;
     color: #4B2F94;
 }
 
 .contact-info__value {
-    font-size: 18px;
+    font-size: 30px;
     font-weight: 600;
     color: #2E1A6E;
     text-decoration: none;
 }
 
 .contact-info__note {
-    font-size: 13px;
+    font-size: 20px;
     color: #5C5C5C;
 }
 
@@ -287,7 +292,7 @@ body {
 /* Envoi réussi : vert */
 .contact-form__status--success {
     background-color: #E8F6EE;
-    border-left-color: #1F9D55; /* success de la charte */
+    border-left-color: #4dd4d8; /* success de la charte */
 }
 
 /* Erreur : rouge */
