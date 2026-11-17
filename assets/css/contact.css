@@ -70,7 +70,6 @@ body {
     color: #2E1A6E;
 }
 
-
 .contact-hero__form {
     width: 600px;
 }
@@ -136,7 +135,6 @@ body {
     color: #5C5C5C;
 }
 
-
 .contact-form__input--select {
     appearance: none;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%232E1A6E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
@@ -178,7 +176,7 @@ body {
 }
 
 .button {
-    display:block;
+    display: block;
     font-family: inherit;
     font-size: 14px;
     font-weight: 600;
@@ -192,7 +190,6 @@ body {
     background-color: #2E1A6E;
     color: #FFFFFF;
     align-self: flex-start;
-
 }
 
 .button--dark:hover {
@@ -247,8 +244,12 @@ body {
     text-decoration: none;
 }
 
+.contact-info__note {
+    font-size: 13px;
+    color: #5C5C5C;
+}
 
-/*erors*/
+/* Erreurs */
 .contact-form__error {
     font-size: 13px;
     line-height: 20px;
@@ -273,9 +274,7 @@ body {
     outline-offset: 2px;
 }
 
-
-
-/* la boîte du message */
+/* La boîte du message */
 .contact-form__status {
     display: flex;
     flex-direction: column;
@@ -285,26 +284,25 @@ body {
     border-left: 4px solid; /* la couleur vient du modificateur */
 }
 
-/* envoi réussi : vert */
+/* Envoi réussi : vert */
 .contact-form__status--success {
     background-color: #E8F6EE;
     border-left-color: #1F9D55; /* success de la charte */
 }
 
-/* erreur : rouge */
+/* Erreur : rouge */
 .contact-form__status--error {
     background-color: #FBECEC;
     border-left-color: #D64545; /* error de la charte */
 }
 
-/* titre du message */
+/* Titre du message */
 .contact-form__status-title {
     font-size: 21px;
     font-weight: 600;
-    color: #2E1A6E; 
+    color: #2E1A6E;
 }
 
-/* le titre prend la couleur du message */
 .contact-form__status--success .contact-form__status-title {
     color: #1F9D55;
 }
@@ -313,8 +311,159 @@ body {
     color: #D64545;
 }
 
-/* texte du message */
 .contact-form__status-text {
     font-size: 15px;
-    color: #1E263A; 
+    color: #1E263A;
+}
+
+
+body.dark {
+    background: radial-gradient(54.93% 54.93% at 90.42% 100%, rgba(3, 170, 176, 0.35) 0%, rgba(3, 170, 176, 0) 69.71%),
+    linear-gradient(135.13deg, #2E1A6E 0.76%, #1E263A 59.29%, #1E263A 98.94%);
+    color: #E3E6EC;
+    min-height: 100vh;
+}
+
+body.dark .contact-hero__overline {
+    color: #4DD4D8;
+}
+
+body.dark .contact-hero__title {
+    color: #FFFFFF;
+}
+
+body.dark .contact-hero__accent {
+    text-decoration-color: #FFFFFF;
+}
+
+body.dark .contact-hero__description {
+    color: #E3E6EC;
+}
+
+body.dark .contact-hero__promises {
+    border-top-color: #FFFFFF;
+}
+
+body.dark .contact-hero__promise {
+    border-bottom-color: #5C5C5C;
+}
+
+body.dark .contact-hero__promise-label {
+    color: #DCDCDC;
+}
+
+body.dark .contact-hero__promise-value {
+    color: #FFFFFF;
+}
+
+body.dark .contact-form {
+    background-color: rgba(30, 38, 58, 0.62);
+    border-color: #5C5C5C;
+}
+
+body.dark .contact-form__title {
+    color: #FFFFFF;
+}
+
+body.dark .contact-form__hint {
+    color: #DCDCDC;
+}
+
+body.dark .contact-form__required {
+    color: #4DD4D8;
+}
+
+body.dark .contact-form__label {
+    color: #FFFFFF;
+}
+
+body.dark .contact-form__input {
+    color: #FFFFFF;
+    background-color: rgba(30, 38, 58, 0.88);
+    border-color: #5C5C5C;
+}
+
+body.dark .contact-form__input::placeholder {
+    color: #DCDCDC;
+}
+
+body.dark .contact-form__input:focus {
+    outline: none;
+    border-color: #4DD4D8;
+}
+
+body.dark .contact-form__input--select {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%234DD4D8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+}
+
+body.dark .contact-form__checkbox {
+    accent-color: #03AAB0;
+}
+
+body.dark .contact-form__consent-label {
+    color: #E3E6EC;
+}
+
+body.dark .contact-form__link {
+    color: #4DD4D8;
+    text-decoration-color: #4DD4D8;
+}
+
+body.dark .button--dark {
+    background-color: #03AAB0;
+    color: #1E263A;
+}
+
+body.dark .button--dark:hover {
+    background-color: #4DD4D8;
+}
+
+body.dark .contact-info__overline {
+    color: #4DD4D8;
+}
+
+body.dark .contact-info__title {
+    color: #FFFFFF;
+}
+
+body.dark .contact-info__item {
+    border-top-color: #4DD4D8;
+}
+
+body.dark .contact-info__label {
+    color: #4DD4D8;
+}
+
+body.dark .contact-info__value {
+    color: #FFFFFF;
+}
+
+body.dark .contact-info__note {
+    color: #DCDCDC;
+}
+
+body.dark .contact-form__status--success {
+    background-color: rgba(31, 157, 85, 0.16);
+    border-left-color: #1F9D55;
+}
+
+body.dark .contact-form__status--error {
+    background-color: rgba(214, 69, 69, 0.16);
+    border-left-color: #D64545;
+}
+
+body.dark .contact-form__status-title {
+    color: #FFFFFF;
+}
+
+body.dark .contact-form__status--success .contact-form__status-title {
+    color: #4DD4D8;
+}
+
+body.dark .contact-form__status--error .contact-form__status-title {
+    color: #F87171;
+}
+
+body.dark .contact-form__status-text {
+    color: #E3E6EC;
 }
