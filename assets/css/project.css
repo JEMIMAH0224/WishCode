@@ -8,38 +8,31 @@
 
 body {
     font-family: 'IBM Plex Sans', sans-serif;
-    color: #1E263A; /* ink 900 */
+    color: #1E263A; 
     background: linear-gradient(135.13deg, #E7E2F5 0.76%, #FFFFFF 49.85%, #CDEEEE 98.94%);
     min-height: 100vh;
 }
 
 .projects-hero {
-    width: 100%;
-    padding: 100px 100px 64px 100px;
+    width: 80%;
+    padding: 100px 0 64px 0;
+    margin: auto;
 }
 
-.projects-hero__main {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    gap: 24px;
-}
 
 .projects-hero__overline {
-    font-size: 11px;
-    line-height: 16px;
+    font-size: 14px;
     font-weight: 500;
-    letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: #4B2F94; /* indigo 700 */
+    color: #4B2F94; 
     margin-bottom: 24px;
 }
 
 .projects-hero__title {
     font-size: 56px;
-    line-height: 64px;
     font-weight: 600;
-    color: #2E1A6E; /* indigo 900 */
+    color: #2E1A6E; 
+    padding-bottom: 24px;
 }
 
 .projects-hero__accent {
@@ -49,13 +42,9 @@ body {
     text-underline-offset: 10px;
 }
 
-.projects-hero__content--right {
-    width: 397px;
-}
 
 .projects-hero__description {
-    font-size: 17px;
-    line-height: 27px;
+    font-size: 20px;
     color: #1E263A;
 }
 
@@ -75,7 +64,7 @@ body {
     display:flex;
     align-items: center;
     padding: 9px 16px;
-    font-size: 13px;
+    font-size: 16px;
     font-weight: 600;
     color: #1E263A;
     text-decoration: none;
@@ -96,8 +85,8 @@ body {
 
 
 .projects-list {
-    width: 100%;
-    padding: 0 100px;
+    width:80%;
+    margin: auto;
 }
 
 .project-details {
@@ -111,29 +100,29 @@ body {
 .project-details--reverse {
     display: flex;
     flex-direction: row-reverse;
+    gap: 24px;
 }
 
 .project-details__image {
-    width: 713px;
+    width: 50%;
+    max-width: 800px;    
     flex-shrink: 0;/* flex:shrink:0 pour que l'image ne rétrécisse pas si le texte est trop long */
 }
 
 .project-details__image img {
     display: block;
     width: 100%;
-    height: 540px;
-    object-fit: cover; /* l'image remplit le cadre sans être déformée */
+    height: 540px;       /* la hauteur de 1440 */
+    object-fit: cover;
     border-radius: 4px;
-    background-color: #E3E6EC; /* gris en attendant l'image */
 }
 
 .project-details__content {
-    width: 100%;
-    max-width: 700px;
+    width: 40%;
 }
 
 .project-details__overline {
-    font-size: 11px;
+    font-size: 14px;
     font-weight: 500;
     text-transform: uppercase;
     color: #4B2F94;
@@ -148,7 +137,7 @@ body {
 }
 
 .project-details__resume {
-    font-size: 15px;
+    font-size: 20px;
     line-height: 24px;
     color: #5C5C5C;
     margin-bottom: 24px;
@@ -162,7 +151,7 @@ body {
 .project-details__item {
     display: flex;
     flex-direction: row;
-    align-items: flex-start;
+    align-items: center;
     padding: 14px 0;
     border-bottom: 1px solid #E3E6EC;
 }
@@ -170,15 +159,15 @@ body {
 .project-details__label {
     width: 120px;
     flex-shrink: 0;       /* le titre ne rétrécit jamais */
-    margin-right: 16px;   /* espace entre le titre et la valeur (à la place de gap) */
-    font-size: 13px;
+    margin-right: 60px;   /* espace entre le titre et la valeur (à la place de gap) */
+    font-size: 25px;
     line-height: 20px;    /* même hauteur de ligne que la valeur : ils sont alignés */
     font-weight: 600;
     color: #2E1A6E;
 }
 
 .project-details__value {
-    font-size: 13px;
+    font-size: 17px;
 }
 
 .project-details__tags {
@@ -190,7 +179,7 @@ body {
 }
 
 .project-details__tag {
-    font-size: 12px;
+    font-size: 15px;
     color: #2E1A6E;
     background-color: rgba(255, 255, 255, 0.72);
     border: 1px solid #E3E6EC;
@@ -199,7 +188,7 @@ body {
 }
 
 .project-details__link {
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 600;
     color: #4B2F94;
     text-decoration: underline;
@@ -212,7 +201,9 @@ body {
 }
 
 .quote-cta {
-    padding: 0 100px 120px 100px;
+    width: 80%;
+    margin: auto;
+    padding: 0 0 100px 0;
 }
 
 .quote-cta__box {
@@ -226,7 +217,7 @@ body {
 }
 
 .quote-cta__eyebrow {
-    font-size: 11px;
+    font-size: 14px;
     font-weight: 500;
     text-transform: uppercase;
     color: #4DD4D8;
@@ -241,7 +232,7 @@ body {
 }
 
 .quote-cta__info {
-    font-size: 17px;
+    font-size: 20px;
     color: #DCDCDC;
 }
 
@@ -263,6 +254,7 @@ body {
 .button--primary {
     background-color: #03AAB0;
     color: #1E263A;
+    font-size: 16px;
 }
 
 .button--primary:hover {
@@ -279,9 +271,7 @@ body {
     background-color: rgba(255, 255, 255, 0.1);
 }
 
-/* ==========================================================================
-   Thème Sombre
-   ========================================================================== */
+/* Thème Sombre */
 
 body.dark {
     background: radial-gradient(54.93% 54.93% at 90.42% 100%, rgba(3, 170, 176, 0.35) 0%, rgba(3, 170, 176, 0) 69.71%),
