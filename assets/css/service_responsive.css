@@ -1,63 +1,180 @@
+@media (width <= 68em) {
 
-@media (max-width: 768px) {
-
-    .service-hero {
-        padding: 32px 0 32px 0;
-    }
-
-   
-
-    .eyebrow {
-        margin-bottom: 16px;
+    .service-hero,
+    .service-detail,
+    .technology-section,
+    .working-methods,
+    .quote-cta {
+        width: auto;
+        padding-left: 40px;
+        padding-right: 40px;
     }
 
     .service-hero__title {
         font-size: 44px;
+        line-height: 52px;
     }
 
-    .service-hero__description {
-        margin-bottom: 16px;
-    }
-
-    .service-hero .button {
-        display: block;
-        text-align: center;
-    }
-
-    .service-hero__subnav {
-        margin-top: 24px;
-        padding-top: 8px;
-    }
-
-
-    .service-detail {
-        padding: 0 0 24px 0;
-    }
 
     .service-detail__content {
         display: flex;
         flex-direction: column;
-        padding-top: 32px;
-        padding-bottom: 12px !important;
-
     }
 
     .service-detail__title {
-        font-size: 26px;
+        font-size: 28px;
+        line-height: 36px;
+    }
+
+    .service-detail__description {
+        font-size: 17px;
+        line-height: 27px;
     }
 
     .service-detail__tags {
         flex-wrap: wrap;
     }
 
+    .service-detail__tags li {
+        font-size: 15px;
+    }
+
     .service-detail__offers {
-        width: 100%;
+        margin-bottom: 24px;
+    }
+
+    .service-detail__content > .text-link {
+        order: 1;     /* le lien "Demander un devis" passe à la fin */
+        align-self: flex-start;
+        font-size: 16px;
+    }
+
+    .service-offer__title {
+        font-size: 21px;
+        line-height: 28px;
+    }
+
+    .service-offer__description,
+    .service-offer__price {
+        font-size: 17px;
+        line-height: 27px;
+    }
+
+
+    .technology-section__list {
+        flex-wrap: wrap;      /* les technologies passent à la ligne si elles ne tiennent pas */
+        justify-content: space-between;
+        gap: 16px 40px;
+    }
+
+    .technology-section__list li {
+        font-size: 18px;
+   
+    }
+
+
+    .working-methods__cards {
+        flex-wrap: wrap;
+    }
+
+    .method-card {
+        flex: 1 1 280px;      /* chaque carte fait au moins 280px */
+    }
+
+    .method-card__title {
+        font-size: 21px;
+        line-height: 28px;
+    }
+
+    .method-card__description {
+        font-size: 17px;
+        line-height: 27px;
+    }
+
+
+    .quote-cta__box {
+        flex-direction: row;
+        align-items: center;
+        gap: 40px;
+        padding: 48px 40px;
+    }
+
+    .quote-cta__title {
+        font-size: 34px;
+        line-height: 42px;
+    }
+
+    .quote-cta__info {
+        font-size: 17px;
+        line-height: 27px;
+    }
+
+    .quote-cta__actions {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .quote-cta__actions .button--primary,
+    .quote-cta__actions .button--secondary {
+        display: block;
+        text-align: center;
+    }
+}
+
+
+@media (width <= 48em) {
+
+    .service-hero,
+    .service-detail,
+    .technology-section,
+    .working-methods,
+    .quote-cta {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .eyebrow {
+        font-size: 12px;
+        margin-bottom: 12px;
+    }
+
+
+    .service-hero {
+        padding-top: 48px;
+        padding-bottom: 40px;
+    }
+
+    .service-hero__title {
+        font-size: 34px;
+        line-height: 42px;
+    }
+
+
+    .service-detail__content {
+        padding-top: 32px;
+        padding-bottom: 24px;
+    }
+
+    .service-detail__title {
+        font-size: 26px;
+        line-height: 34px;
+    }
+
+    .service-detail__description {
+        font-size: 15px;
+        line-height: 24px;
+    }
+
+    .service-detail__tags li {
+        font-size: 13px;
+    }
+
+    .service-detail__offers {
         margin-bottom: 16px;
     }
 
     .service-detail__content > .text-link {
-        order: 1;
-        align-self: flex-start;
+        font-size: 15px;
     }
 
     .service-offer {
@@ -65,17 +182,27 @@
         padding: 16px 0;
     }
 
-    .service-offer__price {
-        font-size: 13px;
+    .service-offer__title {
+        font-size: 17px;
+        line-height: 24px;
     }
 
+    .service-offer__description {
+        font-size: 13px;
+        line-height: 20px;
+    }
+
+    .service-offer__price {
+        font-size: 13px;
+        line-height: 20px;
+    }
+
+
     .technology-section {
-        padding: 30px 0 24px;
+        padding-bottom: 72px;
     }
 
     .technology-section__list {
-        flex-wrap: wrap;
-        justify-content: flex-start;
         gap: 8px;
         margin-top: 16px;
         padding: 0;
@@ -86,18 +213,19 @@
     .technology-section__list li {
         font-size: 13px;
         padding: 10px 12px;
-        background-color: rgba(255, 255, 255, 0.72);
-        border: 1px solid #E3E6EC;
-        border-radius: 4px;
+        background-color: #1E263A;
+        border: 1px solid #5C5C5C;
+        border-radius: 5px;
     }
 
 
     .working-methods {
-        padding: 30px 0 24px 0;
+        padding-bottom: 72px;
     }
 
     .working-methods__title {
         font-size: 26px;
+        line-height: 34px;
         margin-bottom: 32px;
     }
 
@@ -107,32 +235,39 @@
     }
 
     .method-card {
+        flex: none;           /* on annule le "au moins 280px" de la tablette */
         padding: 24px;
     }
 
+    .method-card__title {
+        font-size: 18px;
+        line-height: 26px;
+    }
+
+    .method-card__description {
+        font-size: 15px;
+        line-height: 24px;
+    }
+
+
     .quote-cta {
-        padding: 0 0 72px 0;
+        padding-bottom: 72px;
     }
 
     .quote-cta__box {
         flex-direction: column;
-        align-items: stretch;
+        align-items: stretch;     /* boutons sur toute la largeur */
         gap: 24px;
         padding: 40px 24px;
     }
 
     .quote-cta__title {
-        font-size: 34px;
+        font-size: 26px;
+        line-height: 34px;
     }
 
-    .quote-cta__actions {
-        flex-direction: column;
-        gap: 12px;
+    .quote-cta__info {
+        font-size: 15px;
+        line-height: 24px;
     }
-
-    .quote-cta__actions .button {
-        display: block;
-        text-align: center;
-    }
-
 }

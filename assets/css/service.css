@@ -305,7 +305,7 @@ body {
     background-color: rgba(255, 255, 255, 0.1);
 }
 
-/* Thème Sombre */
+/* Theme Sombre */
 
 body.dark {
     background: radial-gradient(54.93% 54.93% at 90.42% 100%, rgba(3, 170, 176, 0.35) 0%, rgba(3, 170, 176, 0) 69.71%),
@@ -351,7 +351,7 @@ body.dark .service-detail__title {
 }
 
 body.dark .service-detail__description {
-    color: #DCDCDC; /* Alto */
+    color: #DCDCDC; 
 }
 
 body.dark .service-detail__tags li {
@@ -374,7 +374,7 @@ body.dark .service-offer {
 }
 
 body.dark .service-offer:first-child {
-    border-top-color: #5C5C5C; /* Scorpion */
+    border-top-color: #5C5C5C; 
 }
 
 body.dark .service-offer:last-child {
@@ -386,11 +386,11 @@ body.dark .service-offer__title {
 }
 
 body.dark .service-offer__description {
-    color: #DCDCDC; /* Alto */
+    color: #DCDCDC; 
 }
 
 body.dark .service-offer__price {
-    color: #FFFFFF; /* White */
+    color: #FFFFFF; 
 }
 
 body.dark .technology-section__list li {
@@ -409,7 +409,7 @@ body.dark .method-card {
 }
 
 body.dark .method-card > .eyebrow {
-    color: #4DD4D8; /* Viking */
+    color: #4DD4D8; 
 }
 
 body.dark .method-card__title {
@@ -417,10 +417,10 @@ body.dark .method-card__title {
 }
 
 body.dark .method-card__description {
-    color: #DCDCDC; /* Alto */
+    color: #DCDCDC; 
 }
 
-hhbody.dark .quote-cta__box {
+body.dark .quote-cta__box {
     background-color: #2E1A6E; 
     border: 1px solid #4B2F94; 
 }
@@ -438,8 +438,8 @@ body.dark .quote-cta__info {
 }
 
 body.dark .button--primary {
-    background-color: #03AAB0; /* Bondi Blue */
-    color: #1E263A; /* Mirage */
+    background-color: #03AAB0; 
+    color: #1E263A; 
 }
 
 body.dark .button--primary:hover {
