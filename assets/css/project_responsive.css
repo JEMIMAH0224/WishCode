@@ -1,11 +1,3 @@
-/* ===================================================
-   PAGE PROJETS : RESPONSIVE
-   1. Tablette (1088px et moins)
-   2. Mobile   (768px et moins), toujours APRÈS la tablette
-   =================================================== */
-
-
-/* ===== 1. Tablette ===== */
 @media (width <= 68em) {
 
     .projects-hero {
@@ -26,12 +18,10 @@
 
     .projects-hero__title {
         font-size: 44px;
-        line-height: 52px;
     }
 
     .projects-hero__description {
         font-size: 17px;
-        line-height: 27px;
     }
 
     .projects-hero__filter {
@@ -65,17 +55,15 @@
     }
 
     .project-details__content {
-        width: 100%;                  /* CORRIGÉ : on annule le width: 40% du desktop */
+        width: 100%;                  
     }
 
     .project-details__title {
         font-size: 30px;
-        line-height: 38px;
     }
 
     .project-details__resume {
         font-size: 17px;
-        line-height: 27px;
     }
 
     .project-details__item {
@@ -84,7 +72,6 @@
 
     .project-details__label {
         font-size: 17px;
-        line-height: 24px;
         margin-right: 24px;
     }
 
@@ -102,12 +89,10 @@
 
     .quote-cta__title {
         font-size: 34px;
-        line-height: 42px;
     }
 
     .quote-cta__info {
         font-size: 16px;
-        line-height: 27px;
     }
 
     .quote-cta__actions {
@@ -121,7 +106,6 @@
 }
 
 
-/* ===== 2. Mobile ===== */
 @media (width <= 48em) {
 
     .projects-hero {
@@ -135,7 +119,6 @@
 
     .projects-hero__title {
         font-size: 34px;
-        line-height: 42px;
         padding-bottom: 8px;
     }
 
@@ -175,13 +158,11 @@
 
     .project-details__title {
         font-size: 26px;
-        line-height: 34px;
         margin-bottom: 12px;
     }
 
     .project-details__resume {
         font-size: 15px;
-        line-height: 24px;
         margin-bottom: 20px;
     }
 
@@ -197,12 +178,10 @@
         width: 100px;
         margin-right: 12px;
         font-size: 13px;
-        line-height: 20px;
     }
 
     .project-details__value {
         font-size: 13px;
-        line-height: 20px;
     }
 
 
@@ -219,12 +198,10 @@
 
     .quote-cta__title {
         font-size: 25px;
-        line-height: 34px;
     }
 
     .quote-cta__info {
         font-size: 15px;
-        line-height: 24px;
     }
 
     .quote-cta__actions {
