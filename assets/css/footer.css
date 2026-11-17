@@ -195,23 +195,27 @@ body.dark .footer__logo-img--dark {
 }
 
 @media (min-width: 768px) and (max-width: 1024px) {
-    .container {
-        grid-template-columns: repeat(12, 1fr);
-        column-gap: 1.5rem;
-        row-gap: 2rem;
+    .container,
+    .footer-container-bottom {
+        padding-left: 10%;
+        padding-right: 10%;
     }
 
-    .footer-brand {
-        grid-column: span 6;
+    .container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-width: 680px;
+        margin: 0 auto;
+        padding-left: 24px;
+        padding-right: 24px;
+        column-gap: 4rem;
+        row-gap: 2.5rem;
     }
-    .footer-contact {
-        grid-column: span 6;
-    }
-    .footer-nav {
-        grid-column: span 6;
-    }
+
+    .footer-brand,
+    .footer-contact,
+    .footer-nav,
     .footer-legal {
-        grid-column: span 6;
+        grid-column: span 1;
     }
 }
 
