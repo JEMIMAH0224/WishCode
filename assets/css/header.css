@@ -18,15 +18,14 @@
     align-items: center;
     justify-content: space-between;
 
-    padding: 0 0.625rem; /* 10px */
-    width: calc(100% - 3rem); /* Garde 1.5rem (24px) de marge latérale en mobile */
-    max-width: 22.875rem; /* 366px max-width */
-    min-height: 3.5rem; /* 56px */
+    padding: 0 0.625rem;
+    width: 95%;
+    min-height: 3.5rem;
     margin: 1rem auto 0 auto;
 
     background: var(--header-bg);
     border: 0.0625rem solid var(--header-border);
-    border-radius: 0.25rem; /* 4px */
+    border-radius: 0.25rem;
     box-shadow: var(--header-shadow);
     backdrop-filter: blur(0.5rem);
 
@@ -59,7 +58,7 @@ body.dark .header {
 }
 
 .header__logo-img {
-    height: 2.125rem;
+    height: 4rem;
     width: auto;
     display: none !important;
 }
@@ -222,11 +221,10 @@ body.dark .header__theme-icon--sun {
 
 @media (min-width: 64rem) {
     .header {
-        width: calc(100% - 4vw) !important;
-        max-width: 100% !important;
+        width: 95% !important;
         height: 6.25rem !important;
-        padding: 0 5.0625rem 0 5.0625rem !important;
-        margin: 1rem 2vw 0 2vw !important;
+        padding: 0 4.0625rem 0 4.0625rem !important;
+        margin: 1rem auto 0 auto !important;
 
         flex-wrap: nowrap;
         justify-content: space-between;
@@ -245,7 +243,6 @@ body.dark .header__theme-icon--sun {
         display: none !important;
     }
 
-    /* Logos Desktop */
     .header__logo-container {
         flex-shrink: 0;
         order: initial;
@@ -295,6 +292,7 @@ body.dark .header__theme-icon--sun {
 
     .header__nav-item {
         border-bottom: none;
+
     }
 
     .header__nav-number {
