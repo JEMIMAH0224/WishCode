@@ -279,7 +279,7 @@ body.dark {
 }
 
 body.dark .projects-hero__overline {
-    color: #4DD4D8; /* Viking */
+    color: #4DD4D8; 
 }
 
 body.dark .projects-hero__title {
@@ -291,16 +291,15 @@ body.dark .projects-hero__accent {
 }
 
 body.dark .projects-hero__description {
-    color: #E3E6EC; /* Athens Gray */
+    color: #E3E6EC; 
 }
 
-/* Filtrage / Tabs */
 body.dark .projects-hero__filter {
-    border-top-color: #5C5C5C; /* Scorpion */
+    border-top-color: #5C5C5C; 
 }
 
 body.dark .projects-hero__filter-list a {
-    background-color: rgba(30, 38, 58, 0.62); /* Mirage 62% */
+    background-color: rgba(30, 38, 58, 0.62); 
     border-color: #5C5C5C;
     color: #E3E6EC;
 }
@@ -310,19 +309,18 @@ body.dark .projects-hero__filter-list a:hover {
     color: #FFFFFF;
 }
 
-/* Filtre actif ("Tous") */
 body.dark .projects-hero__filter-list li:first-child a {
-    background-color: #03AAB0; /* Bondi Blue */
+    background-color: #03AAB0; 
     border-color: #03AAB0;
-    color: #1E263A; /* Mirage */
+    color: #1E263A; 
 }
 
 body.dark .project-details__image img {
-    background-color: rgba(92, 92, 92, 0.38); /* Scorpion 38% */
+    background-color: rgba(92, 92, 92, 0.38); 
 }
 
 body.dark .project-details__overline {
-    color: #4DD4D8; /* Viking */
+    color: #4DD4D8; 
 }
 
 body.dark .project-details__title {
@@ -330,7 +328,7 @@ body.dark .project-details__title {
 }
 
 body.dark .project-details__resume {
-    color: #DCDCDC; /* Alto */
+    color: #DCDCDC; 
 }
 
 body.dark .project-details__info {
@@ -365,8 +363,8 @@ body.dark .project-details__link:hover {
 }
 
 body.dark .quote-cta__box {
-    background-color: #2E1A6E; /* Meteorite */
-    border: 1px solid #4B2F94; /* Minsk */
+    background-color: #2E1A6E; 
+    border: 1px solid #4B2F94; 
 }
 
 body.dark .quote-cta__eyebrow {
