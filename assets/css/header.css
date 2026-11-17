@@ -219,11 +219,11 @@ body.dark .header__theme-icon--sun {
 }
 
 
-@media (min-width: 64rem) {
+@media (min-width: 68rem) {
     .header {
         width: 90% !important;
         height: 6.25rem !important;
-        padding: 0 4.25% !important;
+        padding: 0 5.5556% !important;
         margin: 1rem auto 0 auto !important;
 
         flex-wrap: nowrap;
@@ -237,7 +237,6 @@ body.dark .header__theme-icon--sun {
         flex-shrink: 0;
         margin: 0 !important;
         order: initial;
-        margin-right: 1.25rem !important;
     }
 
     .header__menu-toggle {
@@ -245,7 +244,6 @@ body.dark .header__theme-icon--sun {
     }
 
     .header__logo-container {
-        padding: 0 0 0 1rem;
         flex-shrink: 0;
         order: initial;
         align-self: initial;
