@@ -89,7 +89,6 @@ body {
 
 .contact-form__title {
     font-size: 30px;
-    line-height: 34px;
     font-weight: 600;
     color: #2E1A6E;
     margin-bottom: 6px;
@@ -257,7 +256,6 @@ body {
 /* Erreurs */
 .contact-form__error {
     font-size: 13px;
-    line-height: 20px;
     color: #D64545;
     margin-top: 6px;
 }

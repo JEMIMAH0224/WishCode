@@ -20,7 +20,6 @@
 
     .contact-hero__title {
         font-size: 44px;
-        line-height: 52px;
     }
 
     .contact-hero__form {
@@ -55,13 +54,11 @@
 
     .contact-hero__title {
         font-size: 34px;
-        line-height: 42px;
         margin-bottom: 16px;
     }
 
     .contact-hero__description {
         font-size: 15px;
-        line-height: 24px;
         margin-bottom: 24px;
     }
 
@@ -76,7 +73,6 @@
 
     .contact-form__title {
         font-size: 21px;
-        line-height: 28px;
     }
 
     .contact-form__row {

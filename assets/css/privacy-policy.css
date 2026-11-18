@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+
 * {
     margin: 0;
     padding: 0;
@@ -6,7 +8,7 @@
 
 body {
     font-family: 'IBM Plex Sans', sans-serif;
-    color: #1E263A; /* ink 900 */
+    color: #1E263A; 
     background: linear-gradient(135.13deg, #E7E2F5 0.76%, #FFFFFF 49.85%, #CDEEEE 98.94%);
     min-height: 100vh;
 }
@@ -157,9 +159,7 @@ body {
     margin-bottom: 70px;
 }
 
-/* ==========================================================================
-   Thème Sombre
-   ========================================================================== */
+/* Thème Sombre*/
 
 body.dark {
     background: radial-gradient(54.93% 54.93% at 90.42% 100%, rgba(3, 170, 176, 0.35) 0%, rgba(3, 170, 176, 0) 69.71%),
@@ -169,7 +169,7 @@ body.dark {
 }
 
 body.dark .privacy-hero__overline {
-    color: #4DD4D8; /* Viking */
+    color: #4DD4D8; 
 }
 
 body.dark .privacy-hero__title {
@@ -181,7 +181,7 @@ body.dark .privacy-hero__accent {
 }
 
 body.dark .privacy-hero__description {
-    color: #E3E6EC; /* Athens Gray */
+    color: #E3E6EC; 
 }
 
 body.dark .privacy-policy__title {
@@ -202,7 +202,7 @@ body.dark .privacy-policy__link:hover {
 }
 
 body.dark .privacy-policy__table {
-    border-color: #5C5C5C; /* Scorpion */
+    border-color: #5C5C5C; 
     background-color: transparent;
 }
 
@@ -216,7 +216,7 @@ body.dark .privacy-policy__row:nth-child(odd) {
 
 body.dark .privacy-policy__row--head,
 body.dark .privacy-policy__row--head:nth-child(odd) {
-    background-color: rgba(30, 38, 58, 0.88); /* Mirage */
+    background-color: rgba(30, 38, 58, 0.88); 
     border-bottom: 1px solid #5C5C5C;
 }
 
@@ -225,14 +225,13 @@ body.dark .privacy-policy__head-cell {
 }
 
 body.dark .privacy-policy__cell {
-    color: #DCDCDC; /* Alto */
+    color: #DCDCDC; 
 }
 
 body.dark .privacy-policy__cell--title {
     color: #FFFFFF;
 }
 
-/* Date de mise à jour */
 body.dark .privacy-policy__date {
     border-top-color: rgba(255, 255, 255, 0.2);
     color: #DCDCDC;
