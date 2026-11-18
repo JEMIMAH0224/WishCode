@@ -41,7 +41,6 @@
     .about-banner__title {
         margin-bottom: 20px;
         font-size: 38px;
-        letter-spacing: -1px;
     }
 
     .about-banner__title-underline {
@@ -97,7 +96,6 @@
 
     .about-our-story__title {
         font-size: 34px;
-        letter-spacing: -0.5px;
     }
 
     .about-our-story__paragraph {

@@ -38,6 +38,7 @@ body {
     grid-template-columns: 1fr;
     align-content: center;
     gap: 24px;
+    padding-top: 50px;
 
     min-width: 0;
 }
@@ -181,17 +182,20 @@ body {
     display: flex;
     justify-content: flex-end;
     align-items: center;
-
     min-width: 0;
+    width: 100%;
 }
 
 .home-banner__image img {
     display: block;
-
-    width: min(100%, 485px);
-    height: auto;
-
+    width: 100%;
+    height: 525px;
     object-fit: contain;
+    object-position: right center;
+}
+
+.home-banner__image-dark {
+    display: none !important;
 }
 
 
@@ -884,6 +888,14 @@ body.dark .home-banner__list {
 
 body.dark .home-banner__list li::marker {
     color: #4DD4D8;
+}
+
+body.dark .home-banner__image-light {
+    display: none !important;
+}
+
+body.dark .home-banner__image-dark {
+    display: block !important;
 }
 
 body.dark .home-concept__agency {
