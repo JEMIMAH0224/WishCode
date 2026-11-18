@@ -219,7 +219,7 @@ body.dark .header__theme-icon--sun {
 }
 
 
-@media (min-width: 1089px) {
+@media (min-width: 68.0625em) {
     .header {
         width: 90% !important;
         height: 6.25rem !important;
