@@ -7,8 +7,7 @@
 }
 
 body {
-    box-sizing: border-box;
-    overflow-x: hidden;
+    min-height: 100vh;
 
     background: linear-gradient(
         135.13deg,
@@ -25,8 +24,10 @@ body {
     display: grid;
     grid-template-columns: 1.5fr 1fr;
     align-items: center;
-    column-gap: 80px;
-    padding: 80px 100px;
+    gap: 64px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 25px 0 20px;
     color: #1E263A;
 }
 
@@ -40,7 +41,6 @@ body {
     color: #2E1A6E;
     font-size: 14px;
     font-weight: 600;
-    letter-spacing: 1px;
     text-transform: uppercase;
 }
 
@@ -48,10 +48,8 @@ body {
     max-width: 850px;
     margin-bottom: 24px;
     color: #2E1A6E;
-    font-size: 64px;
+    font-size: 56px;
     font-weight: 600;
-    line-height: 1.15;
-    letter-spacing: -2px;
 }
 
 .about-banner__title-underline {
@@ -64,8 +62,7 @@ body {
 .about-banner__paragraph {
     max-width: 650px;
     color: #5C5C5C;
-    font-size: 18px;
-    line-height: 1.7;
+    font-size: 20px;
 }
 
 .about-banner__list {
@@ -97,19 +94,22 @@ body {
     color: #5C5C5C;
     font-size: 14px;
     font-weight: 500;
+    text-align: left;
 }
 
 .about-banner__list-description {
     color: #2E1A6E;
     font-size: 20px;
     font-weight: 600;
-    line-height: 1.4;
+    text-align: right;
 }
 
 
 /* Section 2 — Our Story */
 .about-our-story {
-    padding: 20px 100px 80px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 60px 0 80px;
     color: #1E263A;
 }
 
@@ -117,8 +117,8 @@ body {
     display: grid;
     grid-template-columns: 35% 65%;
     align-items: start;
-    gap: 0;
-    max-width: 1440px;
+    gap: 5%;
+    width: 100%;
     margin: 0 auto;
     border-top: 1px solid #2E1A6E;
     padding-top: 30px;
@@ -134,7 +134,6 @@ body {
     color: #2E1A6E;
     font-size: 14px;
     font-weight: 600;
-    letter-spacing: 1px;
     text-transform: uppercase;
 }
 
@@ -165,15 +164,12 @@ body {
     color: #2E1A6E;
     font-size: 48px;
     font-weight: 600;
-    line-height: 1.2;
-    letter-spacing: -1px;
 }
 
 .about-our-story__paragraph {
     max-width: 600px;
     color: #5C5C5C;
-    font-size: 16px;
-    line-height: 1.8;
+    font-size: 17px;
 }
 
 .about-our-story__link {
@@ -192,7 +188,9 @@ body {
 
 /* Section 3 — Our Concept */
 .about-our-concept {
-    padding: 20px 100px 80px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 60px 0 80px;
     color: #1E263A;
 }
 
@@ -201,7 +199,7 @@ body {
     grid-template-columns: 35% 65%;
     align-items: start;
     gap: 0;
-    max-width: 1440px;
+    width: 100%;
     margin: 0 auto;
     padding-top: 24px;
     border-top: 1px solid #2E1A6E;
@@ -214,7 +212,6 @@ body {
     color: #2E1A6E;
     font-size: 14px;
     font-weight: 600;
-    letter-spacing: 1px;
     text-transform: uppercase;
 }
 
@@ -226,8 +223,6 @@ body {
     color: #2E1A6E;
     font-size: 48px;
     font-weight: 600;
-    line-height: 1.2;
-    letter-spacing: -1px;
 }
 
 .about-our-concept__list {
@@ -249,32 +244,23 @@ body {
     border-top-color: #03AAB0;
 }
 
-.about-our-concept__item-overline {
-    margin-bottom: 16px;
-    color: #2E1A6E;
-    font-size: 13px;
-    font-weight: 600;
-    letter-spacing: 0.5px;
-    text-transform: uppercase;
-}
-
 .about-our-concept__item-title {
     margin-bottom: 16px;
     color: #2E1A6E;
     font-size: 24px;
     font-weight: 600;
-    line-height: 1.3;
 }
 
 .about-our-concept__item-description {
     color: #5C5C5C;
-    font-size: 16px;
-    line-height: 1.7;
+    font-size: 17px;
 }
 
 /* Section 4 — Our Team */
 .about-team {
-    padding: 20px 100px 80px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 60px 0 80px;
     color: #1E263A;
 }
 
@@ -283,7 +269,7 @@ body {
     grid-template-columns: 35% 65%;
     align-items: start;
     gap: 0;
-    max-width: 1440px;
+    width: 100%;
     margin: 0 auto;
     padding-top: 24px;
     border-top: 1px solid #2E1A6E;
@@ -296,7 +282,6 @@ body {
     color: #2E1A6E;
     font-size: 14px;
     font-weight: 600;
-    letter-spacing: 1px;
     text-transform: uppercase;
 }
 
@@ -308,8 +293,6 @@ body {
     color: #2E1A6E;
     font-size: 48px;
     font-weight: 600;
-    line-height: 1.2;
-    letter-spacing: -1px;
 }
 
 .about-team__list {
@@ -353,7 +336,6 @@ body {
     color: #2E1A6E;
     font-size: 24px;
     font-weight: 600;
-    line-height: 1.3;
 }
 
 .about-team__role {
@@ -361,29 +343,29 @@ body {
     color: #03AAB0;
     font-size: 13px;
     font-weight: 600;
-    letter-spacing: 0.5px;
     text-transform: uppercase;
 }
 
 .about-team__description {
     color: #5C5C5C;
-    font-size: 16px;
-    line-height: 1.7;
+    font-size: 17px;
 }
 
 
 /* Section 5 — Our Working Manner */
 .about-working-manner {
-    padding: 20px 100px 80px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 60px 0 80px;
     color: #1E263A;
 }
 
 .about-working-manner__container {
     display: grid;
-    grid-template-columns: 35% 65%;
+    grid-template-columns: 30% 70%;
     align-items: start;
     gap: 0;
-    max-width: 1440px;
+    width: 100%;
     margin: 0 auto;
     padding-top: 24px;
 }
@@ -395,7 +377,6 @@ body {
     color: #2E1A6E;
     font-size: 14px;
     font-weight: 600;
-    letter-spacing: 1px;
     text-transform: uppercase;
 }
 
@@ -407,8 +388,6 @@ body {
     color: #2E1A6E;
     font-size: 48px;
     font-weight: 600;
-    line-height: 1.2;
-    letter-spacing: -1px;
 }
 
 .about-working-manner__list {
@@ -423,11 +402,11 @@ body {
 
 .about-working-manner__item {
     display: grid;
-    grid-template-columns: 35% 65%;
+    grid-template-columns: 30% 70%;
     align-items: center;
     gap: 0;
     min-width: 0;
-    padding: 24px 0 24px 35%;
+    padding: 24px 0 24px 30%;
     border-top: none;
     border-bottom: 1px solid #D1D1D1;
 }
@@ -439,24 +418,23 @@ body {
     color: #2E1A6E;
     font-size: 24px;
     font-weight: 600;
-    line-height: 1.3;
     text-align: left;
 }
 
 .about-working-manner__item-description {
     grid-column: 2;
     margin: 0;
-    padding-left: 24px;
+    padding-left: 75px;
     color: #5C5C5C;
-    font-size: 16px;
-    line-height: 1.7;
+    font-size: 17px;
     text-align: left;
 }
 
 /* Section — Project Idea */
 .about-project-idea {
-    width: 100%;
-    padding: 0 100px 120px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 0 0 100px;
 }
 
 .about-project-idea__box {
@@ -464,27 +442,35 @@ body {
     justify-content: space-between;
     align-items: center;
     gap: 48px;
+    gap: 48px;
+    padding: 64px 72px;
+
     background-color: #2E1A6E;
     border-radius: 4px;
-    padding: 64px 72px;
 }
 
 .about-project-idea__overline {
+    margin: 0 0 16px;
+
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+
     color: #4DD4D8;
-    margin-bottom: 16px;
 }
 
 .about-project-idea__title {
+    margin: 0 0 16px;
+
     font-size: 44px;
-    line-height: 52px;
     font-weight: 600;
+
     color: #FFFFFF;
-    margin-bottom: 16px;
 }
 
 .about-project-idea__info {
-    font-size: 17px;
-    line-height: 27px;
+    margin: 0;
+    font-size: 20px;
     color: #DCDCDC;
 }
 
@@ -512,7 +498,6 @@ body {
 .about-project-idea__btn-secondary {
     display: inline-block;
     font-size: 14px;
-    line-height: 20px;
     font-weight: 600;
     color: #FFFFFF;
     text-decoration: none;
@@ -526,9 +511,7 @@ body {
     background-color: rgba(255, 255, 255, 0.1);
 }
 
-/* ==========================================================================
-   Thème Sombre 
-   ========================================================================== */
+/* Thème Sombre  */
 
 body.dark {
     background: radial-gradient(54.93% 54.93% at 90.42% 100%, rgba(3, 170, 176, 0.35) 0%, rgba(3, 170, 176, 0) 69.71%),
@@ -542,7 +525,7 @@ body.dark .about-banner {
 }
 
 body.dark .about-banner__agency {
-    color: #4DD4D8; /* Viking */
+    color: #4DD4D8;
 }
 
 body.dark .about-banner__title {
@@ -554,7 +537,7 @@ body.dark .about-banner__title-underline {
 }
 
 body.dark .about-banner__paragraph {
-    color: #E3E6EC; /* Athens Gray */
+    color: #E3E6EC;
 }
 
 body.dark .about-banner__list-items {
@@ -570,14 +553,13 @@ body.dark .about-banner__list-item:first-child {
 }
 
 body.dark .about-banner__list-title {
-    color: #DCDCDC; /* Alto */
+    color: #DCDCDC;
 }
 
 body.dark .about-banner__list-description {
     color: #FFFFFF;
 }
 
-/* 2. Notre Histoire */
 body.dark .about-our-story {
     color: #E3E6EC;
 }
@@ -587,11 +569,11 @@ body.dark .about-our-story__container {
 }
 
 body.dark .about-our-story__overline {
-    color: #4DD4D8; /* Viking */
+    color: #4DD4D8;
 }
 
 body.dark .about-our-story__image {
-    background-color: rgba(92, 92, 92, 0.38); /* Scorpion 38% */
+    background-color: rgba(92, 92, 92, 0.38);
 }
 
 body.dark .about-our-story__title {
@@ -629,10 +611,6 @@ body.dark .about-our-concept__item {
 
 body.dark .about-our-concept__item:first-child {
     border-top: 2px solid #4DD4D8;
-}
-
-body.dark .about-our-concept__item-overline {
-    color: #4DD4D8;
 }
 
 body.dark .about-our-concept__item-title {
@@ -696,8 +674,8 @@ body.dark .about-working-manner__item-description {
 }
 
 body.dark .about-project-idea__box {
-    background-color: #2E1A6E; /* Meteorite */
-    border: 1px solid #4B2F94; /* Minsk */
+    background-color: #2E1A6E;
+    border: 1px solid #4B2F94;
 }
 
 body.dark .about-project-idea__overline {
@@ -713,8 +691,8 @@ body.dark .about-project-idea__info {
 }
 
 body.dark .about-project-idea__btn-primary {
-    background-color: #03AAB0; /* Bondi Blue */
-    color: #1E263A; /* Mirage */
+    background-color: #03AAB0;
+    color: #1E263A;
 }
 
 body.dark .about-project-idea__btn-primary:hover {
