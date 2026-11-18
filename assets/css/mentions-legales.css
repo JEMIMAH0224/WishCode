@@ -98,9 +98,7 @@ body {
     text-decoration-thickness: 2px;
 }
 
-/* ==========================================================================
-   Thème Sombre
-   ========================================================================== */
+/* Thème Sombre */
 
 body.dark {
     background: radial-gradient(54.93% 54.93% at 90.42% 100%, rgba(3, 170, 176, 0.35) 0%, rgba(3, 170, 176, 0) 69.71%),
@@ -114,7 +112,7 @@ body.dark .legal-notice__title {
 }
 
 body.dark .legal-notice__website {
-    color: #4DD4D8; /* Viking */
+    color: #4DD4D8;
 }
 
 /* Sections */
@@ -132,7 +130,7 @@ body.dark .legal-notice__label {
 
 body.dark .legal-notice__value,
 body.dark .legal-notice__paragraph {
-    color: #E3E6EC; /* Athens Gray */
+    color: #E3E6EC;
 }
 
 body.dark .legal-notice__link {
