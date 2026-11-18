@@ -8,7 +8,7 @@
 
 body {
     font-family: 'IBM Plex Sans', sans-serif;
-    color: #1E263A; /* ink 900 */
+    color: #1E263A; 
     background: linear-gradient(135deg, #E7E2F5 0%, #FFFFFF 50%, #CDEEEE 100%);
     min-height: 100vh;
 }
@@ -43,7 +43,7 @@ body {
 
 .framework-hero__description {
     font-size: 17px;
-    font-style: italic; /* c'est une citation */
+    font-style: italic; 
     color: #5C5C5C;
 }
 
@@ -152,7 +152,6 @@ body {
     padding-left: 18px;
     margin-bottom: 8px;
     font-size: 15px;
-    line-height: 24px;
     color: #1E263A;
 }
 
@@ -176,9 +175,7 @@ body {
     color: #2E1A6E;
 }
 
-/* ==========================================================================
-   Thème Sombre
-   ========================================================================== */
+/* Thème Sombre*/
 
 body.dark {
     background: radial-gradient(54.93% 54.93% at 90.42% 100%, rgba(3, 170, 176, 0.35) 0%, rgba(3, 170, 176, 0) 69.71%),
@@ -188,7 +185,7 @@ body.dark {
 }
 
 body.dark .framework-hero__overline {
-    color: #4DD4D8; /* Viking */
+    color: #4DD4D8; 
 }
 
 body.dark .framework-hero__title {
@@ -200,7 +197,7 @@ body.dark .framework-hero__accent {
 }
 
 body.dark .framework-hero__description {
-    color: #DCDCDC; /* Alto */
+    color: #DCDCDC; 
 }
 
 body.dark .framework__title {
@@ -212,7 +209,7 @@ body.dark .framework__text {
 }
 
 body.dark .framework__details {
-    border-color: #5C5C5C; /* Scorpion */
+    border-color: #5C5C5C; 
     background-color: transparent;
 }
 
@@ -233,7 +230,7 @@ body.dark .framework__value {
 }
 
 body.dark .framework__card {
-    background-color: rgba(30, 38, 58, 0.62); /* Mirage 62% */
+    background-color: rgba(30, 38, 58, 0.62); 
     border: 1px solid #5C5C5C;
     border-top: 3px solid #03AAB0;
 }
