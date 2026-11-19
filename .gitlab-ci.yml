@@ -58,14 +58,14 @@ eslint:
   script:
     - npx eslint .
 
-#phpstan:
-#  stage: test
-#  tags:
-#    - pagelab
-#  image: php:8.5-cli-alpine
-#  needs: [build:php]
-#  script:
-#    - vendor/bin/phpstan analyse --no-progress   # level + paths in phpstan.neon
+phpstan:
+  stage: test
+  tags:
+    - pagelab
+  image: php:8.5-cli-alpine
+  needs: [build:php]
+  script:
+    - vendor/bin/phpstan analyse --no-progress   # level + paths in phpstan.neon
 
 # Package
 package:
