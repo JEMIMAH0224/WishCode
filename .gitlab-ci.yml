@@ -50,7 +50,7 @@ eslint:
     - npx eslint .
     - echo "Success"
     - ls -al
-  need:
+  needs:
     - node
     - php
 
@@ -67,7 +67,7 @@ phpstan:
     - apk add --no-cache git unzip
     - curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
     - composer install --no-interaction --no-progress --prefer-dist
-  need:
+  needs:
     - node
     - php
 
