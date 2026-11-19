@@ -7,8 +7,17 @@ stages:
 
 variables:
   PACKAGE_DIR: dist
+  COMPOSER_CACHE_DIR: "$CI_PROJECT_DIR/.composer-cache"
 
-node:
+# Reusable setup: PHP 8.5 + Composer (same as the job that already worked)
+.php_composer:
+  image: php:8.5-cli-alpine
+  before_script:
+    - apk add --no-cache git unzip
+    - curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
+
+# ---------- BUILD ----------
+build:node:
   stage: build
   image: node:26-alpine
   cache:
@@ -16,85 +25,106 @@ node:
       files: [package-lock.json]
     paths: [.npm/]
   script:
-    npm ci --cache .npm --prefer-offline
+    - npm ci --cache .npm --prefer-offline
   artifacts:
     paths: [node_modules/]
     expire_in: 1 hour
 
-php:
+build:php:
   stage: build
-  image: composer:2
+  extends: .php_composer
   cache:
     key:
       files: [composer.lock]
     paths: [.composer-cache/]
   script:
-    COMPOSER_CACHE_DIR=.composer-cache composer install --no-interaction --no-progress --prefer-dist
+    - composer install --no-interaction --no-progress --prefer-dist
   artifacts:
     paths: [vendor/]
     expire_in: 1 hour
 
+# ---------- TEST ----------
 eslint:
-  stage: build
+  stage: test
   image: node:26-alpine
-  tags:
-    - pagelab
-  cache:
-    key:
-      files: [package-lock.json]
-    paths: [.npm/]
+  needs: [build:node]
   script:
-    - echo "Install ESLint"
-    - npm ci --cache .npm --prefer-offline
-    - echo "Run ESLint"
     - npx eslint .
-    - echo "Success"
-    - ls -al
-  needs:
-    - node
-    - php
 
 phpstan:
-  stage: build
+  stage: test
   image: php:8.5-cli-alpine
-  tags:
-    - pagelab
+  needs: [build:php]
+  script:
+    - vendor/bin/phpstan analyse --no-progress   # level + paths in phpstan.neon
+
+# ---------- PACKAGE ----------
+package:
+  stage: package
+  extends: .php_composer
+  needs: [eslint, phpstan]
   cache:
     key:
       files: [composer.lock]
-    paths: [vendor/]
+    paths: [.composer-cache/]
+    policy: pull
   script:
-    - apk add --no-cache git unzip
-    - curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
-    - composer install --no-interaction --no-progress --prefer-dist
-  needs:
-    - node
-    - php
+    # production dependencies only (PHPMailer, no PHPStan)
+    - composer install --no-dev --optimize-autoloader --no-interaction --no-progress --prefer-dist
+    - mkdir -p "$PACKAGE_DIR"
+    - >
+      tar -cf -
+      --exclude=./.git --exclude=./.gitignore --exclude=./.gitlab-ci.yml
+      --exclude=./node_modules --exclude=./.npm --exclude=./.composer-cache
+      --exclude=./phpstan.neon --exclude=./.env --exclude="./$PACKAGE_DIR"
+      --exclude=./package.json --exclude=./package-lock.json
+      --exclude=./composer.json --exclude=./composer.lock
+      --exclude='./eslint.config.*' --exclude=./README.md
+      . | tar -xf - -C "$PACKAGE_DIR"
+    - tar -czf wishcode.tar.gz -C "$PACKAGE_DIR" .
+  artifacts:
+    paths: [wishcode.tar.gz]
+    expire_in: 1 week
 
-test:
-  stage: test
-  tags:
-    - pagelab
-  script:
-    - echo "Test"
-
-package:
-  stage: package
-  tags:
-    - pagelab
-  script:
-    - echo "Package"
-
+# ---------- VALIDATE ----------
 validate:
   stage: validate
-  tags:
-    - pagelab
+  image: php:8.5-cli-alpine
+  needs: [package]
   script:
-    - echo "Validate"
+    - mkdir check && tar -xzf wishcode.tar.gz -C check
+    # 1. every PHP file (outside vendor) must parse
+    - find check -name '*.php' -not -path '*/vendor/*' -print0 | xargs -0 -n1 php -l
+    # 2. PHPMailer must be in the bundle, PHPStan must not
+    - test -d check/vendor/phpmailer/phpmailer
+    - test ! -d check/vendor/phpstan
+    # 3. no secrets or dev files leaked into the bundle
+    - test ! -e check/.env
+    - test ! -d check/.git
+    - test ! -d check/node_modules
+    # 4. entry point exists (adjust to your project)
+    - test -f check/index.php || test -f check/index.html
+    - echo "Package OK"
 
+# ---------- DEPLOY ----------
 deploy:
   stage: deploy
-  tags:
-    - pagelab
+  image: alpine:3
+  needs: [package, validate]
+  environment:
+    name: production
+    url: https://your-school-server.example/wishcode
+  before_script:
+    - apk add --no-cache openssh-client rsync tar
+    - mkdir -p ~/.ssh && chmod 700 ~/.ssh
+    - echo "$SSH_PRIVATE_KEY" | tr -d '\r' > ~/.ssh/id_ed25519
+    - chmod 600 ~/.ssh/id_ed25519
+    - ssh-keyscan -p "${SSH_PORT:-22}" "$DEPLOY_HOST" >> ~/.ssh/known_hosts
   script:
-    - echo "Deploy"
+    - mkdir release && tar -xzf wishcode.tar.gz -C release
+    - >
+      rsync -az --delete --exclude='.env'
+      -e "ssh -p ${SSH_PORT:-22}"
+      release/ "$DEPLOY_USER@$DEPLOY_HOST:$DEPLOY_PATH"
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
