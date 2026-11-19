@@ -1,7 +1,8 @@
-@media (max-width: 768px) {
+@media (width <= 68em) {
 
     .projects-hero {
-        padding: 32px 24px 48px 24px;
+        width: auto;                  /* on annule le width: 80% du desktop */
+        padding: 72px 40px 48px 40px;
     }
 
     .projects-hero__main {
@@ -11,42 +12,38 @@
         gap: 16px;
     }
 
-    .projects-hero__overline {
-        margin-bottom: 16px;
+    .projects-hero__content--right {
+        width: 100%;
     }
 
     .projects-hero__title {
         font-size: 44px;
     }
 
-    .projects-hero__content--right {
-        width: 100%;
+    .projects-hero__description {
+        font-size: 17px;
     }
 
     .projects-hero__filter {
-        margin-top: 24px;
-        padding-top: 20px;
+        margin-top: 40px;
     }
 
     .projects-hero__filter-list {
         flex-wrap: wrap;
     }
 
-    .projects-hero__filter-list a {
-        height: 36px;
-        padding: 0 12px;
-    }
 
     .projects-list {
-        padding: 0 24px;
+        width: auto;
+        padding: 0 40px;
     }
 
     .project-details,
     .project-details--reverse {
         flex-direction: column;
-        align-items: stretch;   /* image et texte prennent toute la largeur */
-        gap: 16px;
-        padding: 0 0 64px 0;
+        align-items: stretch;
+        gap: 32px;
+        padding: 0 0 80px 0;
     }
 
     .project-details__image {
@@ -54,15 +51,109 @@
     }
 
     .project-details__image img {
-        height: 260px;
+        height: 420px;
     }
 
     .project-details__content {
-        max-width: none;
+        width: 100%;                  
+    }
+
+    .project-details__title {
+        font-size: 30px;
+    }
+
+    .project-details__resume {
+        font-size: 17px;
+    }
+
+    .project-details__item {
+        align-items: flex-start;
+    }
+
+    .project-details__label {
+        font-size: 17px;
+        margin-right: 24px;
+    }
+
+    .quote-cta {
+        width: auto;
+        padding: 0 40px 80px 40px;
+    }
+
+    .quote-cta__box {
+        flex-direction: row;
+        align-items: center;
+        gap: 40px;
+        padding: 48px 40px;
+    }
+
+    .quote-cta__title {
+        font-size: 34px;
+    }
+
+    .quote-cta__info {
+        font-size: 16px;
+    }
+
+    .quote-cta__actions {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .quote-cta__actions .button {
+        text-align: center;
+    }
+}
+
+
+@media (width <= 48em) {
+
+    .projects-hero {
+        padding: 48px 24px 40px 24px;
+    }
+
+    .projects-hero__overline {
+        font-size: 12px;
+        margin-bottom: 12px;
+    }
+
+    .projects-hero__title {
+        font-size: 34px;
+        padding-bottom: 8px;
+    }
+
+    .projects-hero__accent {
+        text-underline-offset: 8px;
+    }
+
+    .projects-hero__filter {
+        margin-top: 32px;
+        padding-top: 20px;
+    }
+
+    .projects-hero__filter-list a {
+        height: 36px;
+        padding: 0 12px;
+    }
+
+
+    .projects-list {
+        padding: 0 24px;
+    }
+
+    .project-details,
+    .project-details--reverse {
+        gap: 20px;
+        padding: 0 0 64px 0;
+    }
+
+    .project-details__image img {
+        height: 260px;
     }
 
     .project-details__overline {
-        margin-bottom: 12px;
+        font-size: 12px;
+        margin-bottom: 8px;
     }
 
     .project-details__title {
@@ -71,6 +162,11 @@
     }
 
     .project-details__resume {
+        font-size: 15px;
+        margin-bottom: 20px;
+    }
+
+    .project-details__info {
         margin-bottom: 20px;
     }
 
@@ -81,13 +177,15 @@
     .project-details__label {
         width: 100px;
         margin-right: 12px;
+        font-size: 13px;
     }
 
-    .project-details__info {
-        margin-bottom: 20px;
+    .project-details__value {
+        font-size: 13px;
     }
 
-       .quote-cta {
+
+    .quote-cta {
         padding: 0 24px 72px 24px;
     }
 
@@ -99,7 +197,11 @@
     }
 
     .quote-cta__title {
-        font-size: 34px;
+        font-size: 25px;
+    }
+
+    .quote-cta__info {
+        font-size: 15px;
     }
 
     .quote-cta__actions {
@@ -107,7 +209,7 @@
         gap: 12px;
     }
 
-    .button {
+    .quote-cta__actions .button {
         display: block;
         text-align: center;
     }

@@ -1,25 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WishCode</title>
-    <link rel="stylesheet" href="./assets/css/index.css">
-    <link rel="stylesheet" href="./assets/css/index_responsive.css">
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+
+                document.addEventListener('DOMContentLoaded', () => document.body.classList.add('dark'));
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="assets/css/index.css">
+    <link rel="stylesheet" href="assets/css/index_responsive.css">
+    <link rel="stylesheet" href="assets/css/header.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    <link rel="stylesheet" href="assets/css/header.css">
+
+    <script src="assets/js/header.js" defer></script>
+    <script src="assets/js/footer.js" defer></script>
+
+
 </head>
 <body>
+    <header class="site-header"></header>
+
+    <main>
     <section class="home-banner">
         <div class="home-banner__container">
 
             <p class="home-banner__agency"><strong>Agence web & communication · La Rochelle</strong></p>
             <h1 class="home-banner__slogan">Ce que vous imaginez devient ce que vous
                 <span class="home-banner__slogan-underline">utilisez.</span></h1>
-            <p class="home-banner__paragraph">WishCode conçoit des sites et des applications sur-mesure pour 
+            <p class="home-banner__paragraph">WishCode conçoit des sites et des applications sur-mesure pour
                 l’univers de la mode, du luxe et de la création.</p>
-            
+
             <ul class="home-banner__buttons">
                 <li class="home-banner__buttons-contact">
-                    <a href="contact.html">Démarrer un projet →</a>
+                    <a href="contact.php">Démarrer un projet →</a>
                 </li>
 
                 <li class="home-banner__buttons-project">
@@ -43,14 +64,15 @@
         </div>
 
         <div class="home-banner__image">
-            <img src="./assets/images/home/image_hero.png" alt="Description">
+            <img class="home-banner__image-light" src="./assets/images/index/image_hero_light.png" alt="Image accueil">
+            <img class="home-banner__image-dark" src="./assets/images/index/image_hero_dark.png" alt="Image accueil">
         </div>
     </section>
 
     <section class="home-concept">
         <div class="home-concept__container">
 
-            <p class="home-concept__agency"><strong>01 — Notre concept</strong></p>
+            <p class="home-concept__agency"><strong>Notre concept</strong></p>
             <h2 class="home-concept__title">Anti-uniformité</h2>
             <p class="home-concept__paragraph">Trop de sites se ressemblent. Chez WishCode, aucun gabarit:
                 chaque marque reçoit une direction artistique et un design qui
@@ -84,7 +106,7 @@
         <div class="home-service__container">
 
             <p class="home-service__agency">
-                <strong>02 — Services</strong>
+                <strong>Services</strong>
             </p>
 
             <div class="home-service__title">
@@ -95,7 +117,6 @@
             <div class="home-service__boxes">
                 <article class="home-service__box">
                     <div class="home-service__box-content">
-                        <h3 class="home-service__number">01</h3>
                         <h3 class="home-service__name">Développement web & applicatif</h3>
                         <p class="home-service__description">
                             Sites vitrines, boutiques e-commerce,
@@ -113,7 +134,6 @@
 
                 <article class="home-service__box">
                     <div class="home-service__box-content">
-                        <h3 class="home-service__number">02</h3>
                         <h3 class="home-service__name">Référencement</h3>
                         <p class="home-service__description">
                             Audit SEO et stratégie de visibilité pour être
@@ -131,7 +151,6 @@
 
                 <article class="home-service__box">
                     <div class="home-service__box-content">
-                        <h3 class="home-service__number">03</h3>
                         <h3 class="home-service__name">Accompagnement web</h3>
                         <p class="home-service__description">
                             Conseil, suivi du projet et évolution de votre site
@@ -148,7 +167,7 @@
                 </article>
 
                 <div class="home-service__link-mobile">
-                    <a href="services.html">Tous les services →</a>
+                    <a href="service.html">Tous les services →</a>
                 </div>
 
             </div>
@@ -159,7 +178,7 @@
         <div class="home-client__container">
 
             <p class="home-client__agency">
-                <strong>03 — Pour qui</strong>
+                <strong>Pour qui</strong>
             </p>
 
             <div class="home-client__title">
@@ -179,7 +198,7 @@
                         <p class="home-client__paragraph">Une image irréprochable et une expérience
                             haut de gamme.</p>
                     </li>
-                    
+
                     <li>
                         <h3 class="home-client__title">Plateformes de vente</h3>
                         <p class="home-client__paragraph">Une boutique en ligne fiable, performante et
@@ -201,7 +220,7 @@
         <div class="home-project__container">
 
             <p class="home-project__agency">
-                <strong>04 — Projets</strong>
+                <strong>Projets</strong>
             </p>
 
             <div class="home-project__title">
@@ -243,20 +262,24 @@
     <section class="home-project-idea">
         <div class="home-project-idea__box">
             <div class="home-project-idea__details">
-                <p class="home-project-idea__overline">Devis gratuit</p>
-                <h3 class="home-project-idea__title">Demandez un devis.</h3>
-                <p class="home-project-idea__info">Réponse sous 48 h, devis valable 30 jours, sans engagement.</p>
+                <p class="home-project-idea__overline">Parlons de votre projet</p>
+                <h3 class="home-project-idea__title">Un projet en tête ?</h3>
+                <p class="home-project-idea__info">Premier échange sans engagement, devis gratuit sous 48 h.</p>
             </div>
             <div class="home-project-idea__buttons">
-                <a class="home-project-idea__btn-primary" href="contact.html">
-                        Demander un devis →
+                <a class="home-project-idea__btn-primary" href="contact.php">
+                        Démarrer un projet →
                 </a>
-                <a class="home-project-idea__btn-secondary" href="project.html">
-                       Voir nos projets
+                <a class="home-project-idea__btn-secondary" href="mailto:contact.wishcode@gmail.com">
+                    contact.wishcode@gmail.com
                 </a>
             </div>
         </div>
     </section>
+    </main>
+
+
+    <footer class="site-footer"></footer>
 
 </body>
 </html>

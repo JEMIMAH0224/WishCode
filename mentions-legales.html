@@ -5,13 +5,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mentions légales | WishCode</title>
-    <link rel="stylesheet" href="./assets/css/mentions-legales.css">
-    <link rel="stylesheet" href="./assets/css/mentions-legales_responsive.css">
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+
+                document.addEventListener('DOMContentLoaded', () => document.body.classList.add('dark'));
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="assets/css/mentions-legales.css">
+    <link rel="stylesheet" href="assets/css/mentions-legales_responsive.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    <link rel="stylesheet" href="assets/css/header.css">
+
+    <script src="assets/js/header.js" defer></script>
+    <script src="assets/js/footer.js" defer></script>
+
 </head>
 
 <body>
 
-    <header class="header">
+    <header class="site-header">
 
     </header>
 
@@ -153,7 +169,7 @@
 
     </main>
 
-    <footer class="footer">
+    <footer class="site-footer">
 
     </footer>
 </body>

@@ -4,15 +4,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About</title>
-    <link rel="stylesheet" href="./assets/css/about.css">
-    <link rel="stylesheet" href="./assets/css/about_responsive.css">
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+
+                document.addEventListener('DOMContentLoaded', () => document.body.classList.add('dark'));
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="assets/css/about.css">
+    <link rel="stylesheet" href="assets/css/about_responsive.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    <link rel="stylesheet" href="assets/css/header.css">
+
+    <script src="assets/js/header.js" defer></script>
+    <script src="assets/js/footer.js" defer></script>
+
 </head>
 <body>
-    <section class="about-banner">
+    <header class="site-header"></header>
+
+    <main>
+            <section class="about-banner">
         <div class="about-banner__container">
 
             <p class="about-banner__agency"><strong>À propos</strong></p>
-            <h1 class="about-banner__title">Trois associés, une même 
+            <h1 class="about-banner__title">Trois associés, une même
                 <span class="about-banner__title-underline">exigence.</span></h1>
             <p class="about-banner__paragraph">Une agence web et de communication fondée à La Rochelle, au service de la
                 mode, du luxe et de la création.</p>
@@ -42,5 +61,197 @@
             </ul>
         </div>
     </section>
+
+    <section class="about-our-story">
+        <div class="about-our-story__container">
+
+            <div class="about-our-story__visual">
+                <p class="about-our-story__overline"><strong>Notre histoire</strong></p>
+
+                <div class="about-our-story__image">
+                    <img src="#"
+                        alt="Image">
+                </div>
+            </div>
+
+            <div class="about-our-story__content">
+                <h2 class="about-our-story__title">
+                    D’un souhait à un code
+                </h2>
+
+                <p class="about-our-story__paragraph">
+                    Notre nom réunit ce que vous souhaitez — wish — et ce que nous construisons
+                    — code. Il résume notre promesse : « Ce que vous imaginez devient ce que vous
+                    utilisez. »
+                    <br>
+                    WishCode est une SAS fondée par trois associés à parts égales, réunis par une
+                    conviction : chaque marque mérite un site qui lui ressemble vraiment, loin des
+                    gabarits que l’on retrouve partout.
+                </p>
+
+                <a class="about-our-story__link" href="project.html">
+                    Découvrir nos projets →
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about-our-concept">
+        <div class="about-our-concept__container">
+
+            <p class="about-our-concept__overline"><strong>Concept : anti-uniformité</strong></p>
+
+            <h2 class="about-our-concept__title">
+                Nos valeurs
+            </h2>
+
+            <ul class="about-our-concept__list">
+                <li class="about-our-concept__item">
+                    <h3 class="about-our-concept__item-title">Audace</h3>
+                    <p class="about-our-concept__item-description">
+                        Oser des designs uniques et créatifs pour permettre à
+                        chaque marque de se démarquer.
+                    </p>
+                </li>
+
+                <li class="about-our-concept__item">
+                    <h3 class="about-our-concept__item-title">Fiabilité</h3>
+                    <p class="about-our-concept__item-description">
+                        Des expériences modernes qui garantissent la protection
+                        et la confiance des utilisateurs.
+                    </p>
+                </li>
+
+                <li class="about-our-concept__item">
+                    <h3 class="about-our-concept__item-title">Clarté</h3>
+                    <p class="about-our-concept__item-description">
+                        Nous comprenons votre métier et vos besoins, puis nous
+                        vous expliquons ce qui est possible et vous conseillons.
+                    </p>
+                </li>
+            </ul>
+
+        </div>
+    </section>
+
+    <section class="about-team">
+        <div class="about-team__container">
+
+            <p class="about-team__overline">
+                <strong>L’équipe</strong>
+            </p>
+
+            <h2 class="about-team__title">
+                Les fondateurs
+            </h2>
+
+            <ul class="about-team__list">
+
+                <li class="about-team__item">
+                    <div class="about-team__image">
+                        <img src="assets/images/team-member-1.jpg" alt="Portrait du premier membre de WishCode">
+                    </div>
+
+                    <div class="about-team__content">
+                        <h3 class="about-team__name">Cristiano</h3>
+                        <p class="about-team__role">Product Owner</p>
+                        <p class="about-team__description">
+                            Définit les besoins et veille à la vision du projet.
+                        </p>
+                    </div>
+                </li>
+
+                <li class="about-team__item">
+                    <div class="about-team__image">
+                        <img src="assets/images/team-member-2.jpg" alt="Portrait du deuxième membre de WishCode">
+                    </div>
+
+                    <div class="about-team__content">
+                        <h3 class="about-team__name">Ethan</h3>
+                        <p class="about-team__role">Scrum Master</p>
+                        <p class="about-team__description">
+                            Coordonne l’équipe et assure le bon déroulement des projets.
+                        </p>
+                    </div>
+                </li>
+
+                <li class="about-team__item">
+                    <div class="about-team__image">
+                        <img src="assets/images/team-member-3.jpg" alt="Portrait du troisième membre de WishCode">
+                    </div>
+
+                    <div class="about-team__content">
+                        <h3 class="about-team__name">Jemimah</h3>
+                        <p class="about-team__role">Lead Dev · GitMaster</p>
+                        <p class="about-team__description">
+                            Supervise le développement et garantit la qualité technique.
+                        </p>
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+    </section>
+
+    <section class="about-working-manner">
+        <div class="about-working-manner__container">
+
+            <p class="about-working-manner__overline"><strong>Méthode</strong></p>
+
+            <h2 class="about-working-manner__title">
+                Notre façon de travailler
+            </h2>
+
+            <ul class="about-working-manner__list">
+
+                <li class="about-working-manner__item">
+                    <h3 class="about-working-manner__item-title">Méthodoligie</h3>
+                    <p class="about-working-manner__item-description">
+                        Scrum : sprints, daily, sprint review et rétrospective.
+                    </p>
+                </li>
+
+                <li class="about-working-manner__item">
+                    <h3 class="about-working-manner__item-title">Qualité</h3>
+                    <p class="about-working-manner__item-description">
+                        Definition of Ready et Definition of Done pour chaque livrable.
+                    </p>
+                </li>
+
+                <li class="about-working-manner__item">
+                    <h3 class="about-working-manner__item-title">Communication</h3>
+                    <p class="about-working-manner__item-description">
+                        Réunions, Discord et échanges réguliers avec vous.
+                    </p>
+                </li>
+
+            </ul>
+        </div>
+    </section>
+
+    <section class="about-project-idea">
+        <div class="about-project-idea__box">
+            <div class="about-project-idea__details">
+                <p class="about-project-idea__overline">Rencontrons-nous</p>
+                <h3 class="about-project-idea__title">Faisons connaissance.</h3>
+                <p class="about-project-idea__info">
+                    Racontez-nous votre marque : nous vous répondons sous 48 h.
+                </p>
+            </div>
+
+            <div class="about-project-idea__buttons">
+                <a class="about-project-idea__btn-primary" href="contact.php">
+                    Nous contacter →
+                </a>
+                <a class="about-project-idea__btn-secondary" href="project.html">
+                    Nos services
+                </a>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer class="site-footer"></footer>
 </body>
 </html>

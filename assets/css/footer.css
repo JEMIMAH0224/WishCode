@@ -1,21 +1,21 @@
-/* Thème clair (par défaut) */
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+
 :root {
-    --footer-fond: #F6F8FB; /* Neutral 50  */
-    --footer-bordure: #E3E6EC; /* Neutral 200 */
-    --footer-titre: #4B2F94; /* Indigo 700  */
-    --footer-lien: #1E263A; /* Ink 900     */
-    --footer-texte: #5C5C5C; /* Ink 600     */
-    --footer-survol: #03AAB0; /* Teal 500    */
+    --footer-fond: #F6F8FB;
+    --footer-bordure: #E3E6EC;
+    --footer-titre: #4B2F94;
+    --footer-lien: #1E263A;
+    --footer-texte: #5C5C5C;
+    --footer-survol: #03AAB0;
 }
 
-/* Thème sombre : activé via body.dark */
 body.dark {
-    --footer-fond: #2E1A6E; /* Indigo 900  */
-    --footer-bordure: #4B2F94; /* Indigo 700  */
-    --footer-titre: #4DD4D8; /* Teal 300    */
-    --footer-lien: #FFFFFF; /* White       */
-    --footer-texte: #DCDCDC; /* Neutral 300 */
-    --footer-survol: #4DD4D8; /* Teal 300    */
+    --footer-fond: #2E1A6E;
+    --footer-bordure: #4B2F94;
+    --footer-titre: #4DD4D8;
+    --footer-lien: #FFFFFF;
+    --footer-texte: #DCDCDC;
+    --footer-survol: #4DD4D8;
 }
 
 
@@ -24,22 +24,26 @@ body.dark {
     border-top: 1px solid var(--footer-bordure);
     padding-top: 64px;
     padding-bottom: 32px;
-    font-family: "IBM Plex Sans", Arial, sans-serif;
 }
 
-/* Le conteneur : largeur max 1440px, centré, marges de 100px à gauche et à droite */
+body.dark footer img[src*="logos/icons/"] {
+    filter: invert(1);
+}
+
+
 .container,
 .footer-container-bottom {
-    padding-left: 100px;
-    padding-right: 100px;
+
+    padding-left: 10%;
+    padding-right: 10%;
     box-sizing: border-box;
 }
 
 
 .container {
     display: grid;
-    grid-template-columns: repeat(12, 1fr);
-    column-gap: 24px;;
+    grid-template-columns: repeat(4, max-content);
+    justify-content: space-between;
     row-gap: 40px;
 }
 
@@ -47,37 +51,52 @@ body.dark {
 .footer-nav,
 .footer-contact,
 .footer-legal {
-    grid-column: span 3; /* span is shorthand for grid-column-start and grid-column-end */
+    grid-column: auto;
+    justify-self: auto;
 }
 
+.footer__logo {
+    display: inline-flex;
+    text-decoration: none;
+}
 
-.footer-logo img {
-    display: block; /* enlève le petit espace sous l'image */
-    height: 70px;
+.footer__logo-img {
+    height: 5rem;
     width: auto;
+}
+
+.footer__logo-img--dark {
+    display: none;
+}
+
+body.dark .footer__logo-img--light {
+    display: none;
+}
+
+body.dark .footer__logo-img--dark {
+    display: block;
 }
 
 .footer-slogan {
     margin-top: 16px;
     margin-bottom: 0;
     max-width: 240px;
-    font-size: 13px; /* type/body-sm */
-    line-height: 20px;
+    font-size: 15px;
     color: var(--footer-texte);
 }
 
 .footer-social {
-    display: flex; /* met les icônes côte à côte */
+    display: flex;
     gap: 8px;
     margin-top: 16px;
     padding: 0;
-    list-style: none; /* enlève les puces */
+    list-style: none;
 }
 
 .footer-social a {
     display: flex;
-    align-items: center; /* centre l'icône verticalement */
-    justify-content: center; /* centre l'icône horizontalement */
+    align-items: center;
+    justify-content: center;
     width: 36px;
     height: 36px;
     border: 1px solid var(--footer-bordure);
@@ -94,9 +113,7 @@ body.dark {
     margin-top: 0;
     margin-bottom: 16px;
     font-size: 11px;
-    line-height: 16px;
     font-weight: 500;
-    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--footer-titre);
 }
@@ -106,20 +123,20 @@ body.dark {
 .footer-legal ul {
     margin: 0;
     padding: 0;
-    list-style: none; /* enlève les puces */
+    list-style: none;
 }
 
 .footer-nav li,
 .footer-legal li {
-    margin-bottom: 10px; /* espace entre les liens */
+    margin-bottom: 10px;
 }
 
 
 .footer-contact address {
     display: flex;
-    flex-direction: column; /* met l'adresse, l'e-mail et le téléphone l'un sous l'autre */
+    flex-direction: column;
     gap: 10px;
-    font-style: normal; /* <address> est en italique par défaut */
+    font-style: normal;
     color: var(--footer-texte);
 }
 
@@ -128,14 +145,13 @@ body.dark {
 .footer-legal a,
 .footer-contact address {
     font-size: 15px;
-    line-height: 24px;
 }
 
 .footer-nav a,
 .footer-legal a,
 .footer-contact a {
     color: var(--footer-lien);
-    text-decoration: none; /* enlève le soulignement */
+    text-decoration: none;
 }
 
 .footer-nav a:hover,
@@ -144,7 +160,6 @@ body.dark {
     color: var(--footer-survol);
 }
 
-/* Contour visible quand on navigue au clavier (accessibilité) */
 .footer a:focus-visible {
     outline: 2px solid var(--footer-survol);
     outline-offset: 3px;
@@ -153,7 +168,7 @@ body.dark {
 
 .footer-container-bottom {
     display: flex;
-    justify-content: space-between; /* un texte à gauche, l'autre à droite */
+    justify-content: space-between;
     margin-top: 56px;
 }
 
@@ -161,17 +176,41 @@ body.dark {
     margin: 0;
     padding-top: 20px;
     border-top: 1px solid var(--footer-bordure);
-    font-size: 12px; /* type/caption */
-    line-height: 18px;
+    font-size: 12px;
     color: var(--footer-texte);
-    flex: 1; /* la ligne du haut fait toute la largeur */
+    flex: 1;
 }
 
 .footer-container-bottom p:last-child {
     text-align: right;
 }
 
-@media (max-width: 767px) {
+@media (min-width: 48em) and (max-width: 64em) {
+    .container,
+    .footer-container-bottom {
+        max-width: 680px;
+        margin-left: auto;
+        margin-right: auto;
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .container {
+        grid-template-columns: repeat(2, max-content);
+        justify-content: space-between;
+        row-gap: 2.5rem;
+    }
+
+    .footer-brand,
+    .footer-contact,
+    .footer-nav,
+    .footer-legal {
+        grid-column: auto;
+        justify-self: auto;
+    }
+}
+
+@media (max-width: 48em) {
     .footer {
         padding-top: 40px;
         padding-bottom: 24px;
@@ -190,32 +229,31 @@ body.dark {
 
     .footer-brand,
     .footer-contact {
-        grid-column: span 3; /* toute la largeur */
+        grid-column: span 3;
     }
 
     .footer-contact {
-        order: 1; /* passe après Navigation et Légal */
+        order: 1;
     }
 
     .footer-nav,
     .footer-legal {
-        grid-column: span 2; /* côte à côte, moitié-moitié */
+        grid-column: span 2;
     }
 
     .footer-container-bottom {
-        flex-direction: column; /* les deux textes l'un sous l'autre */
-        margin-top: 32px;
+        flex-direction: column;
+        margin-top: 2em;
     }
 
     .footer-container-bottom p:first-child {
-        padding-top: 16px;
+        padding-top: 1em;
     }
 
     .footer-container-bottom p:last-child {
         text-align: left;
-        padding-top: 4px;
-        border-top: none; /* une seule ligne de séparation */
+        padding-top: 0.25em;
+        border-top: none;
     }
 }
-
 

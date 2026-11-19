@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Présentation de l’agence WishCode et de son cadre de travail : organisation, outils, Definition of Ready et Definition of Done.">
+    <title>Présentation et cadre de travail | WishCode</title>
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+
+                document.addEventListener('DOMContentLoaded', () => document.body.classList.add('dark'));
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="assets/css/cgv.css">
+    <link rel="stylesheet" href="assets/css/cgv_responsive.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    <link rel="stylesheet" href="assets/css/header.css">
+
+    <script src="assets/js/header.js" defer></script>
+    <script src="assets/js/footer.js" defer></script>
+
+</head>
+<body>
+
+    <header class="site-header"></header>
+
+    <main>
+
+        <section class="framework-hero">
+            <p class="framework-hero__overline">L’agence</p>
+            <h1 class="framework-hero__title">Présentation de l’agence et <span class="framework-hero__accent">cadre de travail</span></h1>
+            <p class="framework-hero__description">« Ce que vous imaginez devient ce que vous utilisez. »</p>
+        </section>
+
+        <article class="framework">
+
+            <section class="framework__section">
+                <h2 class="framework__title">1. Présentation de l’agence</h2>
+
+                <dl class="framework__details">
+                    <div class="framework__detail">
+                        <p class="framework__label">Nom de l’agence</p>
+                        <p class="framework__value">WishCode</p>
+                    </div>
+                    <div class="framework__detail">
+                        <p class="framework__label">Type d’agence</p>
+                        <p class="framework__value">Agence web / communication</p>
+                    </div>
+                    <div class="framework__detail">
+                        <p class="framework__label">Univers</p>
+                        <p class="framework__value">Mode, luxe et création</p>
+                    </div>
+                    <div class="framework__detail">
+                        <p class="framework__label">Originalité</p>
+                        <p class="framework__value">Anti-uniformité: chaque projet reçoit une identité unique, jamais un gabarit standard</p>
+                    </div>
+                    <div class="framework__detail">
+                        <p class="framework__label">Clientèle</p>
+                        <p class="framework__value">Auto-entrepreneurs, marques de luxe, plateformes de vente et stylistes</p>
+                    </div>
+                    <div class="framework__detail">
+                        <p class="framework__label">Statut juridique</p>
+                        <p class="framework__value">SAS</p>
+                    </div>
+                </dl>
+
+                <div class="framework__grid">
+                    <div class="framework__card framework__card--wide">
+                        <h3 class="framework__card-title">Nos valeurs</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item"><strong class="framework__keyword">Audace:</strong> oser des designs uniques et créatifs pour permettre à chaque marque de se démarquer.</li>
+                            <li class="framework__item"><strong class="framework__keyword">Fiabilité:</strong> créer des expériences originales et modernes, tout en garantissant la protection et la confiance des utilisateurs.</li>
+                            <li class="framework__item"><strong class="framework__keyword">Clarté:</strong> concevoir des sites simples, intuitifs et faciles à comprendre pour offrir une expérience agréable à chaque utilisateur.</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Activités</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">Développement web et applicatif</li>
+                            <li class="framework__item">Référencement (SEO)</li>
+                            <li class="framework__item">Accompagnement web des clients</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Types de projets</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">Création d’applications web et de logiciels sur-mesure</li>
+                            <li class="framework__item">Sites vitrines et sites e-commerce</li>
+                            <li class="framework__item">Accompagnement des clients avant, pendant et après le projet</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card framework__card--wide">
+                        <h3 class="framework__card-title">Expérience utilisateur et direction artistique</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item"><strong class="framework__keyword">Thèmes d’affichage:</strong> mode jour (fond blanc) et mode nuit (fond noir), au choix de l’utilisateur.</li>
+                            <li class="framework__item"><strong class="framework__keyword">Tendance graphique:</strong> couleurs principale et secondaire, typographie, disposition des menus et des fonctionnalités, taille des éléments et grille de mise en page définies dans une charte propre à chaque projet.</li>
+                            <li class="framework__item"><strong class="framework__keyword">Pages du site WishCode:</strong> Accueil, Services, Projets, Contact, Mentions légales, Politique de confidentialité et Conditions générales de vente.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="framework__section">
+                <h2 class="framework__title">2. Organisation du travail</h2>
+
+                <div class="framework__grid">
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Rôles</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">Scrum Master (Ethan)</li>
+                            <li class="framework__item">Product Owner (Cristiano)</li>
+                            <li class="framework__item">Lead Dev & GitMaster (Jemimah)</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Suivi de projet</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">Utilisation de Trello</li>
+                            <li class="framework__item">Journal de bord sur Trello</li>
+                            <li class="framework__item">Suivi de projet sur GitLab (code)</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Communication</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">Réunions en présentiel régulières: daily, sprint review, rétrospective</li>
+                            <li class="framework__item">Outil de communication: Discord</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Documentation</h3>
+                        <p class="framework__card-text">Une fonctionnalité comprend:</p>
+                        <ul class="framework__list">
+                            <li class="framework__item">Une description</li>
+                            <li class="framework__item">Un ou plusieurs schémas</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">IDE et outils</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">VS Code</li>
+                            <li class="framework__item">JetBrains (tous les IDE)</li>
+                            <li class="framework__item">Figma</li>
+                            <li class="framework__item">Trello</li>
+                            <li class="framework__item">Google Drive</li>
+                            <li class="framework__item">GitLab</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Systèmes d’exploitation</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">Windows</li>
+                            <li class="framework__item">Linux</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Langages et technologies</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">HTML / CSS</li>
+                            <li class="framework__item">JavaScript</li>
+                            <li class="framework__item">Symfony</li>
+                            <li class="framework__item">ReactJS / React Native</li>
+                            <li class="framework__item">Laravel</li>
+                            <li class="framework__item">WordPress</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Normes de code</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">ESLint (Airbnb)</li>
+                            <li class="framework__item">PHPStan (niveau 10)</li>
+                            <li class="framework__item">BEM (HTML)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="framework__section">
+                <h2 class="framework__title">3. Definition of Ready (DoR)</h2>
+                <p class="framework__text">Conditions qu’une user story ou une tâche doit remplir avant d’être prise en charge par l’équipe de développement.</p>
+
+                <div class="framework__grid">
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Clarté de la user story ou de la tâche</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">La user story est clairement rédigée et compréhensible pour l’ensemble de l’équipe.</li>
+                            <li class="framework__item">Les critères d’acceptation sont définis et compréhensibles.</li>
+                            <li class="framework__item">L’objectif de la tâche ou de la user story est bien précisé et aligné avec les besoins métier.</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Définition des critères d’acceptation</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">Les critères d’acceptation (conditions de succès) sont bien définis et validés par le Product Owner.</li>
+                            <li class="framework__item">Les critères d’acceptation sont testables.</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Estimation de la charge</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">La tâche a été estimée par l’équipe de développement.</li>
+                            <li class="framework__item">Les efforts et les compétences nécessaires pour réaliser la tâche sont identifiés.</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Compréhension technique</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">L’équipe a une compréhension claire de l’architecture ou de la solution technique à mettre en œuvre.</li>
+                            <li class="framework__item">Les dépendances externes (API, modules, etc.) sont identifiées.</li>
+                            <li class="framework__item">Les contraintes techniques, les outils et environnements à utiliser sont définis.</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Disponibilité des ressources</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">Les membres de l’équipe (développeurs, testeurs, etc.) nécessaires pour travailler sur la tâche sont disponibles.</li>
+                            <li class="framework__item">Les environnements de développement et de test sont prêts (infrastructure, environnements, accès).</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Priorisation</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">La user story ou la tâche est priorisée dans le backlog par le Product Owner.</li>
+                            <li class="framework__item">L’équipe comprend l’importance de cette tâche dans le cadre du projet global.</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Éventuelles spécifications complémentaires</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">Si nécessaire, des documents techniques, wireframes ou maquettes sont fournis et validés.</li>
+                            <li class="framework__item">Les exigences de performance, de sécurité ou d’autres exigences non fonctionnelles sont clarifiées.</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Tests</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">Si applicable, les tests unitaires ou tests automatisés à développer sont identifiés.</li>
+                            <li class="framework__item">La stratégie de tests pour valider la user story est claire.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="framework__section">
+                <h2 class="framework__title">4. Definition of Done (DoD)</h2>
+                <p class="framework__text">Conditions à remplir pour qu’une user story ou une tâche soit considérée comme terminée.</p>
+
+                <div class="framework__grid">
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Code</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">Le code est entièrement développé et répond aux exigences définies.</li>
+                            <li class="framework__item">Les tests unitaires couvrent les nouvelles fonctionnalités.</li>
+                            <li class="framework__item">Le code est relu et approuvé par au moins un développeur.</li>
+                            <li class="framework__item">Aucun bug critique n’est présent.</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Documentation</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">La documentation du code est complète et claire (commentaires notamment).</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Tests</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">Tous les tests unitaires, d’intégration et fonctionnels passent avec succès.</li>
+                            <li class="framework__item">Aucun problème bloquant n’a été détecté durant les tests.</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Qualité</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">Le code respecte les standards de l’équipe (style de code, bonnes pratiques).</li>
+                            <li class="framework__item">Les performances sont optimisées et acceptables.</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Déploiement</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">Le code est intégré dans la branche principale ou de production sans conflit.</li>
+                        </ul>
+                    </div>
+
+                    <div class="framework__card">
+                        <h3 class="framework__card-title">Validation par le Product Owner</h3>
+                        <ul class="framework__list">
+                            <li class="framework__item">Le Product Owner a validé que la fonctionnalité répond aux besoins exprimés.</li>
+                            <li class="framework__item">Tous les critères d’acceptation définis lors de la planification sont remplis.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </article>
+
+    </main>
+
+    <footer class="site-footer"></footer>
+
+</body>
+</html>

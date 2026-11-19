@@ -1,13 +1,51 @@
-@media (max-width: 768px) {
+@media (width <= 68em) {
+
+    .contact-hero,
+    .contact-info {
+        width: auto;
+        padding-left: 40px;
+        padding-right: 40px;
+    }
 
     .contact-hero {
+        display: flex;
         flex-direction: column;
-        gap: 32px;
-        padding: 32px 24px 72px 24px;
+        gap: 48px;
     }
 
     .contact-hero__intro {
         width: 100%;
+        max-width: none;         /* on annule le 502px du desktop */
+    }
+
+    .contact-hero__title {
+        font-size: 44px;
+    }
+
+    .contact-hero__form {
+        width: 100%;
+    }
+
+    .contact-info__list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px 24px;
+    }
+    
+}
+
+
+@media (width <= 48em) {
+
+    .contact-hero,
+    .contact-info {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .contact-hero {
+        gap: 32px;
+        padding-top: 48px;
+        padding-bottom: 72px;
     }
 
     .contact-hero__overline {
@@ -15,20 +53,17 @@
     }
 
     .contact-hero__title {
-        font-size: 44px;
+        font-size: 34px;
         margin-bottom: 16px;
     }
 
     .contact-hero__description {
+        font-size: 15px;
         margin-bottom: 24px;
     }
 
     .contact-hero__promise {
         padding: 12px 0;
-    }
-
-     .contact-hero__form {
-        width: 100%;
     }
 
     .contact-form {
@@ -54,8 +89,11 @@
         text-align: center;
     }
 
-     .contact-info {
-        padding: 0 24px 72px 24px;
+    .contact-info {
+        padding-bottom: 72px;
+    }
+    .contact-info__overline {
+        font-size: 14px;
     }
 
     .contact-info__title {
@@ -64,8 +102,7 @@
     }
 
     .contact-info__list {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 28px 16px; 
+        gap: 28px 16px;
     }
 
     .contact-info__item {
@@ -73,6 +110,22 @@
     }
 
     .contact-info__value {
+        font-size: 14px;
+    }
+    .contact-info__note {
+        font-size: 16px;
+    }
+
+    .contact-form__status {
+        padding: 20px;
+        gap: 8px;
+    }
+
+    .contact-form__status-title {
+        font-size: 18px;
+    }
+
+    .contact-form__status-text {
         font-size: 13px;
     }
 }

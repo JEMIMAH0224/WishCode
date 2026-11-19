@@ -9,53 +9,54 @@
 body {
     font-family: 'IBM Plex Sans', sans-serif;
     color: #1E263A;
-    background: linear-gradient(135deg, #E7E2F5 0%, #FFFFFF 50%, #CDEEEE 100%);
+    background: linear-gradient(
+        135.13deg,
+        #E7E2F5 0.76%,
+        #FFFFFF 49.85%,
+        #CDEEEE 98.94%
+    );
     min-height: 100vh;
 }
 
 .legal-notice {
-    width: 100%;
-    padding: 72px 100px 120px 100px;
-}
-
-.legal-notice__header,
-.legal-notice__section {
-    width: 100%;
+    max-width: 1018px;
+    margin: 0 auto;
+    padding: 100px 0 48px;
 }
 
 .legal-notice__header {
+    width: 100%;
     margin-bottom: 56px;
 }
 
 .legal-notice__title {
-    font-size: 56px;
-    line-height: 64px;
+    font-size: 44px;
     font-weight: 600;
     color: #2E1A6E;
-    margin-bottom: 16px;
+    margin-bottom: 20px;
 }
 
 .legal-notice__website {
     font-size: 11px;
-    line-height: 16px;
     font-weight: 500;
-    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: #4B2F94;
 }
 
 .legal-notice__section {
-    border-top: 1px solid #2E1A6E;
-    padding-top: 20px;
+    width: 100%;
     margin-bottom: 48px;
+}
+
+.legal-notice__section:last-child {
+    margin-bottom: 0;
 }
 
 .legal-notice__section-title {
     font-size: 21px;
-    line-height: 28px;
     font-weight: 600;
     color: #2E1A6E;
-    margin-bottom: 16px;
+    margin-bottom: 12px;
 }
 
 .legal-notice__item {
@@ -69,25 +70,23 @@ body {
 
 .legal-notice__label {
     font-size: 13px;
-    line-height: 18px;
     font-weight: 600;
     color: #2E1A6E;
 }
 
 .legal-notice__value {
     font-size: 15px;
-    line-height: 24px;
     color: #1E263A;
 }
 
 .legal-notice__paragraph {
     font-size: 15px;
-    line-height: 24px;
     color: #1E263A;
 }
 
 .legal-notice__link {
     color: #4B2F94;
+    font-weight: 600;
     text-decoration: underline;
     text-decoration-color: #03AAB0;
     text-underline-offset: 4px;
@@ -96,4 +95,49 @@ body {
 
 .legal-notice__link:hover {
     color: #2E1A6E;
+    text-decoration-thickness: 2px;
+}
+
+/* Thème Sombre */
+
+body.dark {
+    background: radial-gradient(54.93% 54.93% at 90.42% 100%, rgba(3, 170, 176, 0.35) 0%, rgba(3, 170, 176, 0) 69.71%),
+    linear-gradient(135.13deg, #2E1A6E 0.76%, #1E263A 59.29%, #1E263A 98.94%);
+    color: #E3E6EC;
+    min-height: 100vh;
+}
+
+body.dark .legal-notice__title {
+    color: #FFFFFF;
+}
+
+body.dark .legal-notice__website {
+    color: #4DD4D8;
+}
+
+/* Sections */
+body.dark .legal-notice__section-title {
+    color: #FFFFFF;
+}
+
+body.dark .legal-notice__item {
+    border-bottom-color: rgba(255, 255, 255, 0.15);
+}
+
+body.dark .legal-notice__label {
+    color: #4DD4D8;
+}
+
+body.dark .legal-notice__value,
+body.dark .legal-notice__paragraph {
+    color: #E3E6EC;
+}
+
+body.dark .legal-notice__link {
+    color: #4DD4D8;
+    text-decoration-color: #4DD4D8;
+}
+
+body.dark .legal-notice__link:hover {
+    color: #FFFFFF;
 }

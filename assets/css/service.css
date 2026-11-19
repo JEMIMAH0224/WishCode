@@ -16,23 +16,21 @@ body {
 
 
 .service-hero {
-    width: 100%;
-    margin: 0 auto;
-    padding: 72px 100px 96px 100px;
+    width: 80%;
+    margin: auto;
+    padding: 72px  0 96px;
 }
 
 .service-hero__main {
     display: flex;
     justify-content: space-between;
-    align-items: flex-end;
+    align-items: center;
     gap: 24px;
 }
 
 .eyebrow {
-    font-size: 11px;
-    line-height: 16px;
+    font-size: 14px;
     font-weight: 500;
-    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: #4B2F94;
     margin-bottom: 24px;
@@ -40,7 +38,6 @@ body {
 
 .service-hero__title {
     font-size: 56px;
-    line-height: 64px;
     font-weight: 600;
     color: #2E1A6E;
 }
@@ -52,67 +49,15 @@ body {
     text-underline-offset: 10px;
 }
 
-.service-hero__intro {
-    width: 397px;
-}
-
 .service-hero__description {
     font-size: 17px;
-    line-height: 27px;
     margin-bottom: 24px;
 }
 
-.button {
-    display: inline-block;
-    background-color: #2E1A6E;
-    color: #FFFFFF;
-    font-size: 14px;
-    line-height: 20px;
-    font-weight: 600;
-    text-decoration: none;
-    padding: 14px 24px;
-    border-radius: 4px;
-}
-
-.button:hover {
-    background-color: #4B2F94;
-}
-
-.service-hero__subnav {
-    margin-top: 56px;
-    padding-top: 24px;
-    border-top: 1px solid #E3E6EC;
-}
-
-.service-hero__nav-list {
-    display: flex;
-    gap: 32px;
-}
-
-.service-hero__nav-list li::marker {
-    color: #03AAB0;
-    font-size: 20px;
-}
-
-.service-hero__nav-list a {
-    font-size: 13px;
-    line-height: 18px;
-    font-weight: 600;
-    color: #1E263A;
-    text-decoration: none;
-}
-
-.service-hero__nav-list a:hover {
-    color: #4B2F94;
-    text-decoration: underline;
-    text-decoration-color: #03AAB0;
-    text-underline-offset: 5px;
-}
 
 .service-detail {
-    width: 100%;
+    width: 80%;
     margin: 0 auto;
-    padding: 0 100px 96px 100px;
 }
 
 .service-detail__content {
@@ -120,6 +65,7 @@ body {
     grid-template-columns: repeat(12, 1fr);
     column-gap: 24px;
     padding-top: 48px;
+    padding-bottom: 48px;
     border-top: 1px solid #2E1A6E;
 }
 
@@ -136,16 +82,14 @@ body {
 }
 
 .service-detail__title {
-    font-size: 26px;
-    line-height: 34px;
+    font-size: 30px;
     font-weight: 600;
     color: #2E1A6E;
     margin-bottom: 16px;
 }
 
 .service-detail__description {
-    font-size: 15px;
-    line-height: 24px;
+    font-size: 20px;
     color: #5C5C5C;
     margin-bottom: 16px;
 }
@@ -159,9 +103,7 @@ body {
 }
 
 .service-detail__tags li {
-    font-size: 12px;
-    line-height: 18px;
-    color: #2E1A6E;
+    font-size: 18px;
     padding: 3px 10px;
     background-color: #FFFFFF;
     border: 1px solid #E3E6EC;
@@ -169,8 +111,7 @@ body {
 }
 
 .text-link {
-    font-size: 13px;
-    line-height: 18px;
+    font-size: 18px;
     font-weight: 600;
     color: #4B2F94;
     text-decoration: underline;
@@ -194,38 +135,39 @@ body {
     justify-content: space-between;
     gap: 24px;
     padding: 20px 0;
-    border-bottom: 1px solid #E3E6EC;
 }
 
 .service-offer:first-child {
-    border-top: 1px solid #E3E6EC;
+    border-bottom:  1px solid #E3E6EC;
+}
+
+.service-offer:last-child {
+    border-top:  1px solid #E3E6EC;
 }
 
 .service-offer__title {
-    font-size: 18px;
-    line-height: 26px;
+    font-size: 25px;
     font-weight: 600;
     color: #2E1A6E;
     margin-bottom: 4px;
 }
 
 .service-offer__description {
-    font-size: 13px;
-    line-height: 20px;
+    font-size: 20px;
     color: #5C5C5C;
 }
 
 .service-offer__price {
-    font-size: 14px;
-    line-height: 20px;
+    font-size: 20px;
     font-weight: 600;
     color: #2E1A6E;
     white-space: nowrap;
 }
 
 .technology-section {
-    width: 100%;
-    padding: 0 100px 120px 100px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 0 0 120px 0;
 }
 
 .technology-section > .eyebrow {
@@ -244,15 +186,15 @@ body {
 
 .technology-section__list li {
     font-size: 21px;
-    line-height: 28px;
     font-weight: 600;
     color: #2E1A6E;
 }
 
 
 .working-methods {
-    width: 100%;
-    padding: 0 100px 96px 100px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 0 0 96px 0;
 }
 
 .working-methods > .eyebrow {
@@ -260,8 +202,7 @@ body {
 }
 
 .working-methods__title {
-    font-size: 34px;
-    line-height: 42px;
+    font-size: 30px;
     font-weight: 600;
     color: #2E1A6E;
     margin-bottom: 48px;
@@ -286,22 +227,21 @@ body {
 }
 
 .method-card__title {
-    font-size: 21px;
-    line-height: 28px;
+    font-size: 25px;
     font-weight: 600;
     color: #2E1A6E;
     margin-bottom: 12px;
 }
 
 .method-card__description {
-    font-size: 15px;
-    line-height: 24px;
+    font-size: 20px;
     color: #5C5C5C;
 }
 
 .quote-cta {
-    width: 100%;
-    padding: 0 100px 120px 100px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 0 0 100px 0;
 }
 
 .quote-cta__box {
@@ -321,15 +261,13 @@ body {
 
 .quote-cta__title {
     font-size: 44px;
-    line-height: 52px;
     font-weight: 600;
     color: #FFFFFF;
     margin-bottom: 16px;
 }
 
 .quote-cta__info {
-    font-size: 17px;
-    line-height: 27px;
+    font-size: 20px;
     color: #DCDCDC;
 }
 
@@ -343,6 +281,9 @@ body {
     background-color: #03AAB0;
     color: #1E263A;
     padding: 13px 24px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 5px;
 }
 
 .button--primary:hover {
@@ -352,7 +293,6 @@ body {
 .button--secondary {
     display: inline-block;
     font-size: 14px;
-    line-height: 20px;
     font-weight: 600;
     color: #FFFFFF;
     text-decoration: none;
@@ -362,5 +302,156 @@ body {
 }
 
 .button--secondary:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Theme Sombre */
+
+body.dark {
+    background: radial-gradient(54.93% 54.93% at 90.42% 100%, rgba(3, 170, 176, 0.35) 0%, rgba(3, 170, 176, 0) 69.71%),
+    linear-gradient(135.13deg, #2E1A6E 0.76%, #1E263A 59.29%, #1E263A 98.94%);
+    color: #E3E6EC;
+    min-height: 100vh;
+}
+
+body.dark .eyebrow {
+    color: #4DD4D8; 
+}
+
+body.dark .service-hero__title {
+    color: #FFFFFF; 
+}
+
+body.dark .service-hero__accent {
+    text-decoration-color: #FFFFFF;
+}
+
+body.dark .service-hero__description {
+    color: #E3E6EC; 
+}
+
+body.dark .button {
+    background-color: #03AAB0; 
+    color: #1E263A; 
+}
+
+body.dark .button:hover {
+    background-color: #4DD4D8;
+}
+
+body.dark .service-hero__subnav {
+    border-top-color: #5C5C5C; 
+}
+body.dark .service-detail__content {
+    border-top-color: #FFFFFF; 
+}
+
+body.dark .service-detail__title {
+    color: #FFFFFF;
+}
+
+body.dark .service-detail__description {
+    color: #DCDCDC; 
+}
+
+body.dark .service-detail__tags li {
+    background-color: rgba(30, 38, 58, 0.62);
+    border-color: #5C5C5C; 
+    color: #FFFFFF;
+}
+
+body.dark .text-link {
+    color: #4DD4D8;
+    text-decoration-color: #4DD4D8;
+}
+
+body.dark .text-link:hover {
+    color: #FFFFFF;
+}
+
+body.dark .service-offer {
+    border-bottom-color: #5C5C5C;
+}
+
+body.dark .service-offer:first-child {
+    border-top-color: #5C5C5C; 
+}
+
+body.dark .service-offer:last-child {
+    border-top:  1px solid #5C5C5C;
+}
+
+body.dark .service-offer__title {
+    color: #FFFFFF;
+}
+
+body.dark .service-offer__description {
+    color: #DCDCDC; 
+}
+
+body.dark .service-offer__price {
+    color: #FFFFFF; 
+}
+
+body.dark .technology-section__list li {
+    color: #FFFFFF;
+   
+}
+
+body.dark .working-methods__title {
+    color: #FFFFFF;
+}
+
+body.dark .method-card {
+    background-color: rgba(30, 38, 58, 0.62);
+    border: 1px solid #4DD4D8;
+    border-top-width: 2px;
+}
+
+body.dark .method-card > .eyebrow {
+    color: #4DD4D8; 
+}
+
+body.dark .method-card__title {
+    color: #FFFFFF;
+}
+
+body.dark .method-card__description {
+    color: #DCDCDC; 
+}
+
+body.dark .quote-cta__box {
+    background-color: #2E1A6E; 
+    border: 1px solid #4B2F94; 
+}
+
+body.dark .quote-cta__details > .eyebrow {
+    color: #4DD4D8; 
+}
+
+body.dark .quote-cta__title {
+    color: #FFFFFF;
+}
+
+body.dark .quote-cta__info {
+    color: #DCDCDC; 
+}
+
+body.dark .button--primary {
+    background-color: #03AAB0; 
+    color: #1E263A; 
+}
+
+body.dark .button--primary:hover {
+    background-color: #4DD4D8;
+}
+
+body.dark .button--secondary {
+    background: transparent;
+    border-color: #FFFFFF;
+    color: #FFFFFF;
+}
+
+body.dark .button--secondary:hover {
     background-color: rgba(255, 255, 255, 0.1);
 }

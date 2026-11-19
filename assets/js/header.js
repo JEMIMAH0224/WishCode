@@ -3,6 +3,10 @@ function initHeaderEvents() {
   const menuBtn = document.querySelector('#menu-toggle-btn');
   const themeBtn = document.querySelector('#theme-toggle-btn');
 
+  if (headerEl && document.body.classList.contains('dark')) {
+    headerEl.classList.add('header--dark');
+  }
+
   if (menuBtn && headerEl) {
     menuBtn.addEventListener('click', () => {
       const isOpen = headerEl.classList.toggle('header--open');
@@ -28,52 +32,23 @@ function initHeaderEvents() {
       const newThemeState = !isCurrentlyDark;
 
       setTheme(newThemeState);
+
+      localStorage.setItem('theme', newThemeState ? 'dark' : 'light');
     });
   }
 }
+const headerElement = document.querySelector('.site-header');
 
-async function includeHeader() {
-  const headerContainer = document.querySelector('.site-header');
-  if (!headerContainer) return;
-
+const fetchHeader = async () => {
   try {
-    const response = await fetch('/components/header.html');
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-
-    headerContainer.innerHTML = await response.text();
-
-    initHeaderEvents();
-
-    const currentPath = window.location.pathname.split('/').pop() || 'index.html';
-    const navLinks = headerContainer.querySelectorAll('.header__nav-link');
-
-    navLinks.forEach((link) => {
-      link.classList.remove('header__nav-link--active');
-      const href = link.getAttribute('href').replace('/', '');
-      if (href === currentPath || (currentPath === '' && href === 'index.html')) {
-        link.classList.add('header__nav-link--active');
-      }
-    });
+    const response = await fetch('components/header.html'); // fetch the header content
+    headerElement.innerHTML = await response.text(); // insert it into the header element
   } catch (error) {
-    console.error('Erreur lors de l\'injection du header :', error);
+    console.log(error);
   }
-}
-
-async function includeFooter() {
-  const footerContainer = document.querySelector('.site-footer');
-  if (!footerContainer) return;
-
-  try {
-    const response = await fetch('/components/footer.html');
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-
-    footerContainer.innerHTML = await response.text();
-  } catch (error) {
-    console.error('Erreur lors de l\'injection du footer :', error);
-  }
-}
+};
 
 document.addEventListener('DOMContentLoaded', async () => {
-  await includeHeader();
-  await includeFooter();
+  await fetchHeader();
+  initHeaderEvents();
 });

@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+
 * {
     margin: 0;
     padding: 0;
@@ -6,14 +8,14 @@
 
 body {
     font-family: 'IBM Plex Sans', sans-serif;
-    color: #1E263A; /* ink 900 */
-    background: linear-gradient(135.13deg, #E7E2F5 0.76%, #FFFFFF 49.85%, #CDEEEE 98.94%);    
+    color: #1E263A; 
+    background: linear-gradient(135.13deg, #E7E2F5 0.76%, #FFFFFF 49.85%, #CDEEEE 98.94%);
     min-height: 100vh;
 }
 
 
 .privacy-hero {
-    max-width: 1018px; 
+    max-width: 1018px;
     margin: 0 auto;
     padding: 100px 0;
 
@@ -47,7 +49,7 @@ body {
 
 
 .privacy-policy {
-    max-width: 1018px; 
+    max-width: 1018px;
     margin: 0 auto;
 }
 
@@ -126,7 +128,6 @@ body {
 
 .privacy-policy__cell {
     font-size: 13px;
-    line-height: 20px;
     color: #1E263A;
 }
 
@@ -156,4 +157,82 @@ body {
     margin-top: 24px;
     padding-top: 16px;
     margin-bottom: 70px;
+}
+
+/* Thème Sombre*/
+
+body.dark {
+    background: radial-gradient(54.93% 54.93% at 90.42% 100%, rgba(3, 170, 176, 0.35) 0%, rgba(3, 170, 176, 0) 69.71%),
+    linear-gradient(135.13deg, #2E1A6E 0.76%, #1E263A 59.29%, #1E263A 98.94%);
+    color: #E3E6EC;
+    min-height: 100vh;
+}
+
+body.dark .privacy-hero__overline {
+    color: #4DD4D8; 
+}
+
+body.dark .privacy-hero__title {
+    color: #FFFFFF;
+}
+
+body.dark .privacy-hero__accent {
+    text-decoration-color: #FFFFFF;
+}
+
+body.dark .privacy-hero__description {
+    color: #E3E6EC; 
+}
+
+body.dark .privacy-policy__title {
+    color: #FFFFFF;
+}
+
+body.dark .privacy-policy__text {
+    color: #E3E6EC;
+}
+
+body.dark .privacy-policy__link {
+    color: #4DD4D8;
+    text-decoration-color: #4DD4D8;
+}
+
+body.dark .privacy-policy__link:hover {
+    color: #FFFFFF;
+}
+
+body.dark .privacy-policy__table {
+    border-color: #5C5C5C; 
+    background-color: transparent;
+}
+
+body.dark .privacy-policy__row {
+    border-bottom-color: rgba(255, 255, 255, 0.15);
+}
+
+body.dark .privacy-policy__row:nth-child(odd) {
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+body.dark .privacy-policy__row--head,
+body.dark .privacy-policy__row--head:nth-child(odd) {
+    background-color: rgba(30, 38, 58, 0.88); 
+    border-bottom: 1px solid #5C5C5C;
+}
+
+body.dark .privacy-policy__head-cell {
+    color: #4DD4D8;
+}
+
+body.dark .privacy-policy__cell {
+    color: #DCDCDC; 
+}
+
+body.dark .privacy-policy__cell--title {
+    color: #FFFFFF;
+}
+
+body.dark .privacy-policy__date {
+    border-top-color: rgba(255, 255, 255, 0.2);
+    color: #DCDCDC;
 }
