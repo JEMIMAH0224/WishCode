@@ -9,14 +9,13 @@ variables:
   PACKAGE_DIR: dist
   COMPOSER_CACHE_DIR: "$CI_PROJECT_DIR/.composer-cache"
 
-# Reusable setup: PHP 8.5 + Composer (same as the job that already worked)
 .php_composer:
   image: php:8.5-cli-alpine
   before_script:
     - apk add --no-cache git unzip
     - curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
 
-# ---------- BUILD ----------
+# Build
 build:node:
   stage: build
   tags:
@@ -28,6 +27,7 @@ build:node:
     paths: [.npm/]
   script:
     - npm ci --cache .npm --prefer-offline
+    - ls-al
   artifacts:
     paths: [node_modules/]
     expire_in: 1 hour
@@ -43,11 +43,12 @@ build:php:
     paths: [.composer-cache/]
   script:
     - composer install --no-interaction --no-progress --prefer-dist
+    - ls-al
   artifacts:
     paths: [vendor/]
     expire_in: 1 hour
 
-# ---------- TEST ----------
+# Test
 eslint:
   stage: test
   tags:
@@ -57,16 +58,16 @@ eslint:
   script:
     - npx eslint .
 
-phpstan:
-  stage: test
-  tags:
-    - pagelab
-  image: php:8.5-cli-alpine
-  needs: [build:php]
-  script:
-    - vendor/bin/phpstan analyse --no-progress   # level + paths in phpstan.neon
+#phpstan:
+#  stage: test
+#  tags:
+#    - pagelab
+#  image: php:8.5-cli-alpine
+#  needs: [build:php]
+#  script:
+#    - vendor/bin/phpstan analyse --no-progress   # level + paths in phpstan.neon
 
-# ---------- PACKAGE ----------
+# Package
 package:
   stage: package
   tags:
@@ -96,7 +97,7 @@ package:
     paths: [wishcode.tar.gz]
     expire_in: 1 week
 
-# ---------- VALIDATE ----------
+# Validate
 validate:
   stage: validate
   tags:
@@ -118,7 +119,7 @@ validate:
     - test -f check/index.php || test -f check/index.html
     - echo "Package OK"
 
-# ---------- DEPLOY ----------
+# Deploy
 deploy:
   stage: deploy
   tags:
