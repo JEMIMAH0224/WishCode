@@ -63,6 +63,14 @@ phpstan:
   image: php:8.5-cli-alpine
   needs: [build:php]
   script:
+    - |
+      cat > config.php <<'EOF'
+      <?php
+      define('SMTP_HOST', getenv('SMTP_HOST'));
+      define('SMTP_PORT', (int) getenv('SMTP_PORT'));
+      define('SMTP_USER', getenv('SMTP_USER'));
+      define('SMTP_PASS', getenv('SMTP_PASS'));
+      EOF
     - vendor/bin/phpstan analyse --no-progress   # level + paths in phpstan.neon
 
 # Package
