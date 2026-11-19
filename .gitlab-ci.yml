@@ -8,7 +8,7 @@ stages:
 variables:
   PACKAGE_DIR: dist
 
-build:node:
+node:
   stage: build
   image: node:26-alpine
   cache:
@@ -21,7 +21,7 @@ build:node:
     paths: [node_modules/]
     expire_in: 1 hour
 
-build:php:
+php:
   stage: build
   image: composer:2
   cache:
@@ -50,6 +50,9 @@ eslint:
     - npx eslint .
     - echo "Success"
     - ls -al
+  need:
+    - node
+    - php
 
 phpstan:
   stage: build
@@ -64,7 +67,9 @@ phpstan:
     - apk add --no-cache git unzip
     - curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
     - composer install --no-interaction --no-progress --prefer-dist
-
+  need:
+    - node
+    - php
 
 test:
   stage: test
