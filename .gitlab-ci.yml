@@ -27,7 +27,6 @@ build:node:
     paths: [.npm/]
   script:
     - npm ci --cache .npm --prefer-offline
-    - ls-al
   artifacts:
     paths: [node_modules/]
     expire_in: 1 hour
@@ -43,7 +42,6 @@ build:php:
     paths: [.composer-cache/]
   script:
     - composer install --no-interaction --no-progress --prefer-dist
-    - ls-al
   artifacts:
     paths: [vendor/]
     expire_in: 1 hour
