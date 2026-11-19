@@ -5,12 +5,45 @@ stages:
   - validate
   - deploy
 
-build:
+
+eslint:
   stage: build
+  image: node:26-alpine
   tags:
     - pagelab
+
+  cache:
+    key:
+      files: [package-lock.json]
+    paths: [.npm/]
+
   script:
-    - echo "Build"
+    - echo "Install ESLint"
+    - npm ci --cache .npm --prefer-offline
+    - echo "Run ESLint"
+    - npx eslint .
+
+
+#phpstan:
+#  stage: build
+#  image: php:8.5-cli-alpine
+#  tags:
+#    - pagelab
+  
+#  cache:
+#    key:
+#      files: [composer.lock]
+#    paths: [vendor/]
+  
+#  before_script:
+#    - apk add --no-cache git unzip
+#    - curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
+#    - composer install --no-interaction --no-progress --prefer-dist
+#  script:
+#    - vendor/bin/phpstan analyse --level=5 --no-progress
+
+
+
 
 test:
   stage: test
