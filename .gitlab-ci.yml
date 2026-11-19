@@ -45,7 +45,6 @@ phpstan:
 
 
 
-
 test:
   stage: test
   tags:
