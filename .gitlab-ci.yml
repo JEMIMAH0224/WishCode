@@ -5,10 +5,6 @@ stages:
   - validate
   - deploy
 
-defaults:
-  tags:
-    - pagelab
-
 variables:
   PACKAGE_DIR: dist
   COMPOSER_CACHE_DIR: "$CI_PROJECT_DIR/.composer-cache"
@@ -23,6 +19,8 @@ variables:
 # ---------- BUILD ----------
 build:node:
   stage: build
+  tags:
+    - pagelab
   image: node:26-alpine
   cache:
     key:
@@ -36,6 +34,8 @@ build:node:
 
 build:php:
   stage: build
+  tags:
+    - pagelab
   extends: .php_composer
   cache:
     key:
@@ -50,6 +50,8 @@ build:php:
 # ---------- TEST ----------
 eslint:
   stage: test
+  tags:
+    - pagelab
   image: node:26-alpine
   needs: [build:node]
   script:
@@ -57,6 +59,8 @@ eslint:
 
 phpstan:
   stage: test
+  tags:
+    - pagelab
   image: php:8.5-cli-alpine
   needs: [build:php]
   script:
@@ -65,6 +69,8 @@ phpstan:
 # ---------- PACKAGE ----------
 package:
   stage: package
+  tags:
+    - pagelab
   extends: .php_composer
   needs: [eslint, phpstan]
   cache:
@@ -93,6 +99,8 @@ package:
 # ---------- VALIDATE ----------
 validate:
   stage: validate
+  tags:
+    - pagelab
   image: php:8.5-cli-alpine
   needs: [package]
   script:
@@ -113,6 +121,8 @@ validate:
 # ---------- DEPLOY ----------
 deploy:
   stage: deploy
+  tags:
+    - pagelab
   image: alpine:3
   needs: [package, validate]
   environment:
