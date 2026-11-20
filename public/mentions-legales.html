@@ -4,24 +4,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mentions légales | WishCode</title>
-    <script>
-        (function() {
-            const savedTheme = localStorage.getItem('theme');
-            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-            if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+    <link rel="icon" href="assets/images/favicon/apple-touch-icon.png" sizes="32x32" type="image/png">
+    <title>Mentions légales — WishCode</title>
+    <meta name="description" content="Mentions légales du site WishCode : éditeur, hébergeur, propriété intellectuelle et données personnelles.">
+    <script src="assets/js/components/theme.js"></script>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/pages/mentions-legales.css">
+    <link rel="stylesheet" href="assets/css/pages/mentions-legales_responsive.css">
+    <link rel="stylesheet" href="assets/css/components/footer.css">
+    <link rel="stylesheet" href="assets/css/components/header.css">
 
-                document.addEventListener('DOMContentLoaded', () => document.body.classList.add('dark'));
-            }
-        })();
-    </script>
-    <link rel="stylesheet" href="assets/css/mentions-legales.css">
-    <link rel="stylesheet" href="assets/css/mentions-legales_responsive.css">
-    <link rel="stylesheet" href="assets/css/footer.css">
-    <link rel="stylesheet" href="assets/css/header.css">
-
-    <script src="assets/js/header.js" defer></script>
-    <script src="assets/js/footer.js" defer></script>
+    <script src="assets/js/components/header.js" defer></script>
+    <script src="assets/js/components/footer.js" defer></script>
 
 </head>
 
@@ -141,7 +135,7 @@
             <p class="legal-notice__paragraph">
                 Les données collectées via le site sont traitées par WishCode dans le respect du Règlement général
                 sur la protection des données (RGPD). Pour en savoir plus, consultez notre
-                <a class="legal-notice__link" href="politique-confidentialite.html">
+                <a class="legal-notice__link" href="privacy-policy.html">
                     politique de confidentialité
                 </a>,
                 accessible depuis le pied de page du site. Pour exercer vos droits :

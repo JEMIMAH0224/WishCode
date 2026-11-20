@@ -26,7 +26,7 @@ body.dark {
     padding-bottom: 32px;
 }
 
-body.dark footer img[src*="logos/icons/"] {
+body.dark footer img[src*="images/icons/"] {
     filter: invert(1);
 }
 
