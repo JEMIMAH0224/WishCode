@@ -1,5 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+
+html,
+body {
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: 'IBM Plex Sans', sans-serif;
+}
+
+
 .not-found {
+    flex: 1;
+    width: 100%;
     max-width: 1018px;
+    box-sizing: border-box;
     margin: 0 auto;
     padding: 140px 0 120px;
 }
@@ -36,6 +55,8 @@
     flex-wrap: wrap;
     gap: 24px;
     list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
 .not-foundlink {
@@ -51,26 +72,67 @@
     text-decoration-thickness: 2px;
 }
 
-body.dark .not-foundoverline,
+
+
+footer {
+    margin-top: auto;
+}
+
+
+
+
+body.dark {
+    background:
+        radial-gradient(
+            54.93% 54.93% at 90.42% 100%,
+            rgba(3, 170, 176, 0.35) 0%,
+            rgba(3, 170, 176, 0) 69.71%
+        ),
+        linear-gradient(
+            135.13deg,
+            #2E1A6E 0.76%,
+            #1E263A 59.29%,
+            #1E263A 98.94%
+        );
+
+    color: #E3E6EC;
+    min-height: 100vh;
+}
+
+body.dark .not-found {
+    color: #E3E6EC;
+}
+
+body.dark .not-foundoverline {
+    color: #4DD4D8;
+}
+
+body.dark .not-foundtitle {
+    color: #FFFFFF;
+}
+
+body.dark .not-foundaccent {
+    text-decoration-color: #4DD4D8;
+}
+
+body.dark .not-foundtext {
+    color: #E3E6EC;
+}
+
 body.dark .not-foundlink {
     color: #4DD4D8;
     text-decoration-color: #4DD4D8;
 }
 
-body.dark .not-foundtitle,
 body.dark .not-foundlink:hover {
     color: #FFFFFF;
-}
-
-body.dark .not-foundaccent {
     text-decoration-color: #FFFFFF;
 }
 
-body.dark .not-foundtext {
-    color: #DCDCDC;
-}
+
 
 @media (width <= 68em) {
+
     .not-found {
         padding: 100px 40px 80px;
     }
@@ -80,7 +142,11 @@ body.dark .not-foundtext {
     }
 }
 
+
+
+
 @media (width <= 48em) {
+
     .not-found {
         padding: 64px 24px 56px;
     }
