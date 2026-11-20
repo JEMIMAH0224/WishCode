@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- La 404 peut s'afficher à n'importe quelle adresse : tous les chemins partent de la racine du site.
+         Si le site est installé dans un sous-dossier, remplacer "/" par "/nom-du-sous-dossier/". -->
+    <base href="/">
+    <link rel="icon" href="assets/images/favicon/apple-touch-icon.png" sizes="32x32" type="image/png">
+    <title>Page introuvable — WishCode</title>
+    <meta name="robots" content="noindex">
+    <script src="assets/js/components/theme.js"></script>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/pages/404.css">
+    <link rel="stylesheet" href="assets/css/components/header.css">
+    <link rel="stylesheet" href="assets/css/components/footer.css">
+
+    <script src="assets/js/components/header.js" defer></script>
+    <script src="assets/js/components/footer.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header"></header>
+
+    <main class="not-found">
+        <p class="not-foundoverline">Erreur 404</p>
+        <h1 class="not-foundtitle">Cette page est <span class="not-foundaccent">introuvable.</span></h1>
+        <p class="not-foundtext">Le lien est peut-être erroné, ou la page a été déplacée.</p>
+        <ul class="not-foundlinks">
+            <li><a class="not-foundlink" href="index.html">Retour à l’accueil</a></li>
+            <li><a class="not-foundlink" href="services.html">Nos services</a></li>
+            <li><a class="not-foundlink" href="contact.php">Nous contacter</a></li>
+        </ul>
+    </main>
+
+    <footer class="site-footer"></footer>
+</body>
+</html>

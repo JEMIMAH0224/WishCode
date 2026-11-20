@@ -3,25 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WishCode</title>
-    <script>
-        (function() {
-            const savedTheme = localStorage.getItem('theme');
-            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-            if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+    <link rel="icon" href="assets/images/favicon/apple-touch-icon.png" sizes="32x32" type="image/png">
+    <title>WishCode — Agence web &amp; communication à La Rochelle</title>
+    <meta name="description" content="WishCode, agence web et de communication à La Rochelle : sites vitrines, e-commerce et applications sur-mesure pour la mode, le luxe et la création.">
+    <script src="assets/js/components/theme.js"></script>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/pages/index.css">
+    <link rel="stylesheet" href="assets/css/pages/index_responsive.css">
+    <link rel="stylesheet" href="assets/css/components/header.css">
+    <link rel="stylesheet" href="assets/css/components/footer.css">
 
-                document.addEventListener('DOMContentLoaded', () => document.body.classList.add('dark'));
-            }
-        })();
-    </script>
-    <link rel="stylesheet" href="assets/css/index.css">
-    <link rel="stylesheet" href="assets/css/index_responsive.css">
-    <link rel="stylesheet" href="assets/css/header.css">
-    <link rel="stylesheet" href="assets/css/footer.css">
-    <link rel="stylesheet" href="assets/css/header.css">
-
-    <script src="assets/js/header.js" defer></script>
-    <script src="assets/js/footer.js" defer></script>
+    <script src="assets/js/components/header.js" defer></script>
+    <script src="assets/js/components/footer.js" defer></script>
 
 
 </head>
@@ -44,7 +37,7 @@
                 </li>
 
                 <li class="home-banner__buttons-project">
-                    <a href="project.html">Vois nos projets</a>
+                    <a href="projets.html">Vois nos projets</a>
                 </li>
             </ul>
 
@@ -225,7 +218,7 @@
 
             <div class="home-project__title">
                 <h2>Quelques réalisations</h2>
-                <a href="project.html">Tous les projets →</a>
+                <a href="projets.html">Tous les projets →</a>
             </div>
 
             <article class="home-project__box">
@@ -253,7 +246,7 @@
             </article>
 
             <div class="home-project__link-mobile">
-                <a href="project.html">Tous les services →</a>
+                <a href="projets.html">Tous les services →</a>
             </div>
 
         </div>

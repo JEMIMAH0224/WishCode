@@ -3,24 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About</title>
-    <script>
-        (function() {
-            const savedTheme = localStorage.getItem('theme');
-            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-            if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+    <link rel="icon" href="assets/images/favicon/apple-touch-icon.png" sizes="32x32" type="image/png">
+    <title>À propos — WishCode</title>
+    <meta name="description" content="Découvrez WishCode : trois associés, une agence web à La Rochelle, notre histoire, notre concept et notre façon de travailler.">
+    <script src="assets/js/components/theme.js"></script>
+    <link rel="stylesheet" href="assets/css/pages/a-propos.css">
+    <link rel="stylesheet" href="assets/css/pages/a-propos_responsive.css">
+    <link rel="stylesheet" href="assets/css/components/footer.css">
+    <link rel="stylesheet" href="assets/css/components/header.css">
 
-                document.addEventListener('DOMContentLoaded', () => document.body.classList.add('dark'));
-            }
-        })();
-    </script>
-    <link rel="stylesheet" href="assets/css/about.css">
-    <link rel="stylesheet" href="assets/css/about_responsive.css">
-    <link rel="stylesheet" href="assets/css/footer.css">
-    <link rel="stylesheet" href="assets/css/header.css">
-
-    <script src="assets/js/header.js" defer></script>
-    <script src="assets/js/footer.js" defer></script>
+    <script src="assets/js/components/header.js" defer></script>
+    <script src="assets/js/components/footer.js" defer></script>
 
 </head>
 <body>
@@ -89,7 +82,7 @@
                     gabarits que l’on retrouve partout.
                 </p>
 
-                <a class="about-our-story__link" href="project.html">
+                <a class="about-our-story__link" href="projets.html">
                     Découvrir nos projets →
                 </a>
             </div>
@@ -244,7 +237,7 @@
                 <a class="about-project-idea__btn-primary" href="contact.php">
                     Nous contacter →
                 </a>
-                <a class="about-project-idea__btn-secondary" href="project.html">
+                <a class="about-project-idea__btn-secondary" href="projets.html">
                     Nos services
                 </a>
             </div>
