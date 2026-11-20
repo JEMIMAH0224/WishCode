@@ -2,7 +2,7 @@ parameters:
     level: 5
 
     paths:
-        - contact.php
+        - public/contact.php
 
     bootstrapFiles:
-        - config.php
+        - config/config.php
