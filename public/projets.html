@@ -3,25 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/images/favicon/apple-touch-icon.png" sizes="32x32" type="image/png">
     <title>Projets — WishCode</title>
     <meta name="description" content="Sites vitrines, e-commerce, applications et logiciels : découvrez les réalisations de WishCode.">
-    <script>
-        (function() {
-            const savedTheme = localStorage.getItem('theme');
-            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-            if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+    <script src="assets/js/components/theme.js"></script>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/pages/projets.css">
+    <link rel="stylesheet" href="assets/css/pages/projets_responsive.css">
+    <link rel="stylesheet" href="assets/css/components/footer.css">
+    <link rel="stylesheet" href="assets/css/components/header.css">
 
-                document.addEventListener('DOMContentLoaded', () => document.body.classList.add('dark'));
-            }
-        })();
-    </script>
-    <link rel="stylesheet" href="assets/css/project.css">
-    <link rel="stylesheet" href="assets/css/project_responsive.css">
-    <link rel="stylesheet" href="assets/css/footer.css">
-    <link rel="stylesheet" href="assets/css/header.css">
-
-    <script src="assets/js/header.js" defer></script>
-    <script src="assets/js/footer.js" defer></script>
+    <script src="assets/js/components/header.js" defer></script>
+    <script src="assets/js/components/footer.js" defer></script>
 
 </head>
 <body>
@@ -139,7 +132,7 @@
                 <article class="project-details" >
 
                     <div class="project-details__image">
-                        <img src="assets/images/project/wishcode_project.png"alt="Page d’accueil du site WishCode">
+                        <img src="assets/images/projets/wishcode_project.png"alt="Page d’accueil du site WishCode">
                     </div>
 
                     <div class="project-details__content">
@@ -232,7 +225,7 @@
                     <div class="quote-cta__actions">
                         <a class="button button--primary" href="contact.php">Démarrer un projet →</a>
 
-                        <a class="button button--secondary" href="service.html">Nos services</a>
+                        <a class="button button--secondary" href="services.html">Nos services</a>
                     </div>
 
                 </div>

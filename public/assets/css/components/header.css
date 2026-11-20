@@ -343,3 +343,15 @@ body.dark .header__theme-icon--sun {
         border-top: none;
     }
 }
+
+
+.site-header {
+    position: sticky;
+    top: 1rem;          /* keeps the 1rem gap above the floating header while scrolling */
+    z-index: 100;       /* stays above the page content */
+}
+
+.header--open {
+    max-height: calc(100vh - 2rem);
+    overflow-y: auto;
+}

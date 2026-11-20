@@ -139,7 +139,10 @@ body {
 
 .about-our-story__image {
     width: 100%;
-    height: 400px;
+    max-width: 550px;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    margin: 0 auto 24px;
     overflow: hidden;
     border-radius: 4px;
 }
@@ -149,6 +152,7 @@ body {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: center top;
 }
 
 .about-our-story__content {
@@ -311,11 +315,12 @@ body {
 
 .about-team__image {
     width: 100%;
-    height: 340px;
-    margin-bottom: 24px;
+    max-width: 550px;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    margin: 0 auto 24px;
     overflow: hidden;
     border-radius: 4px;
-    background-color: #E7E2F5;
 }
 
 .about-team__image img {
@@ -323,6 +328,7 @@ body {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: center top;
 }
 
 .about-team__content {
@@ -631,10 +637,6 @@ body.dark .about-team__overline {
 
 body.dark .about-team__title {
     color: #FFFFFF;
-}
-
-body.dark .about-team__image {
-    background-color: rgba(92, 92, 92, 0.38);
 }
 
 body.dark .about-team__name {

@@ -3,24 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About</title>
-    <script>
-        (function() {
-            const savedTheme = localStorage.getItem('theme');
-            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-            if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+    <link rel="icon" href="assets/images/favicon/apple-touch-icon.png" sizes="32x32" type="image/png">
+    <title>À propos — WishCode</title>
+    <meta name="description" content="Découvrez WishCode : trois associés, une agence web à La Rochelle, notre histoire, notre concept et notre façon de travailler.">
+    <script src="assets/js/components/theme.js"></script>
+    <link rel="stylesheet" href="assets/css/pages/a-propos.css">
+    <link rel="stylesheet" href="assets/css/pages/a-propos_responsive.css">
+    <link rel="stylesheet" href="assets/css/components/footer.css">
+    <link rel="stylesheet" href="assets/css/components/header.css">
 
-                document.addEventListener('DOMContentLoaded', () => document.body.classList.add('dark'));
-            }
-        })();
-    </script>
-    <link rel="stylesheet" href="assets/css/about.css">
-    <link rel="stylesheet" href="assets/css/about_responsive.css">
-    <link rel="stylesheet" href="assets/css/footer.css">
-    <link rel="stylesheet" href="assets/css/header.css">
-
-    <script src="assets/js/header.js" defer></script>
-    <script src="assets/js/footer.js" defer></script>
+    <script src="assets/js/components/header.js" defer></script>
+    <script src="assets/js/components/footer.js" defer></script>
 
 </head>
 <body>
@@ -69,7 +62,7 @@
                 <p class="about-our-story__overline"><strong>Notre histoire</strong></p>
 
                 <div class="about-our-story__image">
-                    <img src="#"
+                    <img src="assets/images/a-propos/wishcode-equipe.png"
                         alt="Image">
                 </div>
             </div>
@@ -89,7 +82,7 @@
                     gabarits que l’on retrouve partout.
                 </p>
 
-                <a class="about-our-story__link" href="project.html">
+                <a class="about-our-story__link" href="projets.html">
                     Découvrir nos projets →
                 </a>
             </div>
@@ -150,7 +143,7 @@
 
                 <li class="about-team__item">
                     <div class="about-team__image">
-                        <img src="assets/images/team-member-1.jpg" alt="Portrait du premier membre de WishCode">
+                        <img src="assets/images/a-propos/avatar-cristiano.png" alt="Portrait du premier membre de WishCode">
                     </div>
 
                     <div class="about-team__content">
@@ -164,21 +157,7 @@
 
                 <li class="about-team__item">
                     <div class="about-team__image">
-                        <img src="assets/images/team-member-2.jpg" alt="Portrait du deuxième membre de WishCode">
-                    </div>
-
-                    <div class="about-team__content">
-                        <h3 class="about-team__name">Ethan</h3>
-                        <p class="about-team__role">Scrum Master</p>
-                        <p class="about-team__description">
-                            Coordonne l’équipe et assure le bon déroulement des projets.
-                        </p>
-                    </div>
-                </li>
-
-                <li class="about-team__item">
-                    <div class="about-team__image">
-                        <img src="assets/images/team-member-3.jpg" alt="Portrait du troisième membre de WishCode">
+                        <img src="assets/images/a-propos/avatar-jemimah.png" alt="Portrait du troisième membre de WishCode">
                     </div>
 
                     <div class="about-team__content">
@@ -186,6 +165,20 @@
                         <p class="about-team__role">Lead Dev · GitMaster</p>
                         <p class="about-team__description">
                             Supervise le développement et garantit la qualité technique.
+                        </p>
+                    </div>
+                </li>
+
+                <li class="about-team__item">
+                    <div class="about-team__image">
+                        <img src="assets/images/a-propos/avatar-ethan.png" alt="Portrait du deuxième membre de WishCode">
+                    </div>
+
+                    <div class="about-team__content">
+                        <h3 class="about-team__name">Ethan</h3>
+                        <p class="about-team__role">Scrum Master</p>
+                        <p class="about-team__description">
+                            Coordonne l’équipe et assure le bon déroulement des projets.
                         </p>
                     </div>
                 </li>
@@ -244,7 +237,7 @@
                 <a class="about-project-idea__btn-primary" href="contact.php">
                     Nous contacter →
                 </a>
-                <a class="about-project-idea__btn-secondary" href="project.html">
+                <a class="about-project-idea__btn-secondary" href="projets.html">
                     Nos services
                 </a>
             </div>
