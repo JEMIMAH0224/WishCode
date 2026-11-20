@@ -1,0 +1,95 @@
+.not-found {
+    max-width: 1018px;
+    margin: 0 auto;
+    padding: 140px 0 120px;
+}
+
+.not-foundoverline {
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #4B2F94;
+    margin-bottom: 16px;
+}
+
+.not-foundtitle {
+    font-size: 44px;
+    font-weight: 600;
+    color: #2E1A6E;
+    margin-bottom: 20px;
+}
+
+.not-foundaccent {
+    text-decoration: underline;
+    text-decoration-color: #2E1A6E;
+    text-decoration-thickness: 3px;
+}
+
+.not-foundtext {
+    font-size: 17px;
+    color: #5C5C5C;
+    margin-bottom: 32px;
+}
+
+.not-foundlinks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    list-style: none;
+}
+
+.not-foundlink {
+    color: #4B2F94;
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: #03AAB0;
+    text-underline-offset: 4px;
+}
+
+.not-foundlink:hover {
+    color: #2E1A6E;
+    text-decoration-thickness: 2px;
+}
+
+body.dark .not-foundoverline,
+body.dark .not-foundlink {
+    color: #4DD4D8;
+    text-decoration-color: #4DD4D8;
+}
+
+body.dark .not-foundtitle,
+body.dark .not-foundlink:hover {
+    color: #FFFFFF;
+}
+
+body.dark .not-foundaccent {
+    text-decoration-color: #FFFFFF;
+}
+
+body.dark .not-foundtext {
+    color: #DCDCDC;
+}
+
+@media (width <= 68em) {
+    .not-found {
+        padding: 100px 40px 80px;
+    }
+
+    .not-foundtitle {
+        font-size: 42px;
+    }
+}
+
+@media (width <= 48em) {
+    .not-found {
+        padding: 64px 24px 56px;
+    }
+
+    .not-foundtitle {
+        font-size: 34px;
+    }
+
+    .not-foundtext {
+        font-size: 15px;
+    }
+}
