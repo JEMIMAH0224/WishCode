@@ -122,7 +122,7 @@ validate:
     - test ! -d check/.git
     - test ! -d check/node_modules
     # 4. entry point exists (adjust to your project)
-    - test -f check/index.php || test -f check/index.html
+    - test -f check/public/index.php || test -f check/public/index.html
     - echo "Package OK"
 
 # Deploy
