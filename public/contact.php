@@ -271,7 +271,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit'])) {
                                required>
                         <label class="contact-form__consent-label" for="contact-consent">
                             J’accepte que mes données soient utilisées pour traiter ma demande, conformément à la
-                            <a class="contact-form__link" href="privacy-policy.html" target="_blank" rel="noopener">politique
+                            <a class="contact-form__link" href="politique-confidentialite.html" target="_blank" rel="noopener">politique
                                 de confidentialité</a>.
                         </label>
                     </div>
