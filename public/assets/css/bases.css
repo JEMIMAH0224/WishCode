@@ -22,3 +22,7 @@ body.dark {
 img {
     max-width: 100%;
 }
+
+html {
+    scroll-padding-top: 7rem;   /* links to #anchors no longer land under the header */
+}
