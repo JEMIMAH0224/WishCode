@@ -317,7 +317,6 @@ body {
     margin: 0 auto 24px;
     overflow: hidden;
     border-radius: 4px;
-    background-color: #E7E2F5;
 }
 
 .about-team__image img {
@@ -634,10 +633,6 @@ body.dark .about-team__overline {
 
 body.dark .about-team__title {
     color: #FFFFFF;
-}
-
-body.dark .about-team__image {
-    background-color: rgba(92, 92, 92, 0.38);
 }
 
 body.dark .about-team__name {
