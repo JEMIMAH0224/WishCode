@@ -86,7 +86,7 @@ package:
     paths: [.composer-cache/]
     policy: pull
   script:
-    # production dependencies only (PHPMailer, no PHPStan)
+    # production dependencies only
     - composer install --no-dev --optimize-autoloader --no-interaction --no-progress --prefer-dist
     - mkdir -p "$PACKAGE_DIR"
     - >
@@ -112,7 +112,7 @@ validate:
   needs: [package]
   script:
     - mkdir check && tar -xzf wishcode.tar.gz -C check
-    # 1. every PHP file (outside vendor) must parse
+    # 1. every PHP file must parse
     - find check -name '*.php' -not -path '*/vendor/*' -print0 | xargs -0 -n1 php -l
     # 2. PHPMailer must be in the bundle, PHPStan must not
     - test -d check/vendor/phpmailer/phpmailer
@@ -121,7 +121,7 @@ validate:
     - test ! -e check/.env
     - test ! -d check/.git
     - test ! -d check/node_modules
-    # 4. entry point exists (adjust to your project)
+    # 4. entry point exists
     - test -f check/public/index.php || test -f check/public/index.html
     - echo "Package OK"
 
@@ -134,7 +134,7 @@ deploy:
   needs: [package, validate]
   environment:
     name: production
-    url: https://your-school-server.example/wishcode
+    url: https://agence-wishcode.lpmiaw.univ-lr.fr/
   before_script:
     - apk add --no-cache openssh-client rsync tar
     - mkdir -p ~/.ssh && chmod 700 ~/.ssh
