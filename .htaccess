@@ -1,0 +1,19 @@
+# ==========================================================================
+# À utiliser UNIQUEMENT si l'hébergeur ne permet pas de choisir public/
+# comme racine du site (tout le projet est alors envoyé dans un seul dossier).
+# Toutes les adresses sont redirigées vers public/ : config/, vendor/,
+# composer.json… ne sont donc jamais accessibles depuis le navigateur.
+# ==========================================================================
+
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+# Sécurité si mod_rewrite est absent : rien d'autre que public/ n'est servi
+<IfModule !mod_rewrite.c>
+    Require all denied
+</IfModule>
