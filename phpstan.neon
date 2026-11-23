@@ -1,0 +1,8 @@
+parameters:
+    level: 5
+
+    paths:
+        - public/contact.php
+
+    bootstrapFiles:
+        - config/config.php
