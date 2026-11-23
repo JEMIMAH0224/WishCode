@@ -148,4 +148,4 @@ deploy:
       -e "ssh -p ${SSH_PORT:-22}"
       release/ "$DEPLOY_USER@$DEPLOY_HOST:$DEPLOY_PATH"
   rules:
-    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+    - if: '$CI_COMMIT_BRANCH == "develop"'
