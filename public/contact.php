@@ -101,6 +101,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit'])) {
     <meta name="description"
           content="Présentez-nous votre projet : premier échange sans engagement, devis gratuit sous 48 h. Contactez WishCode, agence web à La Rochelle.">
     <script src="assets/js/components/theme.js"></script>
+        <link rel="stylesheet" href="assets/css/reset.css">
     <link rel="stylesheet" href="assets/css/base.css">
     <link rel="stylesheet" href="assets/css/pages/contact.css">
     <link rel="stylesheet" href="assets/css/pages/contact_responsive.css">
