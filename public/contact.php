@@ -97,11 +97,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit'])) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="assets/images/favicon/apple-touch-icon.png" sizes="32x32" type="image/png">
+    <link rel="canonical" href="https://agence-wishcode.lpmiaw.univ-lr.fr/">
+    <meta property="og:site_name" content="WishCode">
     <title>Contact — WishCode</title>
-    <meta name="description"
-          content="Présentez-nous votre projet : premier échange sans engagement, devis gratuit sous 48 h. Contactez WishCode, agence web à La Rochelle.">
+    <meta name="description"content="Présentez-nous votre projet : premier échange sans engagement, devis gratuit sous 48 h. Contactez WishCode, agence web à La Rochelle.">
     <script src="assets/js/components/theme.js"></script>
-        <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/reset.css">
     <link rel="stylesheet" href="assets/css/bases.css">
     <link rel="stylesheet" href="assets/css/pages/contact.css">
     <link rel="stylesheet" href="assets/css/pages/contact_responsive.css">
