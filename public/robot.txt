@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wishcode.lpmiaw.univ-lr.fr/sitemap.xml
+Sitemap: https://agence-wishcode.lpmiaw.univ-lr.fr/sitemap.xml
