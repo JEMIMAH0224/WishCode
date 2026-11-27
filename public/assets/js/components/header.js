@@ -18,9 +18,6 @@ function initHeaderEvents() {
       link.setAttribute('aria-current', 'page');
     }
   });
-  if (headerEl && document.body.classList.contains('dark')) {
-    headerEl.classList.add('header--dark');
-  }
 
   if (menuBtn && headerEl) {
     menuBtn.addEventListener('click', () => {
@@ -29,26 +26,10 @@ function initHeaderEvents() {
     });
   }
 
-  const setTheme = (isDark) => {
-    if (headerEl) {
-      if (isDark) {
-        headerEl.classList.add('header--dark');
-        document.body.classList.add('dark');
-      } else {
-        headerEl.classList.remove('header--dark');
-        document.body.classList.remove('dark');
-      }
-    }
-  };
-
-  if (themeBtn && headerEl) {
+  if (themeBtn) {
     themeBtn.addEventListener('click', () => {
-      const isCurrentlyDark = headerEl.classList.contains('header--dark');
-      const newThemeState = !isCurrentlyDark;
-
-      setTheme(newThemeState);
-
-      localStorage.setItem('theme', newThemeState ? 'dark' : 'light');
+      const isDark = document.body.classList.toggle('dark');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
     });
   }
 }
