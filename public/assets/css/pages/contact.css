@@ -470,3 +470,30 @@ body.dark .contact-form__status--error .contact-form__status-title {
 body.dark .contact-form__status-text {
     color: #E3E6EC;
 }
+
+.scroll-to-top {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background-color: #2E1A6E;
+    color: #FFFFFF;
+    font-size: 24px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 1000;
+}
+
+.scroll-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.scroll-to-top:hover {
+    background-color: #03AAB0;
+}

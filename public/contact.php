@@ -329,5 +329,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit'])) {
 </main>
 
 <footer class="site-footer"></footer>
+
+<button id="scrollToTop" class="scroll-to-top" aria-label="Retour en haut">
+    ↑
+</button>
+
+<script src="assets/js/components/scroll-top.js"></script>
+
 </body>
 </html>
