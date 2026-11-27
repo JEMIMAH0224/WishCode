@@ -9,9 +9,8 @@ function initHeaderEvents() {
   navLinks.forEach((link) => {
     const linkPath = new URL(link.href).pathname;
 
-    const isCurrentPage =
-        currentPath === linkPath ||
-        (currentPath === '/' && linkPath === '/index.html');
+    const isCurrentPage = currentPath === linkPath
+        || (currentPath === '/' && linkPath === '/index.html');
 
     if (isCurrentPage) {
       link.classList.add('header__nav-link--active');
