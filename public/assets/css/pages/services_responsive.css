@@ -188,18 +188,19 @@
     }
 
     .technology-section__list {
-        gap: 8px;
-        margin-top: 16px;
         padding: 0;
         border-top: none;
         border-bottom: none;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
     }
 
     .technology-section__list li {
         font-size: 13px;
         padding: 10px 12px;
-        background-color: #1E263A;
-        border: 1px solid #5C5C5C;
+        background-color: #FFFFFF;
+        border: 1px solid #E3E6EC;
         border-radius: 5px;
     }
 
