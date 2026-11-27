@@ -32,7 +32,6 @@
     transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-.header--dark,
 body.dark .header {
     --header-bg: rgba(30, 38, 58, 0.88);
     --header-border: #5C5C5C;
@@ -67,12 +66,10 @@ body.dark .header {
     display: block !important;
 }
 
-.header--dark .header__logo-img--mobile-light,
 body.dark .header__logo-img--mobile-light {
     display: none !important;
 }
 
-.header--dark .header__logo-img--mobile-dark,
 body.dark .header__logo-img--mobile-dark {
     display: block !important;
 }
@@ -101,12 +98,10 @@ body.dark .header__logo-img--mobile-dark {
     display: none;
 }
 
-.header--dark .header__theme-icon--moon,
 body.dark .header__theme-icon--moon {
     display: none;
 }
 
-.header--dark .header__theme-icon--sun,
 body.dark .header__theme-icon--sun {
     display: block;
 }
@@ -256,7 +251,6 @@ body.dark .header__theme-icon--sun {
 
     .header__logo-img--mobile-light,
     .header__logo-img--mobile-dark,
-    .header--dark .header__logo-img--mobile-dark,
     body.dark .header__logo-img--mobile-dark {
         display: none !important;
     }
@@ -265,12 +259,10 @@ body.dark .header__theme-icon--sun {
         display: block !important;
     }
 
-    .header--dark .header__logo-img--desktop-light,
     body.dark .header__logo-img--desktop-light {
         display: none !important;
     }
 
-    .header--dark .header__logo-img--desktop-dark,
     body.dark .header__logo-img--desktop-dark {
         display: block !important;
     }
