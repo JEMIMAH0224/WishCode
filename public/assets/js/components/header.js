@@ -3,6 +3,21 @@ function initHeaderEvents() {
   const menuBtn = document.querySelector('#menu-toggle-btn');
   const themeBtn = document.querySelector('#theme-toggle-btn');
 
+  const navLinks = document.querySelectorAll('.header__nav-link');
+  const currentPath = window.location.pathname;
+
+  navLinks.forEach((link) => {
+    const linkPath = new URL(link.href).pathname;
+
+    const isCurrentPage =
+        currentPath === linkPath ||
+        (currentPath === '/' && linkPath === '/index.html');
+
+    if (isCurrentPage) {
+      link.classList.add('header__nav-link--active');
+      link.setAttribute('aria-current', 'page');
+    }
+  });
   if (headerEl && document.body.classList.contains('dark')) {
     headerEl.classList.add('header--dark');
   }
