@@ -300,7 +300,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit'])) {
 
             <div class="contact-info__item">
                 <p class="contact-info__label">E-mail</p>
-                <a class="contact-info__value" href="mailto:contact.wishcode@gmail.com">contact.wishcode@gmail.com</a>
+                <a class="contact-info__value" href="mailto:contact.wishcode@gmail.com">contact.<strong>wishcode</strong>@gmail.com</a>
                 <p class="contact-info__note">Pour toute demande</p>
             </div>
 
