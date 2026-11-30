@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Démo Maison Bancale : le portant et la cabine honnête</title>
+    <link rel="stylesheet" href="/demo/demo.css">
+</head>
+<body>
+
+<section class="bd-demo" aria-labelledby="bd-title">
+    <p class="bd-demo__overline">Démonstration · mode</p>
+    <h2 class="bd-demo__title" id="bd-title">Choisis à l’humeur, pas à la grille.</h2>
+    <p class="bd-demo__lead">
+        Fais défiler le portant, touche une pièce, puis essaie-la en cabine :
+        elle te dit franchement comment elle tombe.
+    </p>
+
+    <ol class="bd-steps">
+        <li class="bd-steps__item">
+            <button type="button" class="bd-steps__button bd-steps__button--active"
+                    data-role="step-1" aria-current="step">1 · Le portant
+            </button>
+        </li>
+        <li class="bd-steps__item">
+            <button type="button" class="bd-steps__button"
+                    data-role="step-2" aria-current="false">2 · La cabine
+            </button>
+        </li>
+    </ol>
+
+    <div class="bd-demo__view" data-role="view-1">
+        <div class="bd-chips" data-role="moods" role="group" aria-label="Filtrer par situation"></div>
+        <div class="bd-rail" data-role="rail"></div>
+        <article class="bd-panel" data-role="panel" hidden></article>
+    </div>
+
+    <div class="bd-demo__view" data-role="view-2" hidden>
+        <button type="button" class="bd-button bd-button--ghost" data-role="back">
+            ← Retour au portant
+        </button>
+        <p class="bd-demo__lead bd-demo__lead--cabin" data-role="cabin-lead"></p>
+
+        <div class="bd-cabin">
+            <div class="bd-cabin__mirror">
+                <svg class="bd-cabin__figure" data-role="figure" viewBox="0 0 240 340"
+                     role="img" aria-label="Silhouette qui essaie le vêtement"></svg>
+            </div>
+
+            <div class="bd-cabin__controls">
+                <h3 class="bd-cabin__heading bd-cabin__heading--first">Ton profil</h3>
+                <div class="bd-chips" data-role="profiles"></div>
+
+                <div class="bd-slider">
+                    <label class="bd-slider__label" for="bd-height">
+                        <span class="bd-slider__name">Taille</span>
+                        <b class="bd-slider__value"><span data-role="height-value">172</span> cm</b>
+                    </label>
+                    <input class="bd-slider__input" id="bd-height" data-role="height"
+                           type="range" min="150" max="200" value="172">
+                </div>
+
+                <div class="bd-slider">
+                    <label class="bd-slider__label" for="bd-width">
+                        <span class="bd-slider__name">Carrure</span>
+                        <b class="bd-slider__value"><span data-role="width-value">44</span> cm</b>
+                    </label>
+                    <input class="bd-slider__input" id="bd-width" data-role="width"
+                           type="range" min="36" max="58" value="44">
+                </div>
+
+                <h3 class="bd-cabin__heading">Taille du vêtement</h3>
+                <div class="bd-sizes" data-role="sizes"></div>
+
+                <h3 class="bd-cabin__heading">Comment ça tombe</h3>
+                <div data-role="gauges"></div>
+                <p class="bd-cabin__verdict" data-role="verdict" aria-live="polite"></p>
+
+                <p class="bd-cabin__cart">
+                    <button type="button" class="bd-button" data-role="cart">Ajouter au panier</button>
+                </p>
+                <p class="bd-cabin__note" data-role="note"></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script type="module" src="/demo/demo.js"></script>
+</body>
+</html>
