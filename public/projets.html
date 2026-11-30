@@ -173,44 +173,61 @@
 
                 </article>
 
-                <article class="project-details project-details--reverse" >
+                <article class="project-details project-details--reverse" aria-labelledby="project-04-title">
 
                     <div class="project-details__image">
-                        <img src="assets/images/projets/[projet-04].jpg"alt="[Description de l’image du projet 04]">
+                        <img
+                                class="project-details__img project-details__img--natural"
+                                src="assets/images/projets/demo.png"
+                                alt="Capture de la démo  : un portant de vêtements suspendus à des cintres, avec la fiche d’une veste et son prix décomposé"
+                                loading="lazy"
+                                decoding="async"
+                        >
                     </div>
 
                     <div class="project-details__content">
-                        <p class="project-details__overline">[Catégorie] · [Secteur]</p>
-                        <h2 class="project-details__title">[Nom du projet 04]</h2>
-                        <p class="project-details__resume">[Une phrase qui résume le projet.]</p>
+                        <p class="project-details__overline">Démo interactive · Mode</p>
+                        <h2 class="project-details__title" id="project-04-title">Le portant et la cabine</h2>
+                        <p class="project-details__resume">
+                            Une boutique de mode qui casse les codes du e-commerce : on choisit une pièce à l’humeur sur un portant, puis une cabine d’essayage lui dit franchement comment elle tombe.
+                        </p>
 
-                        <div class="project-details__info">
+                        <dl class="project-details__info">
                             <div class="project-details__item">
-                                <h3 class="project-details__label">Client</h3>
-                                <p class="project-details__value">[Client]</p>
+                                <dt class="project-details__label">Client</dt>
+                                <dd class="project-details__value">Marque fictive, démonstration interne de l’agence</dd>
                             </div>
                             <div class="project-details__item">
-                                <h3 class="project-details__label">Objectif</h3>
-                                <p class="project-details__value">[Objectif du projet]</p>
+                                <dt class="project-details__label">Objectif</dt>
+                                <dd class="project-details__value">Montrer comment sortir des codes du web mode tout en gardant un parcours d’achat clair, avec des prix et des tailles transparents.</dd>
                             </div>
                             <div class="project-details__item">
-                                <h3 class="project-details__label">Technologies</h3>
-                                <p class="project-details__value">
+                                <dt class="project-details__label">Technologies</dt>
+                                <dd class="project-details__value">
                                     <ul class="project-details__tags">
                                         <li class="project-details__tag">HTML / CSS</li>
                                         <li class="project-details__tag">JavaScript</li>
-                                        <li class="project-details__tag">PHP</li>
                                     </ul>
-                                </p>
+                                </dd>
                             </div>
                             <div class="project-details__item">
-                                <h3 class="project-details__label">Résultat</h3>
-                                <p class="project-details__value">[Résultat mesurable du projet]</p>
+                                <dt class="project-details__label">Résultat</dt>
+                                <dd class="project-details__value">Une démo sans aucune dépendance : 6 pièces, 3 tailles, 3 jauges d’ajustement (épaules, manches, longueur).</dd>
                             </div>
-                        </div>
+                        </dl>
 
-                        <a class="project-details__link" href="[lien du projet]" target="_blank" rel="noopener">Voir le projet→</a>
+                        <a
+                                class="project-details__link"
+                                href="/demo/demo.html"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                        >
+                            Voir le projet
+                            <span class="project-details__arrow" aria-hidden="true">→</span>
+                            <span class="project-details__visually-hidden"></span>
+                        </a>
                     </div>
+
                 </article>
             </section>
 
