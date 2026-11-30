@@ -16,8 +16,7 @@ window.addEventListener('scroll', () => {
     ? scrollPosition / scrollHeight
     : 0;
 
-  progressBar.style.strokeDashoffset =
-    circumference * (1 - progress);
+  progressBar.style.strokeDashoffset = circumference * (1 - progress);
 
   if (scrollPosition > 300) {
     scrollToTop.classList.add('visible');
