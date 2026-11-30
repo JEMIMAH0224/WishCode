@@ -18,6 +18,7 @@
 
     <script src="assets/js/components/header.js" defer></script>
     <script src="assets/js/components/footer.js" defer></script>
+    <script src="assets/js/pages/project.js" defer></script>
 
 </head>
 <body>
@@ -43,17 +44,17 @@
                 </div>
                 <div class="projects-hero__filter">
                     <ul class="projects-hero__filter-list">
-                        <li><a href="#">Tous</a></li>
-                        <li><a href="#">Site vitrine</a></li>
-                        <li><a href="#">E-commerce</a></li>
-                        <li><a href="#">Application</a></li>
-                        <li><a href="#">Logiciel</a></li>
+                        <li><button type="button" class="projects-hero__filter-btn is-active" data-filter="all" aria-pressed="true">Tous</button></li>
+                        <li><button type="button" class="projects-hero__filter-btn" data-filter="site-vitrine" aria-pressed="false">Site vitrine</button></li>
+                        <li><button type="button" class="projects-hero__filter-btn" data-filter="e-commerce" aria-pressed="false">E-commerce</button></li>
+                        <li><button type="button" class="projects-hero__filter-btn" data-filter="application" aria-pressed="false">Application</button></li>
+                        <li><button type="button" class="projects-hero__filter-btn" data-filter="logiciel" aria-pressed="false">Logiciel</button></li>
                     </ul>
                 </div>
             </section>
             <section class="projects-list">
 
-                <article class="project-details" >
+                <article class="project-details" data-category="site-vitrine">
 
                     <div class="project-details__image">
                         <img src="assets/images/projets/maison-aljane.jpg"alt="Page d’accueil du site Maison Aljane">
@@ -92,7 +93,7 @@
 
                 </article>
 
-                <article class="project-details project-details--reverse" >
+                <article class="project-details project-details--reverse" data-category="logiciel">
 
                     <div class="project-details__image">
                         <img src="assets/images/projets/main-courante.jpg"alt="Tableau de bord de l’application Main Courante">
@@ -132,7 +133,7 @@
                     </div>
                 </article>
 
-                <article class="project-details" >
+                <article class="project-details" data-category="site-vitrine" >
 
                     <div class="project-details__image">
                         <img src="assets/images/projets/wishcode_project.png"alt="Page d’accueil du site WishCode">
@@ -253,6 +254,15 @@
         </main>
         <footer class="site-footer"></footer>
 
+        <button id="scrollToTop" class="scroll-to-top" aria-label="Retour en haut">
+        <svg class="scroll-to-top__progress" viewBox="0 0 48 48">
+            <circle class="scroll-to-top__track" cx="24" cy="24" r="21" />
+            <circle class="scroll-to-top__bar" cx="24" cy="24" r="21" />
+        </svg>
 
+        <span>↑</span>
+        </button>
+
+        <script src="assets/js/components/scroll-top.js"></script>
 </body>
 </html>

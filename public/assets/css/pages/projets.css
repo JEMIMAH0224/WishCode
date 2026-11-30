@@ -60,24 +60,30 @@ body {
     list-style: none;
 }
 
-.projects-hero__filter-list a {
-    display:flex;
+.projects-hero__filter-btn {
+    display: flex;
     align-items: center;
     padding: 9px 16px;
+    font-family: inherit;
     font-size: 16px;
     font-weight: 600;
     color: #1E263A;
-    text-decoration: none;
     background-color: rgba(255, 255, 255, 0.72);
     border: 1px solid #E3E6EC;
     border-radius: 4px;
+    cursor: pointer;
 }
 
-.projects-hero__filter-list a:hover {
+.projects-hero__filter-btn:hover {
     border-color: #4B2F94;
 }
 
-.projects-hero__filter-list li:first-child a {
+.projects-hero__filter-btn:focus-visible {
+    outline: 2px solid #4B2F94;
+    outline-offset: 2px;
+}
+
+.projects-hero__filter-btn.is-active {
     background-color: #2E1A6E;
     border-color: #2E1A6E;
     color: #FFFFFF;
@@ -101,6 +107,11 @@ body {
     display: flex;
     flex-direction: row-reverse;
     gap: 24px;
+}
+
+.project-details[hidden],
+.projects-list__empty[hidden] {
+    display: none;
 }
 
 .project-details__image {
@@ -303,18 +314,22 @@ body.dark .projects-hero__filter {
     border-top-color: #5C5C5C;
 }
 
-body.dark .projects-hero__filter-list a {
+body.dark .projects-hero__filter-btn {
     background-color: rgba(30, 38, 58, 0.62);
     border-color: #5C5C5C;
     color: #E3E6EC;
 }
 
-body.dark .projects-hero__filter-list a:hover {
+body.dark .projects-hero__filter-btn:hover {
     border-color: #4DD4D8;
     color: #FFFFFF;
 }
 
-body.dark .projects-hero__filter-list li:first-child a {
+body.dark .projects-hero__filter-btn:focus-visible {
+    outline-color: #4DD4D8;
+}
+
+body.dark .projects-hero__filter-btn.is-active {
     background-color: #03AAB0;
     border-color: #03AAB0;
     color: #1E263A;
@@ -401,4 +416,66 @@ body.dark .button--secondary {
 
 body.dark .button--secondary:hover {
     background-color: rgba(255, 255, 255, 0.1);
+}
+
+.scroll-to-top {
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background-color: #2E1A6E;
+  color: #FFFFFF;
+  font-size: 24px;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+  z-index: 1000;
+}
+
+.scroll-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.scroll-to-top:hover {
+  background-color: #03AAB0;
+}
+
+.scroll-to-top__progress {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.scroll-to-top__track,
+.scroll-to-top__bar {
+  fill: none;
+  stroke-width: 2;
+}
+
+.scroll-to-top__track {
+  stroke: rgba(255, 255, 255, 0.25);
+}
+
+.scroll-to-top__bar {
+  stroke: #4DD4D8;
+  stroke-dasharray: 132;
+  stroke-dashoffset: 132;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.1s linear;
+}
+
+.scroll-to-top span {
+  position: relative;
+  z-index: 1;
 }
