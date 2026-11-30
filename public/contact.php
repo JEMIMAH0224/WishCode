@@ -331,7 +331,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit'])) {
 <footer class="site-footer"></footer>
 
 <button id="scrollToTop" class="scroll-to-top" aria-label="Retour en haut">
-    ↑
+  <svg class="scroll-to-top__progress" viewBox="0 0 48 48">
+    <circle class="scroll-to-top__track" cx="24" cy="24" r="21" />
+    <circle class="scroll-to-top__bar" cx="24" cy="24" r="21" />
+  </svg>
+
+  <span>↑</span>
 </button>
 
 <script src="assets/js/components/scroll-top.js"></script>
