@@ -194,8 +194,11 @@
     }
 
     .about-team__image {
-        height: 280px;
-        margin-bottom: 16px;
+        width: 100%;
+        max-width: 100%;
+        aspect-ratio: 4 / 3;
+        height: auto;
+        margin: 0 auto 16px;
     }
 
     .about-team__name {
