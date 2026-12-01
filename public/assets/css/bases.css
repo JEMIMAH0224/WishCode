@@ -11,6 +11,8 @@ body {
     font-family: 'IBM Plex Sans', sans-serif;
     color: #1E263A;
     background: linear-gradient(135.13deg, #E7E2F5 0.76%, #FFFFFF 49.85%, #CDEEEE 98.94%);
+    letter-spacing: 0.2px;
+    line-height: 1.2;
 }
 
 body.dark {
