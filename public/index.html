@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="assets/images/favicon/apple-touch-icon.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="assets/images/favicon/icon.webp" sizes="32x32" type="image/png">
     <link rel="canonical" href="https://agence-wishcode.lpmiaw.univ-lr.fr/">
     <meta name="google-site-verification" content="vjyckHpsxU4AClV30y6UEW3lOkm7uW1YVETl8k76hEw" />
     <meta property="og:site_name" content="WishCode">
@@ -14,6 +14,8 @@
     <title>WishCode – Agence web & communication à La Rochelle</title>
     <meta name="description" content="WishCode, agence web et de communication à La Rochelle : sites vitrines, e-commerce et applications sur-mesure pour la mode, le luxe et la création.">
     <script src="assets/js/components/theme.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="assets/css/reset.css">
     <link rel="stylesheet" href="assets/css/bases.css">
     <link rel="stylesheet" href="assets/css/pages/index.css">
@@ -65,8 +67,8 @@
         </div>
 
         <div class="home-banner__image">
-            <img class="home-banner__image-light" src="./assets/images/index/image_hero_light.png" alt="Image accueil">
-            <img class="home-banner__image-dark" src="./assets/images/index/image_hero_dark.png" alt="Image accueil">
+            <img class="home-banner__image-light" src="assets/images/index/image_hero_light.webp" alt="Image accueil" fetchpriority="high" decoding="async">
+            <img class="home-banner__image-dark" src="assets/images/index/image_hero_dark.webp" alt="Image accueil" fetchpriority="high" decoding="async">
         </div>
     </section>
 
@@ -230,7 +232,7 @@
             </div>
 
             <article class="home-project__box">
-                <img src="assets/images/index/maison-aljane.png" alt="Une image du site Maison Aljane">
+                <img src="assets/images/index/maison-aljane.webp" alt="Une image du site Maison Aljane" loading="lazy" decoding="async">
 
                 <p class="home-project__type">Site vitrine</p>
 
@@ -243,7 +245,7 @@
             </article>
 
             <article class="home-project__smaller-box">
-                <img src="assets/images/projets/main-courante.png" alt="logo de l’application Main Courante">
+                <img src="assets/images/projets/main-courante.webp" alt="logo de l’application Main Courante" loading="lazy" decoding="async">
 
                 <p class="home-project__type">Application Web</p>
 
@@ -293,7 +295,7 @@
     <span>↑</span>
     </button>
 
-    <script src="assets/js/components/scroll-top.js"></script>
+    <script src="assets/js/components/scroll-top.js" defer></script>
     
 </body>
 </html>
