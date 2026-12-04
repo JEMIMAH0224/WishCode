@@ -125,7 +125,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit'])) {
 
     -->
     <?php if (!$message_sent && !$message_error && !$form_error): ?>
-        <script src="assets/js/contact.js" defer></script>
+        <script src="assets/js/pages/contact.js" defer></script>
     <?php endif; ?>
 
 </head>
